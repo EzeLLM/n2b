@@ -320,3 +320,6 @@ arm                           params  MB@8  MB@4         dev_here
 final-v4                      24.38M  24.6  12.4   58.9 ± 0.0 n=1
 
 ### r9-final-s1  (Tue 08:35, data data/final/v3, 6 epochs)
+arm                           params  MB@8  MB@4         dev_here
+-----------------------------------------------------------------
+final-v3                      24.38M  24.6  12.4   55.8 ± 0.0 n=1

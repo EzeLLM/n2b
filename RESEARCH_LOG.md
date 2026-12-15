@@ -608,8 +608,10 @@ Both right: `print my disk usage`, `create directory blabla and make a git repo 
 
 **Release.** Public repository with the code, the results of every run and this log; release asset = the download plus the PyTorch checkpoint. Not published: the training data (54 examples contain the user name of the build machine in `ls -l` output; it needs an audit first), run logs (machine paths), the benchmark's task files.
 
-## Tue 2026-12-15, 08:36: released; judged scores of the shipped model
+## Tue 2026-12-15, 08:35: released; judged scores of the shipped model
 
 Published: https://github.com/EzeLLM/n2b, release v0.1.0 (download 24,199,915 bytes, checkpoint, RESULTS.txt). Downloaded again from the release with the command of the README: same checksum as the local archive, and it answers on the host outside the sandbox.
 
 **Judged acceptance, final-v5 (the shipped model)** (strict -> accepted, with repair): user 89.1 -> 91.3, user2 85.5 -> 87.0, dev_head 86.4 -> 92.9, dev_task 79.2 -> 92.4, dev 74.2 -> 85.6, dev_v2 63.2 -> 79.2. **NL2SH-ALFA replay (unofficial): 26.7% strict, 36.7% judged**, against 30.7 / 40.0 for final-v3 seed 0. With 300 tasks that difference is inside the noise of the set (about 5 points), but it points the same way as dev_v2: the here wave may cost a little on requests of other kinds. The second v5 seed (queued) is the check.
+
+**`dev_here` for the other final models** (Tue 08:35): final-v3 seed 0 59.4, seed 1 55.8, final-v4 58.9, final-v5 71.8. The gain of the here wave on its own kind of request is 12 to 16 points, four times the spread between the models trained without it. This is the measurement behind shipping v5.

@@ -182,7 +182,7 @@ in percent. Spread between seeds: about 1 point on generated sets, 3 on the hand
   manual pages never seen: 39%) needs other data, not more of the same.
 - **Typing into the finished program found what the test sets did not.** `extract the archive here` failed although
   every test set looked fine: the made-up homes had no files in the start folder. 61,000 requests on 48 new
-  "working folder" homes moved that kind of request from 59% to 72%. The hand-written sets did not move; one generated
+  "working folder" homes moved that kind of request from 56-59% (three models without them) to 72%. The hand-written sets did not move; one generated
   set lost 3 points (one seed, not yet confirmed by a second).
 
 ## Repository
