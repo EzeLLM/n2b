@@ -1,0 +1,1 @@
+{"name": "r8-nolook", "final_dev_loss": {"no-look-s0": 0.2039}, "best_dev_loss": {"no-look-s0": 0.2022}, "best_step": {"no-look-s0": 14000}, "steps": 18132, "seconds": 955.8}

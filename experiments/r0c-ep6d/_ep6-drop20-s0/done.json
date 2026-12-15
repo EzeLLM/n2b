@@ -1,0 +1,1 @@
+{"name": "r0c-ep6d/_ep6-drop20-s0", "final_dev_loss": {"ep6-drop20-s0": 0.2949}, "best_dev_loss": {"ep6-drop20-s0": 0.278}, "best_step": {"ep6-drop20-s0": 11000}, "steps": 15432, "seconds": 923.6}

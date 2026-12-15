@@ -1,0 +1,57 @@
+{
+ "model": {
+  "vocab": 8202,
+  "d": 576,
+  "n_head": 8,
+  "ff_mult": 4.0,
+  "schedule": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "max_len": 512,
+  "attn": "prefix",
+  "loop_embed": false,
+  "loop_gain": false,
+  "name": "r7-pre0-53M"
+ },
+ "args": {
+  "data": "data/final/v3",
+  "name": "r7-pre0-53M",
+  "steps": 0,
+  "epochs": 2.0,
+  "batch_tokens": 16384,
+  "lr": 0.001,
+  "wd": 0.05,
+  "warmup": 300,
+  "clip": 1.0,
+  "opt": "adamw",
+  "drop": 0.0,
+  "keep": "final",
+  "seed": 0,
+  "log_every": 100,
+  "eval_every": 2000,
+  "qat_bits": 0,
+  "qat_frac": 0.1,
+  "resume": true,
+  "train_file": "pretrain.pt",
+  "init": "",
+  "train_frac": 1.0,
+  "compile": true,
+  "cpu": false,
+  "set": [
+   "d=576",
+   "n_head=8"
+  ]
+ },
+ "params": 52500193
+}

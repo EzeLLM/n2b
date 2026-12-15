@@ -1,0 +1,1 @@
+{"name": "r1-base", "final_dev_loss": {"prefix-s1": 0.1542, "prefix-s2": 0.1516, "causal-s1": 0.1598, "causal-s2": 0.1599}, "seconds": 5237.5}

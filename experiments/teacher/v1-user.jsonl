@@ -1,0 +1,92 @@
+{"id": "user-1804358818", "out": {"command": "du -sh ."}, "tok": 10}
+{"id": "user-7821589012", "out": {"command": "free -h"}, "tok": 9}
+{"id": "user-2008421474", "out": {"command": "df -h /"}, "tok": 10}
+{"id": "user-6591120867", "out": {"command": "date"}, "tok": 7}
+{"id": "user-6883618614", "out": {"command": "whoami"}, "tok": 8}
+{"id": "user-7927768255", "out": {"command": "pwd"}, "tok": 7}
+{"id": "user-1796240602", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "user-2101029434", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "user-289707009", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "user-1765768965", "out": {"command": "ls -lh Downloads/"}, "tok": 11}
+{"id": "user-2045983911", "out": {"command": "du -sh Downloads"}, "tok": 10}
+{"id": "user-945451664", "out": {"command": "mkdir recipes"}, "tok": 8}
+{"id": "user-556960629", "out": {"command": "du -sh */ | sort -rh"}, "tok": 14}
+{"id": "user-6280306251", "out": {"command": "touch ideas.txt"}, "tok": 9}
+{"id": "user-9541782197", "out": {"command": "ls -lS Downloads/ | head -4"}, "tok": 16}
+{"id": "user-7534895095", "out": {"command": "mkdir blabla && git init blabla"}, "tok": 16}
+{"id": "user-310700815", "out": {"command": "mkdir backup && cp docs/notes.txt backup/"}, "tok": 16}
+{"id": "user-9463176174", "out": {"command": "rm docs/*.bak"}, "tok": 10}
+{"id": "user-6708262064", "out": {"command": "mv docs/notes.txt docs/todo-list.txt"}, "tok": 15}
+{"id": "user-9760209787", "out": {"command": "unzip Downloads/photos.zip"}, "tok": 11}
+{"id": "user-8721155357", "out": {"command": "cp -a docs docs-backup"}, "tok": 13}
+{"id": "user-7244292746", "out": {"command": "find . -name '*.tmp' -type f -delete"}, "tok": 18}
+{"id": "user-143728222", "out": {"command": "mv Downloads/video-orchid.mp4 Desktop/"}, "tok": 16}
+{"id": "user-7163640659", "out": {"command": "tar -xzf Downloads/export-echo.tar.gz -C Desktop/"}, "tok": 20}
+{"id": "user-7177055274", "out": {"command": "zip -r docs.zip docs/"}, "tok": 13}
+{"id": "user-8233039205", "out": {"command": "tar -tzf Downloads/export-echo.tar.gz"}, "tok": 16}
+{"id": "user-166221846", "out": {"command": "cat docs/notes.txt"}, "tok": 11}
+{"id": "user-3149175514", "out": {"command": "tar -czf logs.tar.gz logs/"}, "tok": 15}
+{"id": "user-6886261906", "out": {"command": "head -5 data/words.txt"}, "tok": 13}
+{"id": "user-6865508613", "out": {"command": "wc -l data/numbers.txt"}, "tok": 13}
+{"id": "user-6216977095", "out": {"command": "tail -n 20 logs/app.log"}, "tok": 15}
+{"id": "user-1141709588", "out": {"command": "grep ERROR logs/app.log"}, "tok": 11}
+{"id": "user-3348304709", "out": {"command": "wc -w docs/copy-of-report.txt"}, "tok": 15}
+{"id": "user-1861751909", "out": {"command": "grep -ci 'error' logs/mail.log"}, "tok": 15}
+{"id": "user-3899408734", "out": {"command": "grep -r \"permission denied\" logs/"}, "tok": 15}
+{"id": "user-322922413", "out": {"command": "grep -rl 'passport' docs/"}, "tok": 14}
+{"id": "user-8543308334", "out": {"command": "find . -name '*.pdf'"}, "tok": 13}
+{"id": "user-8464244575", "out": {"command": "find data -name '*.csv'"}, "tok": 13}
+{"id": "user-3500970558", "out": {"command": "find ~ -name config.json"}, "tok": 12}
+{"id": "user-7135333861", "out": {"command": "find . -type f -size +100k"}, "tok": 18}
+{"id": "user-7743134592", "out": {"command": "sort -n data/numbers.txt"}, "tok": 13}
+{"id": "user-3377081942", "out": {"command": "find . -type f -mtime -2"}, "tok": 15}
+{"id": "user-505302854", "out": {"command": "sort -u data/words.txt"}, "tok": 13}
+{"id": "user-946138310", "out": {"command": "wc -w < data/words.txt"}, "tok": 14}
+{"id": "user-4408712352", "out": {"command": "chmod +x bin/cleanup.sh"}, "tok": 13}
+{"id": "user-3241673804", "out": {"command": "sort -n data/numbers.txt | tail -1"}, "tok": 17}
+{"id": "user-7472048597", "out": {"command": "chmod a+r docs/secret-indigo.txt"}, "tok": 15}
+{"id": "user-1172283189", "out": {"command": "stat -c '%A %a' docs/secret-indigo.txt"}, "tok": 20}
+{"id": "user-5509995004", "out": {"command": "cd projects/api-server && git status"}, "tok": 13}
+{"id": "user-6128565964", "out": {"command": "git -C projects/api-server log -3 --oneline"}, "tok": 18}
+{"id": "user-6018496194", "out": {"command": "git -C projects/api-server branch"}, "tok": 13}
+{"id": "user-842696670", "out": {"command": "file Downloads/anchor.iso"}, "tok": 11}
+{"id": "user-5530465040", "out": {"command": "cd projects/api-server && git status"}, "tok": 13}
+{"id": "user-6870916963", "out": {"command": "find Photos -name '*.jpg' | wc -l"}, "tok": 17}
+{"id": "user-6533613262", "out": {"command": "ls Photos/hiking-2026 | wc -l"}, "tok": 19}
+{"id": "user-1938432132", "out": {"command": "diff logs/db.log logs/db.log.1"}, "tok": 15}
+{"id": "user-5672089995", "out": {"command": "diff docs/copy-of-report.txt docs/old/report-backup.txt"}, "tok": 20}
+{"id": "user-9284085968", "out": {"command": "head -n 10 logs/sync.log > sync-head.txt"}, "tok": 20}
+{"id": "user-6662837695", "out": {"command": "echo \"buy bread\" >> docs/notes.txt"}, "tok": 16}
+{"id": "user-7695200069", "out": {"command": "jq '.name' data/config.json"}, "tok": 13}
+{"id": "user-6897160773", "out": {"command": "tree docs"}, "tok": 8}
+{"id": "user-5204809578", "out": {"command": "cut -d',' -f1 data/kelp_2025.csv"}, "tok": 22}
+{"id": "user-1044986922", "out": {"command": "ln -s data/words.txt Desktop/words"}, "tok": 16}
+{"id": "user-1697273206", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "user-2244259823", "out": {"command": "hostname"}, "tok": 7}
+{"id": "user-2742563707", "out": {"command": "sed -i 's/lang=en/lang=fr/' .config/app/settings.ini"}, "tok": 22}
+{"id": "user-8597460822", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "user-5396915031", "out": {"command": "nproc"}, "tok": 8}
+{"id": "user-9538726291", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "user-6763107607", "out": {"command": "env"}, "tok": 7}
+{"id": "user-2678795744", "out": {"command": "which python3"}, "tok": 9}
+{"id": "user-2608644500", "out": {"command": "date -d tomorrow"}, "tok": 10}
+{"id": "user-6635661534", "out": {"command": "sha256sum Downloads/anchor.iso"}, "tok": 15}
+{"id": "user-3375167033", "out": {"command": "sudo apt install htop"}, "tok": 11}
+{"id": "user-755759887", "out": {"command": "sudo apt remove vlc"}, "tok": 11}
+{"id": "user-4736550713", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "user-6074001418", "out": {"command": "sudo systemctl restart nginx"}, "tok": 10}
+{"id": "user-3162570963", "out": {"command": "systemctl is-active ssh"}, "tok": 11}
+{"id": "user-6006183171", "out": {"command": "ping -c 3 google.com"}, "tok": 13}
+{"id": "user-8317768337", "out": {"command": "wget https://example.com/file.zip"}, "tok": 13}
+{"id": "user-1696735665", "out": {"command": "ss -tlnp"}, "tok": 11}
+{"id": "user-4266828059", "out": {"command": "hostname -I | awk '{print $1}'"}, "tok": 16}
+{"id": "user-3986677541", "out": {"command": "kill 4242"}, "tok": 12}
+{"id": "user-7783654695", "out": {"command": "pkill -f firefox"}, "tok": 11}
+{"id": "user-5253899074", "out": {"command": "ssh maria@192.168.1.10"}, "tok": 21}
+{"id": "user-8607798766", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "user-1615770894", "out": {"command": "shutdown -h +10"}, "tok": 12}
+{"id": "user-4467109265", "out": {"command": "nano docs/notes.txt"}, "tok": 11}
+{"id": "user-6319924086", "out": {"ask": "What is Maria's username on 192.168.1.10?"}, "tok": 26}
+{"id": "user-2566052947", "out": {"command": "tail -50 /var/log/syslog"}, "tok": 15}
+{"id": "user-6646054543", "out": {"command": "sudo useradd -m tom"}, "tok": 12}
+{"id": "user-2778501752", "out": {"ask": "Which user account's password would you like to change? (If it's your own, just confirm and I'll use `passwd`.)"}, "tok": 34}

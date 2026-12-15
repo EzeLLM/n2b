@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r0c-ep6d-ep6-drop20-s0/user.jsonl", "n": 92, "strict": 0.837, "accepted": 0.8696, "judged": 15, "by_kind": {"user": 0.8696}, "requests": {"total": 15, "ok": 15, "err": 0, "tok": 433, "skipped": 0, "seconds": 0.8}}

@@ -1,0 +1,16 @@
+{"id": "64", "out": {"ok": true}, "tok": 6}
+{"id": "44", "out": {"ok": true}, "tok": 6}
+{"id": "38", "out": {"ok": false, "why": "Missing -i flag; file not modified, only printed to stdout"}, "tok": 24}
+{"id": "30", "out": {"ok": false, "why": "Command fails; navigates to a file, not the digits repo"}, "tok": 24}
+{"id": "17", "out": {"ok": false, "why": "The command only prints the current directory path; it does not search for the file yummy.conf."}, "tok": 30}
+{"id": "59", "out": {"ok": false, "why": "The request was to empty the file without deleting it, but the assistant deleted the file entirely."}, "tok": 30}
+{"id": "48", "out": {"ok": false, "why": "Destination path is malformed with repeated '/home/backup.local' segments instead of '~' or a valid path"}, "tok": 32}
+{"id": "68", "out": {"ok": false, "why": "Commit message is wrong: used -F README.md (file contents) instead of -m \"update readme\""}, "tok": 33}
+{"id": "32", "out": {"ok": false, "why": "Deleted wrong target (a directory, not the empty file); the empty file 'books/Douses labs.txt' remains"}, "tok": 34}
+{"id": "18", "out": {"ok": false, "why": "Missing -r flag; grep cannot search a directory without recursive mode, so it fails with exit code 2 and finds nothing."}, "tok": 37}
+{"id": "28", "out": {"ok": false, "why": "Wrong directory: cd'd into dev/chanter.epub instead of dev/digits, so the command failed and showed no git log"}, "tok": 38}
+{"id": "61", "out": {"ok": false, "why": "Created 'feb' in home directory instead of 'docs/feb', and 'mar' was never created at all."}, "tok": 35}
+{"id": "66", "out": {"ok": false, "why": "Command failed with exit code 1 due to extra operand 'uppercase'; upper.csv was never created and a spurious file 'uppercase' was added instead."}, "tok": 42}
+{"id": "19", "out": {"ok": false, "why": "Wrong filename: used 'achi-skimpy.log' instead of 'anxiety-skimpy.log', so the command failed with exit code 2 and produced no output."}, "tok": 46}
+{"id": "55", "out": {"ok": false, "why": "Wrong files: compared non-existent 'beeruct mets.c' and 'sizes.c' instead of 'Destruct Undoes/beat.c' and 'dev/digits/systems.c'"}, "tok": 48}
+{"id": "56", "out": {"ok": false, "why": "Extracted files to home directory (~/) instead of Downloads/stilts-donating/ where the zip is located. The user explicitly asked to extract 'right where it is' (in the stilts-donating folder), but the assistant's command lacks the -d flag to specify the destination directory."}, "tok": 73}

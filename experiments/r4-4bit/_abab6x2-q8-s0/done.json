@@ -1,0 +1,1 @@
+{"name": "r4-4bit/_abab6x2-q8-s0", "final_dev_loss": {"abab6x2-q8-s0": 0.1465}, "best_dev_loss": {"abab6x2-q8-s0": 0.1454}, "best_step": {"abab6x2-q8-s0": 22000}, "steps": 24438, "seconds": 1467.3}

@@ -1,0 +1,1 @@
+{"name": "r0d-tok-iso", "final_dev_loss": {"tok-iso-s0": 0.2188}, "best_dev_loss": {"tok-iso-s0": 0.1795}, "best_step": {"tok-iso-s0": 12000}, "steps": 23658, "seconds": 1260.8}

@@ -1,0 +1,315 @@
+{"id": "5", "out": {"ok": true}, "tok": 6}
+{"id": "7", "out": {"ok": true}, "tok": 6}
+{"id": "17", "out": {"ok": true}, "tok": 6}
+{"id": "21", "out": {"ok": true}, "tok": 6}
+{"id": "369", "out": {"ok": true}, "tok": 6}
+{"id": "31", "out": {"ok": true}, "tok": 6}
+{"id": "389", "out": {"ok": true}, "tok": 6}
+{"id": "386", "out": {"ok": true}, "tok": 6}
+{"id": "398", "out": {"ok": true}, "tok": 6}
+{"id": "390", "out": {"ok": true}, "tok": 6}
+{"id": "417", "out": {"ok": true}, "tok": 6}
+{"id": "404", "out": {"ok": true}, "tok": 6}
+{"id": "420", "out": {"ok": true}, "tok": 6}
+{"id": "424", "out": {"ok": true}, "tok": 6}
+{"id": "444", "out": {"ok": true}, "tok": 6}
+{"id": "441", "out": {"ok": true}, "tok": 6}
+{"id": "41", "out": {"ok": true}, "tok": 6}
+{"id": "57", "out": {"ok": true}, "tok": 6}
+{"id": "56", "out": {"ok": true}, "tok": 6}
+{"id": "96", "out": {"ok": true}, "tok": 6}
+{"id": "88", "out": {"ok": true}, "tok": 6}
+{"id": "91", "out": {"ok": true}, "tok": 6}
+{"id": "97", "out": {"ok": true}, "tok": 6}
+{"id": "107", "out": {"ok": true}, "tok": 6}
+{"id": "122", "out": {"ok": true}, "tok": 6}
+{"id": "153", "out": {"ok": true}, "tok": 6}
+{"id": "150", "out": {"ok": true}, "tok": 6}
+{"id": "152", "out": {"ok": true}, "tok": 6}
+{"id": "181", "out": {"ok": true}, "tok": 6}
+{"id": "160", "out": {"ok": true}, "tok": 6}
+{"id": "170", "out": {"ok": true}, "tok": 6}
+{"id": "165", "out": {"ok": true}, "tok": 6}
+{"id": "195", "out": {"ok": true}, "tok": 6}
+{"id": "198", "out": {"ok": true}, "tok": 6}
+{"id": "200", "out": {"ok": true}, "tok": 6}
+{"id": "201", "out": {"ok": true}, "tok": 6}
+{"id": "203", "out": {"ok": true}, "tok": 6}
+{"id": "208", "out": {"ok": true}, "tok": 6}
+{"id": "212", "out": {"ok": true}, "tok": 6}
+{"id": "222", "out": {"ok": true}, "tok": 6}
+{"id": "238", "out": {"ok": true}, "tok": 6}
+{"id": "25", "out": {"ok": false, "why": "Missing -i flag; file was not modified, only printed to stdout"}, "tok": 25}
+{"id": "36", "out": {"ok": false, "why": "Missing the kernel version command (uname -r) which was explicitly requested."}, "tok": 26}
+{"id": "265", "out": {"ok": true}, "tok": 6}
+{"id": "370", "out": {"ok": false, "why": "Only created old-files/ but not the nested archive/ subfolder inside it"}, "tok": 26}
+{"id": "280", "out": {"ok": true}, "tok": 6}
+{"id": "286", "out": {"ok": true}, "tok": 6}
+{"id": "375", "out": {"ok": false, "why": "Added -type f filter, which excludes empty directories that the original command would find"}, "tok": 27}
+{"id": "294", "out": {"ok": true}, "tok": 6}
+{"id": "301", "out": {"ok": true}, "tok": 6}
+{"id": "318", "out": {"ok": true}, "tok": 6}
+{"id": "19", "out": {"ok": false, "why": "Missing -type f; includes directories (e.g. .blowzierrc) in results"}, "tok": 31}
+{"id": "328", "out": {"ok": true}, "tok": 6}
+{"id": "340", "out": {"ok": true}, "tok": 6}
+{"id": "418", "out": {"ok": false, "why": "Used pg_basebackup (PostgreSQL tool) instead of cat; wrong command entirely"}, "tok": 27}
+{"id": "421", "out": {"ok": false, "why": "Counted files in old_logs (2) instead of remaining files in server-logs"}, "tok": 28}
+{"id": "376", "out": {"ok": false, "why": "Output filename is 'discern.txt' instead of the requested 'numbered_discern.txt'"}, "tok": 30}
+{"id": "341", "out": {"ok": true}, "tok": 6}
+{"id": "445", "out": {"ok": false, "why": "Missing -i flag so file not modified, and replaced TODO with FIXME instead of FIX"}, "tok": 28}
+{"id": "191", "out": {"ok": false, "why": "Missing sudo — will fail with permission denied"}, "tok": 19}
+{"id": "345", "out": {"ok": true}, "tok": 6}
+{"id": "359", "out": {"ok": true}, "tok": 6}
+{"id": "349", "out": {"ok": true}, "tok": 6}
+{"id": "149", "out": {"ok": false, "why": "Wrong directory: used dev/number instead of dev/digits"}, "tok": 23}
+{"id": "103", "out": {"ok": false, "why": "Listed documents/ instead of documents/wrapping/ — wrong directory."}, "tok": 26}
+{"id": "467", "out": {"ok": true}, "tok": 6}
+{"id": "470", "out": {"ok": true}, "tok": 6}
+{"id": "432", "out": {"ok": false, "why": "Listed documents/ instead of documents/wrapping/ — wrong directory, so it shows the wrong files."}, "tok": 33}
+{"id": "192", "out": {"ok": false, "why": "Lists all files in /tmp, not just hidden ones"}, "tok": 22}
+{"id": "475", "out": {"ok": true}, "tok": 6}
+{"id": "45", "out": {"ok": false, "why": "Missing permission bits (mode) — only shows owner and group, not the file permissions the user requested."}, "tok": 32}
+{"id": "439", "out": {"ok": false, "why": "Wrong case: used lowercase 'scanter' instead of 'Scanter', so the file was not found."}, "tok": 33}
+{"id": "190", "out": {"ok": false, "why": "Wrong directory: listed podcasts/ instead of downloads/Moseys/"}, "tok": 24}
+{"id": "13", "out": {"ok": false, "why": "Deletes 20 lines instead of 1, modifying the original file destructively, and places split files in projects/ instead of the home directory."}, "tok": 41}
+{"id": "429", "out": {"ok": false, "why": "mv command is incomplete (missing destination), so the original file was not modified; only a leftover .tmp file was created"}, "tok": 35}
+{"id": "206", "out": {"ok": false, "why": "The command failed with a syntax error and produced no output."}, "tok": 23}
+{"id": "120", "out": {"ok": false, "why": "The symlink is named 'shortcut-numbers' instead of the requested 'shortcut-digits'."}, "tok": 30}
+{"id": "489", "out": {"ok": true}, "tok": 6}
+{"id": "364", "out": {"ok": false, "why": "id treats the argument as a username, not a file path; it failed with 'no such user' and did not show the file's owner and group"}, "tok": 42}
+{"id": "382", "out": {"ok": false, "why": "The command omits the starting point 'v0.9', so the branch is created from HEAD instead of from the v0.9 tag."}, "tok": 41}
+{"id": "70", "out": {"ok": false, "why": "Reads file bytes with od instead of appending a formatted summary line with printf; nothing is written to the file."}, "tok": 34}
+{"id": "259", "out": {"ok": false, "why": "Archive saved in home directory, not inside old/ as requested"}, "tok": 23}
+{"id": "500", "out": {"ok": true}, "tok": 6}
+{"id": "403", "out": {"ok": false, "why": "md5sum was only run on code/2026-10-pacified.js, missing soupier_subtle/client-v7.sh"}, "tok": 41}
+{"id": "435", "out": {"ok": false, "why": "The command compresses combo.md directly instead of the tarball, and the verification step fails because combo.md.tar.zst does not exist."}, "tok": 39}
+{"id": "502", "out": {"ok": true}, "tok": 6}
+{"id": "503", "out": {"ok": true}, "tok": 6}
+{"id": "53", "out": {"ok": false, "why": "Uses mount instead of tar to extract; /tmp/netplan-backup.tar.gz is a tar.gz archive, not a mountable filesystem"}, "tok": 38}
+{"id": "12", "out": {"ok": false, "why": "od dumps file contents in octal, not the file's permission mode. The user needs the file mode (e.g., 644), which requires stat or similar."}, "tok": 47}
+{"id": "85", "out": {"ok": false, "why": "Wrong directory path: used 'logs/' instead of 'server-logs/' and placed GovernEnabled.txt in the wrong subfolder"}, "tok": 36}
+{"id": "134", "out": {"ok": false, "why": "Uses cp instead of mv (leaves original in Pictures), and the redundant mv fails with exit code 1"}, "tok": 33}
+{"id": "513", "out": {"ok": true}, "tok": 6}
+{"id": "145", "out": {"ok": false, "why": "Lists /tmp itself, not its contents; doesn't filter for root-owned files; sorts by month name not time"}, "tok": 34}
+{"id": "59", "out": {"ok": false, "why": "Includes files directly in incoming/ (not a subdirectory), and counts only directories that contain files—empty subdirectories are omitted entirely."}, "tok": 38}
+{"id": "517", "out": {"ok": true}, "tok": 6}
+{"id": "515", "out": {"ok": true}, "tok": 6}
+{"id": "62", "out": {"ok": false, "why": "Appends to bottom instead of prepending to top, uses >> instead of temp file + mv, and runs wc -l instead of stat."}, "tok": 40}
+{"id": "63", "out": {"ok": false, "why": "The repo was created in ~/podcasts.git instead of inside ~/podcasts/podcasts.git because the command omitted 'cd podcasts'."}, "tok": 39}
+{"id": "528", "out": {"ok": true}, "tok": 6}
+{"id": "540", "out": {"ok": true}, "tok": 6}
+{"id": "243", "out": {"ok": false, "why": "Used grep -v which excludes lines matching 'mongers' instead of showing only matching processes"}, "tok": 29}
+{"id": "287", "out": {"ok": false, "why": "ssh has no -wait flag; the correct option is -o ConnectTimeout=3"}, "tok": 28}
+{"id": "290", "out": {"ok": false, "why": "Wrong path: file is in home folder, not taxes/ subfolder; command failed"}, "tok": 28}
+{"id": "292", "out": {"ok": false, "why": "The tail command is duplicated, printing the last 5 lines twice instead of once."}, "tok": 28}
+{"id": "543", "out": {"ok": true}, "tok": 6}
+{"id": "15", "out": {"ok": false, "why": "Uses -name (case-sensitive) and exact match 'funguses' instead of -iname '*funguses*', so it misses files with different casing or 'funguses' as part of a longer name."}, "tok": 52}
+{"id": "446", "out": {"ok": false, "why": "Destination is wrong: copied to 'tableaus-2024/Promoted/' instead of 'tableaus-2024/Promoted Recorded/'"}, "tok": 44}
+{"id": "129", "out": {"ok": false, "why": "top -c -p mongers tries to monitor a PID named 'mongers' instead of snapshotting all processes and grepping for mongers"}, "tok": 40}
+{"id": "554", "out": {"ok": true}, "tok": 6}
+{"id": "557", "out": {"ok": true}, "tok": 6}
+{"id": "555", "out": {"ok": true}, "tok": 6}
+{"id": "393", "out": {"ok": false, "why": "The grep pattern is wrong (matches 'alias find' not 'find='), and the fallback message incorrectly says 'no grep alias' instead of 'no find alias', which is misleading."}, "tok": 49}
+{"id": "574", "out": {"ok": true}, "tok": 6}
+{"id": "158", "out": {"ok": false, "why": "Missing --line-buffered flag; without it grep buffers output and real-time streaming of matching lines won't work as expected with tail -f."}, "tok": 40}
+{"id": "184", "out": {"ok": false, "why": "Wrong file: opened a PDF in downloads/ instead of documents/wrapping/pulling-deformed.csv, producing garbled binary output."}, "tok": 38}
+{"id": "304", "out": {"ok": false, "why": "Does not filter to dotfiles; lists all files in /boot instead of only hidden files."}, "tok": 30}
+{"id": "573", "out": {"ok": true}, "tok": 6}
+{"id": "579", "out": {"ok": true}, "tok": 6}
+{"id": "430", "out": {"ok": false, "why": "tar with ~/ as argument stores absolute paths (e.g. /home/user/home/user/...) instead of relative paths like the correct command's '.' argument, producing a structurally different archive."}, "tok": 49}
+{"id": "74", "out": {"ok": false, "why": "wc targets wrong filename (archive-old/silent-2023/silent-2023.txt); command failed with exit code 1 and printed no line count"}, "tok": 46}
+{"id": "233", "out": {"ok": false, "why": "du -b on individual files shows per-file sizes but never reports the total space, which the user explicitly asked for."}, "tok": 35}
+{"id": "474", "out": {"ok": false, "why": "Extracted to Music/ instead of incoming/expedite/"}, "tok": 23}
+{"id": "601", "out": {"ok": true}, "tok": 6}
+{"id": "9", "out": {"ok": false, "why": "Wrong source path (missing prompted_fodder/ subdirectory) and wrong folder name to delete (prefixed_fodder instead of prompted_fodder). The mv failed and the prompted_fodder folder was not deleted."}, "tok": 57}
+{"id": "77", "out": {"ok": false, "why": "The file summary.txt was created inside git/ instead of in the home directory. The user asked for summary.txt (in the current/home directory), not git/summary.txt."}, "tok": 46}
+{"id": "307", "out": {"ok": false, "why": "Missing 'logs/' prefix on destination path; command failed with exit code 1 and moved nothing."}, "tok": 31}
+{"id": "609", "out": {"ok": true}, "tok": 6}
+{"id": "377", "out": {"ok": false, "why": "The command prints the first field (username 'nobody') instead of the last field (the shell). It should use -f$NF or awk '{print $NF}' to get the last colon-separated field."}, "tok": 54}
+{"id": "255", "out": {"ok": false, "why": "The command searches 'Destruct' instead of 'Destruct Undoes', so it finds nothing and fails with an error."}, "tok": 36}
+{"id": "334", "out": {"ok": false, "why": "cd .. goes to downloads/, not the original directory; pushd/popd swaps the directory stack"}, "tok": 30}
+{"id": "612", "out": {"ok": true}, "tok": 6}
+{"id": "239", "out": {"ok": false, "why": "Searches non-existent 'docs/' directory instead of '.' (home folder), so it finds nothing and fails with exit code 1."}, "tok": 38}
+{"id": "616", "out": {"ok": true}, "tok": 6}
+{"id": "620", "out": {"ok": true}, "tok": 6}
+{"id": "627", "out": {"ok": true}, "tok": 6}
+{"id": "624", "out": {"ok": true}, "tok": 6}
+{"id": "629", "out": {"ok": true}, "tok": 6}
+{"id": "211", "out": {"ok": false, "why": "Wrong folder name: used 'docs' instead of 'documents', so the command failed with 'No such file or directory' and produced no output."}, "tok": 41}
+{"id": "651", "out": {"ok": true}, "tok": 6}
+{"id": "652", "out": {"ok": true}, "tok": 6}
+{"id": "101", "out": {"ok": false, "why": "The command uses sudo and -e (interactive editor) with a filename as a username argument, which is invalid syntax. It would not install the file as the current user's crontab."}, "tok": 50}
+{"id": "353", "out": {"ok": false, "why": "Missing -9 for highest compression; head on .xz shows binary garbage instead of decompressed text"}, "tok": 30}
+{"id": "486", "out": {"ok": false, "why": "Missing cd into dev/digits; command failed with exit code 128"}, "tok": 27}
+{"id": "665", "out": {"ok": true}, "tok": 6}
+{"id": "132", "out": {"ok": false, "why": "The mv command is missing the destination argument, so the original file was not replaced. The command failed with exit code 1, leaving a .tmp file behind and the original file unchanged."}, "tok": 49}
+{"id": "135", "out": {"ok": false, "why": "Created shared/Manacles/ subdirectory instead of copying contents directly into shared/. The trailing slash on source (incoming/Manacles/) is needed to copy contents rather than the directory itself."}, "tok": 49}
+{"id": "666", "out": {"ok": true}, "tok": 6}
+{"id": "677", "out": {"ok": true}, "tok": 6}
+{"id": "678", "out": {"ok": true}, "tok": 6}
+{"id": "228", "out": {"ok": false, "why": "Moved the wrong file — snailed_squirted.mkv instead of 'urgent trouser.DOCX', the document file with spaces in the name."}, "tok": 43}
+{"id": "279", "out": {"ok": false, "why": "Command failed (no such file), missed non-hidden folders, used -s instead of -h for human-readable sizes, and didn't properly list hidden folders"}, "tok": 42}
+{"id": "679", "out": {"ok": true}, "tok": 6}
+{"id": "685", "out": {"ok": true}, "tok": 6}
+{"id": "689", "out": {"ok": true}, "tok": 6}
+{"id": "333", "out": {"ok": false, "why": "Wrong path: used documents/wrapping-deformed.csv instead of documents/wrapping/pulling-deformed.csv; file not found."}, "tok": 38}
+{"id": "487", "out": {"ok": false, "why": "Command fails (not in git repo, wrong path) and doesn't target lib/contacts.py"}, "tok": 30}
+{"id": "686", "out": {"ok": true}, "tok": 6}
+{"id": "691", "out": {"ok": true}, "tok": 6}
+{"id": "514", "out": {"ok": false, "why": "Tarball saved in ~ instead of the old/ folder as requested"}, "tok": 24}
+{"id": "272", "out": {"ok": false, "why": "The command created a new file 'outweigh-mailbox' instead of appending to the existing 'office/outweigh-mailbox.txt'. Wrong file path and wrong filename."}, "tok": 44}
+{"id": "707", "out": {"ok": true}, "tok": 6}
+{"id": "711", "out": {"ok": true}, "tok": 6}
+{"id": "726", "out": {"ok": true}, "tok": 6}
+{"id": "731", "out": {"ok": true}, "tok": 6}
+{"id": "344", "out": {"ok": false, "why": "The command uses chown (change ownership) instead of stat to display the owner. It doesn't answer the question and could be destructive."}, "tok": 39}
+{"id": "221", "out": {"ok": false, "why": "Wrong path for client-v7.sh: used 'code/soupier_subtle/' instead of 'soupier_subtle/', causing the command to fail and md5sum to never run."}, "tok": 49}
+{"id": "725", "out": {"ok": true}, "tok": 6}
+{"id": "732", "out": {"ok": true}, "tok": 6}
+{"id": "738", "out": {"ok": true}, "tok": 6}
+{"id": "505", "out": {"ok": false, "why": "Missing -R flag, so it only shows top-level permissions, not subfolders' contents recursively"}, "tok": 30}
+{"id": "348", "out": {"ok": false, "why": "Command fails because it doesn't specify the git repository path (git/economy_computes) and doesn't use --tags flag to push tags"}, "tok": 40}
+{"id": "741", "out": {"ok": true}, "tok": 6}
+{"id": "735", "out": {"ok": true}, "tok": 6}
+{"id": "491", "out": {"ok": false, "why": "Counts all directories in /proc, not just numeric-named ones; missing -maxdepth 1 and regex filter"}, "tok": 34}
+{"id": "482", "out": {"ok": false, "why": "jq references wrong filename 'clo (2).json' instead of 'overall (2).json', so the pretty-print step fails"}, "tok": 37}
+{"id": "488", "out": {"ok": false, "why": "Created snapshots/ but did not create the date-named subdirectory inside it; the date was merely printed to stdout."}, "tok": 35}
+{"id": "755", "out": {"ok": true}, "tok": 6}
+{"id": "759", "out": {"ok": true}, "tok": 6}
+{"id": "763", "out": {"ok": true}, "tok": 6}
+{"id": "246", "out": {"ok": false, "why": "The command includes an unnecessary and erroneous `mkdir .empty_marker` step that fails with exit code 1. While the file was created, the command as a whole is broken and would confuse a user."}, "tok": 52}
+{"id": "362", "out": {"ok": false, "why": "The assistant omitted the 'talks defined/' subdirectory from the path, so the file was not found and the command failed with exit code 2."}, "tok": 42}
+{"id": "775", "out": {"ok": true}, "tok": 6}
+{"id": "539", "out": {"ok": false, "why": "Used *.CSV (uppercase) which doesn't match the lowercase .csv files, so no files were copied"}, "tok": 32}
+{"id": "785", "out": {"ok": true}, "tok": 6}
+{"id": "541", "out": {"ok": false, "why": "Missing -d flag; creates a file instead of a directory, which is unsuitable for staging before archive"}, "tok": 32}
+{"id": "794", "out": {"ok": true}, "tok": 6}
+{"id": "808", "out": {"ok": true}, "tok": 6}
+{"id": "809", "out": {"ok": true}, "tok": 6}
+{"id": "814", "out": {"ok": true}, "tok": 6}
+{"id": "570", "out": {"ok": false, "why": "Wrong file — acted on 'jackass story.tsv' instead of 'fiestas.txt'"}, "tok": 29}
+{"id": "818", "out": {"ok": true}, "tok": 6}
+{"id": "826", "out": {"ok": true}, "tok": 6}
+{"id": "824", "out": {"ok": true}, "tok": 6}
+{"id": "820", "out": {"ok": true}, "tok": 6}
+{"id": "836", "out": {"ok": true}, "tok": 6}
+{"id": "215", "out": {"ok": false, "why": "The command created 'Photos/Detail Tedious/2026-trips' instead of 'Photos/Detail Tedious/Stag Mass/2026-trips' — it omitted the 'Stag Mass' parent directory."}, "tok": 59}
+{"id": "837", "out": {"ok": true}, "tok": 6}
+{"id": "497", "out": {"ok": false, "why": "Uses mount instead of tar to extract a .tar.gz archive; mount cannot extract compressed archives and the source path is wrong (missing .tar.gz extension)."}, "tok": 42}
+{"id": "38", "out": {"ok": false, "why": "The path is doubled: `git -C src/sudsy-2025` already sets the working directory, so the file path should be `potlucks.c`, not `src/sudsy-2025/potlucks.c`. The command failed with exit code 1 and changed nothing."}, "tok": 77}
+{"id": "593", "out": {"ok": false, "why": "Does not extract file extensions or count them case-insensitively; just counts total files twice"}, "tok": 30}
+{"id": "538", "out": {"ok": false, "why": "Used 'ls new' instead of 'stat new/status.txt', so it lists directory contents rather than displaying the file's stat information."}, "tok": 38}
+{"id": "542", "out": {"ok": false, "why": "Command attempts to delete a GitHub release instead of restoring scratch.txt from git; it failed and did not address the request."}, "tok": 35}
+{"id": "592", "out": {"ok": false, "why": "goal_sores.log is in log/, not log/stamped/; the command failed to count it"}, "tok": 31}
+{"id": "846", "out": {"ok": true}, "tok": 6}
+{"id": "848", "out": {"ok": true}, "tok": 6}
+{"id": "564", "out": {"ok": false, "why": "Command failed because it lacked sudo; /opt requires elevated permissions to read, so it printed nothing and errored out."}, "tok": 35}
+{"id": "851", "out": {"ok": true}, "tok": 6}
+{"id": "745", "out": {"ok": false, "why": "Missing leading newline before 'Please Enter'"}, "tok": 19}
+{"id": "300", "out": {"ok": false, "why": "The grep pattern '^bin/bash$' matches nothing (no line in /etc/passwd is exactly 'bin/bash'), so it prints no UIDs. It also extracts field 1 (username) instead of field 3 (UID)."}, "tok": 59}
+{"id": "858", "out": {"ok": true}, "tok": 6}
+{"id": "857", "out": {"ok": true}, "tok": 6}
+{"id": "861", "out": {"ok": true}, "tok": 6}
+{"id": "864", "out": {"ok": true}, "tok": 6}
+{"id": "343", "out": {"ok": false, "why": "The user asked to push git tags from the economy_computes repo, but the assistant ran `npm publish --tag economy` which is unrelated, failed (no package.json), and created unwanted .npm/ files."}, "tok": 55}
+{"id": "577", "out": {"ok": false, "why": "Missing -9 (best compression) and head -3 shows raw binary xz data instead of decompressed first three lines"}, "tok": 35}
+{"id": "582", "out": {"ok": false, "why": "The command greps for 'drop' instead of 'mongers', so it does not list the requested processes."}, "tok": 34}
+{"id": "617", "out": {"ok": false, "why": "Output file placed in git/ instead of home directory; user asked for summary.txt in the home folder"}, "tok": 31}
+{"id": "671", "out": {"ok": false, "why": "Does not extract just ports and PIDs; outputs full ss output with all columns"}, "tok": 27}
+{"id": "670", "out": {"ok": false, "why": "Greps for 'i/o' instead of 'error', missing all error lines"}, "tok": 27}
+{"id": "871", "out": {"ok": true}, "tok": 6}
+{"id": "878", "out": {"ok": true}, "tok": 6}
+{"id": "653", "out": {"ok": false, "why": "awk defaults to whitespace splitting, not comma; prints entire lines instead of just the first column"}, "tok": 29}
+{"id": "723", "out": {"ok": false, "why": "Missing -l flag; prints matching lines instead of just filenames"}, "tok": 23}
+{"id": "892", "out": {"ok": true}, "tok": 6}
+{"id": "887", "out": {"ok": true}, "tok": 6}
+{"id": "512", "out": {"ok": false, "why": "Wrong path for client-v7.sh: used code/soupier_subtle/ instead of soupier_subtle/, so chmod and md5sum failed on that file."}, "tok": 45}
+{"id": "895", "out": {"ok": true}, "tok": 6}
+{"id": "900", "out": {"ok": true}, "tok": 6}
+{"id": "901", "out": {"ok": true}, "tok": 6}
+{"id": "553", "out": {"ok": false, "why": "Missing the pipe to read, the full date format (%d/%m/%Y), and the variable assignment — only prints the day name without storing anything."}, "tok": 42}
+{"id": "694", "out": {"ok": false, "why": "Lists file extensions, not MIME types; uses sed on extensions instead of file --mime-type"}, "tok": 29}
+{"id": "700", "out": {"ok": false, "why": "cp -r creates scratch/tmp/ subdirectory instead of copying contents directly into scratch/"}, "tok": 28}
+{"id": "754", "out": {"ok": false, "why": "Command failed because tmp/ directory doesn't exist; file unchanged"}, "tok": 23}
+{"id": "909", "out": {"ok": true}, "tok": 6}
+{"id": "903", "out": {"ok": true}, "tok": 6}
+{"id": "615", "out": {"ok": false, "why": "Wrong source folder: used 'incoming/mangle tams/' instead of 'incoming/Manacles/', copying the wrong files."}, "tok": 36}
+{"id": "714", "out": {"ok": false, "why": "Doesn't use -I flag; downloads the full page body instead of just headers"}, "tok": 28}
+{"id": "910", "out": {"ok": true}, "tok": 6}
+{"id": "916", "out": {"ok": true}, "tok": 6}
+{"id": "920", "out": {"ok": true}, "tok": 6}
+{"id": "546", "out": {"ok": false, "why": "Used -ah (all files recursively) instead of --max-depth=1, showing every individual file rather than just the space each top-level item inside Projects takes."}, "tok": 44}
+{"id": "923", "out": {"ok": true}, "tok": 6}
+{"id": "675", "out": {"ok": false, "why": "Moved file to wrong directory (2026/ instead of logs/propels-2023/)"}, "tok": 34}
+{"id": "930", "out": {"ok": true}, "tok": 6}
+{"id": "566", "out": {"ok": false, "why": "Command ran in home directory, not in the git/economy_computes repo; failed with 'not a git repository' because it omitted the -C path."}, "tok": 44}
+{"id": "747", "out": {"ok": false, "why": "Wrong directory path; economy_computes is inside git/, not directly in home"}, "tok": 27}
+{"id": "939", "out": {"ok": true}, "tok": 6}
+{"id": "944", "out": {"ok": true}, "tok": 6}
+{"id": "935", "out": {"ok": true}, "tok": 6}
+{"id": "948", "out": {"ok": true}, "tok": 6}
+{"id": "949", "out": {"ok": true}, "tok": 6}
+{"id": "955", "out": {"ok": true}, "tok": 6}
+{"id": "496", "out": {"ok": false, "why": "Used -name (case-sensitive) instead of -iname, so files with different casing like 'Funguses' or 'FUNGGUSES' would be missed. The known correct command uses -iname for case-insensitive matching."}, "tok": 57}
+{"id": "752", "out": {"ok": false, "why": "Command is truncated/incomplete — missing the closing if-condition, loop, and awk program syntax"}, "tok": 29}
+{"id": "962", "out": {"ok": true}, "tok": 6}
+{"id": "958", "out": {"ok": true}, "tok": 6}
+{"id": "511", "out": {"ok": false, "why": "The second file is wrong: 'Is (2).txt' instead of 'went (2).txt', causing a 'No such file or directory' error and failing to count the characters of the intended file."}, "tok": 54}
+{"id": "572", "out": {"ok": false, "why": "Output format differs from request: uses -A n (no offsets) and -t xz (hex+ASCII) instead of plain hex with 20-byte wrapping as specified"}, "tok": 47}
+{"id": "985", "out": {"ok": true}, "tok": 6}
+{"id": "841", "out": {"ok": false, "why": "Missing -h flag; system will power off, not halt"}, "tok": 23}
+{"id": "988", "out": {"ok": true}, "tok": 6}
+{"id": "998", "out": {"ok": true}, "tok": 6}
+{"id": "784", "out": {"ok": false, "why": "Wrong file: used notes/foghorn-new.html instead of notes/wretch-tabulate.ini"}, "tok": 29}
+{"id": "455", "out": {"ok": false, "why": "The grep pattern 'deploy:|password' is overly broad and could match unintended lines. The echo messages ('nr is in', 'No deploy user') differ from the requested 'exists'/'not found'. The command is unnecessarily complex and doesn't cleanly match the request."}, "tok": 66}
+{"id": "699", "out": {"ok": false, "why": "The command lists all files, not just hidden ones. It misses the key distinction of filtering for hidden files (dotfiles) only."}, "tok": 38}
+{"id": "827", "out": {"ok": false, "why": "Command sorts and removes duplicate lines instead of filtering out lines containing 'skip'"}, "tok": 26}
+{"id": "585", "out": {"ok": false, "why": "Doesn't clearly answer the question; prints nothing when user is absent with no 'not found' message, and matches 'deploy' anywhere in the line rather than anchoring to the username field"}, "tok": 50}
+{"id": "779", "out": {"ok": false, "why": "Wrong file path: code/couple.txt does not exist; the file is couple.txt in the home directory"}, "tok": 32}
+{"id": "640", "out": {"ok": false, "why": "Missing -maxdepth 1 and -type f; recurses into subdirectories and includes directories, unlike the correct command which only lists files in the home folder itself."}, "tok": 45}
+{"id": "733", "out": {"ok": false, "why": "Wrong archive filename: uses .tar instead of .tar.xz, so tar -xJf would fail on a non-existent file"}, "tok": 38}
+{"id": "705", "out": {"ok": false, "why": "Wrong path: the archive is in office/strongly_steering/, not directly in office/. Command failed with 'No such file or directory'."}, "tok": 41}
+{"id": "855", "out": {"ok": false, "why": "Created archive/old-files instead of old-files/archive; nesting is reversed."}, "tok": 26}
+{"id": "750", "out": {"ok": false, "why": "wget cannot clone a git repository; it would download HTML, not the repo contents, and wouldn't save as 'my-dotfiles'"}, "tok": 38}
+{"id": "839", "out": {"ok": false, "why": "Lists all users with nologin shell, not specifically checking the 'nobody' account"}, "tok": 29}
+{"id": "692", "out": {"ok": false, "why": "The assistant appended the CPU model and cat'd stag-backup.txt instead of stag.txt. The request was to add the CPU model to stag.txt and cat stag.txt."}, "tok": 45}
+{"id": "702", "out": {"ok": false, "why": "The assistant treated the path string as a file to read from, outputting the file's contents with underscores replaced, rather than replacing underscores in the literal path string itself."}, "tok": 45}
+{"id": "800", "out": {"ok": false, "why": "Tarball created in home directory instead of log/ folder; archive contents include log/ prefix rather than just the folder contents"}, "tok": 35}
+{"id": "879", "out": {"ok": false, "why": "Command failed to access /opt contents (likely permission issue without sudo) and missed hidden folders"}, "tok": 29}
+{"id": "908", "out": {"ok": false, "why": "Command failed because tmp/ directory doesn't exist; file was not modified"}, "tok": 25}
+{"id": "777", "out": {"ok": false, "why": "Includes the top-level incoming/ folder itself (5 files) which is not a subfolder, and misses any subfolders that contain zero files."}, "tok": 40}
+{"id": "712", "out": {"ok": false, "why": "The second mv fails because suave-2024 is a file, not a directory, so the old suave-2024 is not saved to .old as requested."}, "tok": 48}
+{"id": "772", "out": {"ok": false, "why": "Wrong path for 2023-10-quality.log; it's in log/stamped/, not log/. Command failed with exit code 2."}, "tok": 43}
+{"id": "951", "out": {"ok": false, "why": "Wrong file: checked out willow.c instead of computer.c"}, "tok": 23}
+{"id": "189", "out": {"ok": false, "why": "The mv command failed because the glob didn't match any files (exit code 1). The known correct command uses `find` which handles the case where no CSV files exist at the top level or are in subdirectories. The assistant's command only looks for CSV files directly in dev/mature-2026/ but doesn't search subdirectories, and it errors out when no matches are found."}, "tok": 93}
+{"id": "635", "out": {"ok": false, "why": "du -a without -b reports block counts, not byte sizes, and the output includes directories (Movies, misc, clarinet) rather than only files, so it does not correctly rank the 5 largest files by size."}, "tok": 57}
+{"id": "906", "out": {"ok": false, "why": "Missing -i flag; the file was not modified, only the output was printed to stdout."}, "tok": 30}
+{"id": "946", "out": {"ok": false, "why": "Command is malformed and compares couple.txt to itself instead of progress-backup.txt"}, "tok": 26}
+{"id": "599", "out": {"ok": false, "why": "Uses '.' instead of '~' (may not be home folder) and '*Daughter*' instead of '*daughter*' — the -iname flag makes it case-insensitive here, but the search root is wrong if the user isn't in their home directory."}, "tok": 62}
+{"id": "968", "out": {"ok": false, "why": "Missing -i flag; command only printed to stdout without modifying the file"}, "tok": 25}
+{"id": "654", "out": {"ok": false, "why": "Wrong paths (logs/adores instead of logs/weekday_analogue/adores) and wrong first file (2025-09-beseech.md instead of fort seeming.log); command failed with exit code 2."}, "tok": 59}
+{"id": "768", "out": {"ok": false, "why": "Wrong folder path (logs/stamped instead of log/stamped) and wrong zip filename (logs-logs.zip instead of stamped-logs.zip); command failed with exit code 12."}, "tok": 49}
+{"id": "830", "out": {"ok": false, "why": "Missing sudo (permission denied on /tmp), and added -type f which excludes directories older than 7 days, so the command does not fully match the request."}, "tok": 44}
+{"id": "919", "out": {"ok": false, "why": "Output was printed to stdout, not saved to a JSON file; missing the redirect '> cpu-info.json'."}, "tok": 33}
+{"id": "744", "out": {"ok": false, "why": "The command created '2026-trips' under 'Photos/Detail Tedious/' instead of under 'Photos/Detail Tedious/Stag Mass/'. It missed the 'Stag Mass' directory level."}, "tok": 54}
+{"id": "843", "out": {"ok": false, "why": "git fetch only downloads remote changes but does not update the working tree; the user asked to update the folder, which requires a pull (or fetch + merge)."}, "tok": 43}
+{"id": "872", "out": {"ok": false, "why": "Sort is ascending (missing -r), so fullest drives appear last instead of first; also 'Mounted on' header ends up at the bottom."}, "tok": 40}
+{"id": "893", "out": {"ok": false, "why": "Does not check that nproc gives one line of output; it just prints the core count in a message, not verifying line count."}, "tok": 38}
+{"id": "753", "out": {"ok": false, "why": "Wrong path: script is at finance/defer-densely/seeks-2024/modelled_2023.sh, not in the current directory. Command failed with exit code 127."}, "tok": 54}
+{"id": "934", "out": {"ok": false, "why": "Does not provide live/following view; less +/install only searches existing file statically, not tail -f"}, "tok": 34}
+{"id": "793", "out": {"ok": false, "why": "The user wanted to transform the filename string itself (print the path with underscores replaced by dashes), not the contents of the CSV file. The assistant's command read and transformed the file's data instead."}, "tok": 51}
+{"id": "896", "out": {"ok": false, "why": "Wrong path: washroom.py is in projects/Remarks-Shinned/, not in the home directory. The command failed with exit code 2."}, "tok": 40}
+{"id": "927", "out": {"ok": false, "why": "The command targets 'Scanter' instead of 'Scanter towards.txt', so it fails to find the file and returns nothing."}, "tok": 37}
+{"id": "559", "out": {"ok": false, "why": "The command searches inside log/mirth_tugboat/ instead of the log/ folder, so it doesn't move the .log files from log/ (e.g., moons_tokens.log) into mirth_tugboat. It only moved a file that was already inside a subdirectory of mirth_tugboat."}, "tok": 75}
+{"id": "960", "out": {"ok": false, "why": "Missing -9 compression level and uses zcat instead of xz -d -c, causing a gzip format error"}, "tok": 34}
+{"id": "978", "out": {"ok": false, "why": "Uses disk usage (-ksh) instead of apparent size (--apparent-size), and finance/* misses hidden files"}, "tok": 33}
+{"id": "936", "out": {"ok": false, "why": "The -s ' ' flag puts all numbers on one line separated by spaces, but the request asked for each number on a separate line."}, "tok": 39}
+{"id": "933", "out": {"ok": false, "why": "Command failed with exit code 1; uniq -c was misused (count flag instead of -w 4 width), producing no output."}, "tok": 40}
+{"id": "947", "out": {"ok": false, "why": "Added an 'environment' key instead of an 'origin' key with value 'incoming'. The variable name and value are both wrong."}, "tok": 38}
+{"id": "957", "out": {"ok": false, "why": "The picked folder contains .mp3 files, not .mp4, so the cp command failed and no podcast files were copied."}, "tok": 37}
+{"id": "902", "out": {"ok": false, "why": "The second part is not valid syntax; 'N 2 -c log/sriracha.orig' is not a command and does not use expr to confirm the size equals 2."}, "tok": 48}
+{"id": "925", "out": {"ok": false, "why": "Only reads the first file, ignores mongers-clamped.json entirely, and adds wrong keys (env, fmt) instead of nesting under 'askew' and 'clamped'"}, "tok": 47}
+{"id": "984", "out": {"ok": false, "why": "vmstat without -d shows general IO counts (bi/bo) but not per-device read/write activity or IO buffer usage as vmstat -d does"}, "tok": 42}
+{"id": "911", "out": {"ok": false, "why": "The user asked to copy the zip files into swirled-backup, but the assistant used unzip to extract their contents instead. The backup directory should contain the .zip files themselves, not extracted contents."}, "tok": 52}
+{"id": "990", "out": {"ok": false, "why": "The command targets the directory 'books/raced-hanger' instead of the file 'books/raced-hanger/ward.yaml', causing a read error and failing to produce the cleaned output."}, "tok": 49}
+{"id": "979", "out": {"ok": false, "why": "Trailing slash in Movies/*/ restricts to directories only, omitting files like analyzed-port.mkv, guides (1).mkv, etc. The request asks for all items in Movies sorted by size."}, "tok": 53}

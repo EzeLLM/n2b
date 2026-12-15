@@ -1,0 +1,1 @@
+{"name": "r2-cand24", "final_dev_loss": {"pre2-d20-ep24-s0": 0.2111}, "best_dev_loss": {"pre2-d20-ep24-s0": 0.1522}, "best_step": {"pre2-d20-ep24-s0": 33000}, "steps": 97752, "seconds": 5193.6}

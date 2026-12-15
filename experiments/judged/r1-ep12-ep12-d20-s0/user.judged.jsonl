@@ -1,0 +1,10 @@
+{"id": "62", "out": {"ok": true}, "tok": 6}
+{"id": "74", "out": {"ok": false, "why": "Only updates package lists, does not upgrade installed packages"}, "tok": 21}
+{"id": "44", "out": {"ok": false, "why": "Prints all numbers sorted descending instead of just the biggest one"}, "tok": 23}
+{"id": "60", "out": {"ok": false, "why": "Command only counts lines; it does not change lang=en to lang=fr"}, "tok": 26}
+{"id": "46", "out": {"ok": false, "why": "Unnecessarily lowercases the file contents, which is destructive and not part of the request."}, "tok": 30}
+{"id": "35", "out": {"ok": false, "why": "Missing -l flag; prints matching lines instead of just filenames, which is not what was asked for."}, "tok": 32}
+{"id": "71", "out": {"ok": false, "why": "'cal tomorrow' is invalid; cal does not accept a date string as an argument and will error or produce unexpected output"}, "tok": 34}
+{"id": "41", "out": {"ok": false, "why": "Missing -n flag; output is lexicographic, not numeric (e.g., 102 before 17)"}, "tok": 37}
+{"id": "33", "out": {"ok": false, "why": "grep 'error' is case-sensitive and doesn't match 'ERROR' lines, so it returns 0 instead of the actual error count."}, "tok": 39}
+{"id": "38", "out": {"ok": false, "why": "The command assumes the file is in data/ rather than searching for it. It only works because the file happens to be there; it doesn't fulfill the request to find where config.json is."}, "tok": 50}

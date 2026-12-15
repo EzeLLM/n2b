@@ -1,0 +1,1 @@
+{"name": "r2-v3/_v3-d0-s0", "final_dev_loss": {"v3-d0-s0": 0.2135}, "best_dev_loss": {"v3-d0-s0": 0.1812}, "best_step": {"v3-d0-s0": 15000}, "steps": 24438, "seconds": 1279.8}

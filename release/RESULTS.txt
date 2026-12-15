@@ -1,0 +1,22 @@
+# 0.7699 experiments/r9-final-v4/final-v4-s0.pt
+# 0.7685 experiments/r9-final-s1/final-v3-s1.pt
+# 0.7660 experiments/r9-final-s0/final-v3-s0.pt
+# 0.7564 experiments/r9-final-v5/final-v5-s0.pt
+choice overridden with SHIP=experiments/r9-final-v5/final-v5-s0.pt
+shipping: experiments/r9-final-v5/final-v5-s0.pt
+manual: {'pages': 6487, 'examples': 30545, 'terms': 11010, 'bytes': 3369681}
+--- files
+       574  NOTICE.txt
+   3369681  docs.tsv
+  24588991  model.n2b
+   2687872  n2b
+    111906  tiktoken.bpe
+       297  tiktoken.json
+--- download: 24199915 bytes (24M); unpacked: 30755225 bytes
+{"split": "user", "n": 92, "asked_or_none_in_pytorch": 1, "compared": 91, "same_command": 90, "harness_match": 0.8913, "pytorch_match": 0.8913, "seconds_median": 0.34, "seconds_p90": 0.5, "seconds_max": 0.91}
+{"split": "user2", "n": 69, "asked_or_none_in_pytorch": 3, "compared": 66, "same_command": 66, "harness_match": 0.8551, "pytorch_match": 0.8551, "seconds_median": 0.41, "seconds_p90": 0.89, "seconds_max": 1.24}
+{"split": "dev_v2", "n": 300, "asked_or_none_in_pytorch": 14, "compared": 286, "same_command": 275, "harness_match": 0.6333, "pytorch_match": 0.64, "seconds_median": 0.56, "seconds_p90": 1.27, "seconds_max": 1.93}
+{"split": "dev", "n": 270, "asked_or_none_in_pytorch": 3, "compared": 267, "same_command": 263, "harness_match": 0.7444, "pytorch_match": 0.7481, "seconds_median": 0.53, "seconds_p90": 1.09, "seconds_max": 1.65}
+{"split": "dev_here", "n": 300, "asked_or_none_in_pytorch": 4, "compared": 296, "same_command": 285, "harness_match": 0.7333, "pytorch_match": 0.7233, "seconds_median": 0.52, "seconds_p90": 1.06, "seconds_max": 1.75}
+=== Tue Dec 15 08:25:09 AM +03 2026 ship finished
+=== Tue Dec 15 08:28:13 AM +03 2026 binary rebuilt without build-machine paths in it (same code); user and user2 checked again: 0.8913 and 0.8551

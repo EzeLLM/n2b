@@ -1,0 +1,10 @@
+{"id": "62", "out": {"ok": true}, "tok": 6}
+{"id": "44", "out": {"ok": false, "why": "Prints all numbers sorted, not just the biggest one"}, "tok": 22}
+{"id": "74", "out": {"ok": false, "why": "Missing 'apt update' step to refresh package lists before upgrading"}, "tok": 23}
+{"id": "71", "out": {"ok": false, "why": "Shows today's date, not tomorrow's; missing -d tomorrow"}, "tok": 24}
+{"id": "75", "out": {"ok": false, "why": "dnf is not the package manager for apt-based systems; would fail"}, "tok": 25}
+{"id": "54", "out": {"ok": false, "why": "Only counts jpg files directly in Photos/, not recursively in subdirectories like the correct command does"}, "tok": 29}
+{"id": "60", "out": {"ok": false, "why": "The command only sets a shell environment variable; it does not modify the settings.ini file at all."}, "tok": 31}
+{"id": "33", "out": {"ok": false, "why": "The command searches for lowercase 'error' but the log uses uppercase 'ERROR', so it returns 0 instead of the correct count."}, "tok": 38}
+{"id": "41", "out": {"ok": false, "why": "Missing -n flag causes lexicographic sort, not numeric. 17 appears after 164, 9 appears near the end."}, "tok": 41}
+{"id": "38", "out": {"ok": false, "why": "The command assumes the file is in data/ rather than searching for it. It only works because the file happens to be there; it would fail to find config.json if it were elsewhere. The user asked 'where is the file called config.json' without specifying a location, so a proper search (like find) is needed."}, "tok": 77}

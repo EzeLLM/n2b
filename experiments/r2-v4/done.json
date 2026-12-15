@@ -1,0 +1,1 @@
+{"name": "r2-v4", "final_dev_loss": {"v4-d20-s0": 0.1553}, "best_dev_loss": {"v4-d20-s0": 0.1512}, "best_step": {"v4-d20-s0": 18000}, "steps": 25410, "seconds": 1357.7}

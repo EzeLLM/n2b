@@ -1,0 +1,941 @@
+{"id": "fixed027v5:57104036", "out": {"command": "printenv"}, "tok": 8}
+{"id": "fixed023v4:1699999", "out": {"command": "id"}, "tok": 7}
+{"id": "fixed023v3:22039101", "out": {"command": "id"}, "tok": 7}
+{"id": "fixed030v1:69998408", "out": {"command": "echo $HOME"}, "tok": 9}
+{"id": "fixed111v3:32017264", "out": {"command": "git diff"}, "tok": 8}
+{"id": "fixed027v0:25556333", "out": {"command": "printenv"}, "tok": 8}
+{"id": "fixed005v4:7955552", "out": {"command": "date"}, "tok": 7}
+{"id": "fixed050v3:77076181", "out": {"command": "systemctl status"}, "tok": 9}
+{"id": "fixed013v4:82470970", "out": {"command": "uname -r"}, "tok": 9}
+{"id": "fixed020v3:94304117", "out": {"command": "lsusb"}, "tok": 8}
+{"id": "fixed144v2:32806164", "out": {"command": "git checkout -- ."}, "tok": 10}
+{"id": "fixed017v3:57482871", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "b483f41eef4b3c92-8:77905563", "out": {"command": "git stash pop"}, "tok": 9}
+{"id": "fixed109v2:95451592", "out": {"command": "git log -1"}, "tok": 10}
+{"id": "fixed031v4:27093382", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed031v4:1054622", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed138v0:69468564", "out": {"command": "git stash list"}, "tok": 9}
+{"id": "fixed115v2:2644644", "out": {"command": "git add ."}, "tok": 9}
+{"id": "fixed061v1:78058684", "out": {"command": "ls -a"}, "tok": 9}
+{"id": "fixed097v5:72053273", "out": {"command": "pip list"}, "tok": 8}
+{"id": "fixed023v4:20629508", "out": {"command": "id"}, "tok": 7}
+{"id": "fixed162v2:88940884", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed054v4:31869096", "out": {"command": "sudo dmesg"}, "tok": 10}
+{"id": "fixed031v1:62773372", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed065v5:53294932", "out": {"command": "ls -lS"}, "tok": 10}
+{"id": "fixed113v2:93133164", "out": {"command": "git diff HEAD"}, "tok": 9}
+{"id": "fixed030v1:48557636", "out": {"command": "echo $HOME"}, "tok": 9}
+{"id": "fixed139v5:69301234", "out": {"command": "git stash drop"}, "tok": 9}
+{"id": "80cbe7c5dc1265e3-8:40040096", "out": {"command": "git stash drop stash@{3}"}, "tok": 14}
+{"id": "c817c5e794459348-11:60957292", "out": {"command": "git config --unset user.email"}, "tok": 12}
+{"id": "694c1225e586f015-2:24181807", "out": {"command": "git remote remove qa-server"}, "tok": 11}
+{"id": "fixed117v3:10059116", "out": {"command": "git add -u"}, "tok": 10}
+{"id": "fixed138v4:26096413", "out": {"command": "git stash list"}, "tok": 9}
+{"id": "fixed017v3:22743960", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed097v0:78806000", "out": {"command": "pip list"}, "tok": 8}
+{"id": "fixed032v0:12613728", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed022v0:96387225", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "fixed049v5:36875592", "out": {"command": "vmstat"}, "tok": 8}
+{"id": "6ae9ec813a1631d3-6:28340079", "out": {"command": "git push origin --delete feature/legacy-ui"}, "tok": 15}
+{"id": "fixed116v2:24085364", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed037v5:58696704", "out": {"command": "timedatectl"}, "tok": 10}
+{"id": "fixed063v4:9834882", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "80cbe7c5dc1265e3-8:37499300", "out": {"command": "git stash drop stash@{3}"}, "tok": 14}
+{"id": "fixed041v0:689841", "out": {"command": "cat /proc/meminfo"}, "tok": 12}
+{"id": "fixed096v5:84444472", "out": {"command": "sudo snap refresh"}, "tok": 9}
+{"id": "051bfbbb58f837e6-1:74203011", "out": {"command": "git diff --staged config/database.yml"}, "tok": 14}
+{"id": "2965b43eda417a70-10:85746300", "out": {"command": "git branch --list 'release/*'"}, "tok": 14}
+{"id": "fixed041v5:94798416", "out": {"command": "cat /proc/meminfo"}, "tok": 12}
+{"id": "fixed044v4:75996204", "out": {"command": "top -o %CPU"}, "tok": 11}
+{"id": "86e70569b253adfc-11:91368209", "out": {"command": "git remote prune origin"}, "tok": 10}
+{"id": "e7a050e7d4d4925b-8:70663760", "out": {"command": "mv tests/test_auth.py tests/test_login.py"}, "tok": 15}
+{"id": "02964abc5716c4e2-3:10142619", "out": {"command": "git tag -d legacy-v0.9"}, "tok": 15}
+{"id": "fixed034v2:91660175", "out": {"command": "alias"}, "tok": 7}
+{"id": "fixed038v0:51057457", "out": {"command": "hostname && uname -a && cat /etc/os-release"}, "tok": 17}
+{"id": "fixed158v3:55005604", "out": {"command": "git shortlog -sn --all"}, "tok": 13}
+{"id": "40008357f8343ecb-1:70242416", "out": {"command": "git rm --cached src/deprecated/auth_helper.py"}, "tok": 16}
+{"id": "c817c5e794459348-0:78584184", "out": {"command": "git config user.name \"Yuki Tanaka\""}, "tok": 16}
+{"id": "fixed121v4:37247540", "out": {"command": "git pull --rebase"}, "tok": 11}
+{"id": "fixed066v1:91110208", "out": {"command": "ls -R"}, "tok": 9}
+{"id": "fixed035v3:55464170", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "fixed057v0:16772519", "out": {"command": "crontab -e"}, "tok": 11}
+{"id": "fixed132v4:21631697", "out": {"ask": "Which project directory should I check? Please provide the path to the repository."}, "tok": 21}
+{"id": "70d3671510f9d959-2:39044172", "out": {"command": "{\"command\": \"git checkout feature/oauth-login -- lib/auth/token.rb\"}"}, "tok": 21}
+{"id": "02964abc5716c4e2-6:64393707", "out": {"command": "git tag feature-beta 9e4b1f0"}, "tok": 18}
+{"id": "a6d5172310597943-0:2666916", "out": {"command": "git add src/auth/token.go"}, "tok": 12}
+{"id": "fixed141v4:80822974", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed058v5:2891996", "out": {"command": "pwd"}, "tok": 7}
+{"id": "139c0caab283f24c-8:11455705", "out": {"command": "git stash push --include-untracked -m 'half-done search feature'"}, "tok": 21}
+{"id": "694c1225e586f015-0:741756", "out": {"command": "git remote add staging git@staging.internal:api/auth-service.git"}, "tok": 20}
+{"id": "7f202ee365db8247-9:20047416", "out": {"command": "git log -1 -p -- src/scheduler/cron.ts"}, "tok": 19}
+{"id": "fixed016v3:41970076", "out": {"command": "lsb_release -a"}, "tok": 11}
+{"id": "fixed114v3:6015820", "out": {"command": "git diff --stat"}, "tok": 10}
+{"id": "fixed051v3:87438704", "out": {"command": "systemctl --failed"}, "tok": 10}
+{"id": "fixed155v2:64928379", "out": {"command": "git merge --abort"}, "tok": 10}
+{"id": "fixed047v0:5309292", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "fixed052v3:59187830", "out": {"command": "systemctl list-units --type=service --state=loaded"}, "tok": 19}
+{"id": "fixed044v2:25008393", "out": {"command": "ps aux --sort=-%cpu | head -20"}, "tok": 18}
+{"id": "b8aed2c81428a8c0-9:32285448", "out": {"command": "git checkout hotfix/staging -- docs/deployment.md"}, "tok": 17}
+{"id": "fixed108v0:32140648", "out": {"command": "git log -p"}, "tok": 10}
+{"id": "fixed161v4:65935458", "out": {"command": "git config --list"}, "tok": 10}
+{"id": "fixed067v5:48979480", "out": {"command": "ls -d */"}, "tok": 10}
+{"id": "fixed159v1:31743804", "out": {"command": "git reflog"}, "tok": 9}
+{"id": "0583ffe4ddb83cfa-2:46253152", "out": {"command": "git config --global user.name \"Marco Ferreira\""}, "tok": 16}
+{"id": "fixed012v2:74522844", "out": {"command": "cat /etc/os-release && uname -a"}, "tok": 15}
+{"id": "fixed083v4:39758362", "out": {"command": "sudo shutdown -h now"}, "tok": 11}
+{"id": "fixed094v3:14078424", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "fixed117v2:12317221", "out": {"command": "git add -u"}, "tok": 10}
+{"id": "fixed001v1:75788548", "out": {"command": "df -h ."}, "tok": 10}
+{"id": "fixed055v2:24334724", "out": {"command": "ss -tunapl"}, "tok": 11}
+{"id": "5d232784dae92668-10:69823700", "out": {"command": "git push --tags"}, "tok": 10}
+{"id": "fixed039v1:90718400", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "70d3671510f9d959-7:24913333", "out": {"command": "git reset HEAD src/components/"}, "tok": 12}
+{"id": "b483f41eef4b3c92-8:95409736", "out": {"command": "git stash pop"}, "tok": 9}
+{"id": "fixed159v1:91488448", "out": {"command": "git reflog"}, "tok": 9}
+{"id": "fixed074v0:77131504", "out": {"command": "cd .."}, "tok": 8}
+{"id": "fixed124v0:31383349", "out": {"command": "git add . && git commit -m \"Latest changes\" && git push origin main"}, "tok": 23}
+{"id": "506a22bdc294f60e-9:70507824", "out": {"command": "git add -u && git commit -m 'remove deprecated v1 API endpoints'"}, "tok": 23}
+{"id": "101e56431e8e602d-6:72077828", "out": {"command": "git clone --depth 1 https://github.com/kowalc/nfs-client.git"}, "tok": 23}
+{"id": "7e347abe1f28ef20-9:88548932", "out": {"command": "git checkout a1c9f5e -- tests/integration/test_cache.py"}, "tok": 22}
+{"id": "7e347abe1f28ef20-10:84185160", "out": {"command": "git reset --hard HEAD~1"}, "tok": 13}
+{"id": "fixed110v0:2706902", "out": {"command": "git log -1 --stat"}, "tok": 12}
+{"id": "fixed010v3:70108413", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "fixed014v3:61872619", "out": {"command": "uname -m"}, "tok": 9}
+{"id": "fixed027v4:33636392", "out": {"command": "env"}, "tok": 7}
+{"id": "80cbe7c5dc1265e3-2:56585180", "out": {"command": "git stash push --keep-index --staged -m \"pause-for-code-review\""}, "tok": 23}
+{"id": "139c0caab283f24c-2:56378476", "out": {"command": "git stash show -p stash@{1}"}, "tok": 16}
+{"id": "0583ffe4ddb83cfa-0:30973836", "out": {"command": "git config user.name \"Lena Novak\""}, "tok": 16}
+{"id": "5d232784dae92668-3:23445598", "out": {"command": "git tag -d v2.9.0"}, "tok": 16}
+{"id": "fixed158v5:516216", "out": {"command": "git shortlog -sn"}, "tok": 11}
+{"id": "fixed102v2:20578168", "out": {"command": "git status"}, "tok": 8}
+{"id": "fixed007v0:82593236", "out": {"command": "whoami"}, "tok": 8}
+{"id": "03819e3f51e2b6b1-8:49756904", "out": {"command": "git push --tags <upstream-remote-name>"}, "tok": 17}
+{"id": "fixed086v3:93292332", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "0583ffe4ddb83cfa-6:97566408", "out": {"command": "git config --global core.editor nano"}, "tok": 13}
+{"id": "fixed045v4:17629358", "out": {"command": "top"}, "tok": 7}
+{"id": "03819e3f51e2b6b1-9:52410705", "out": {"command": "git show v5.0.0"}, "tok": 14}
+{"id": "fixed104v3:62521955", "out": {"command": "git log --oneline -10"}, "tok": 14}
+{"id": "fixed023v5:65627292", "out": {"command": "id"}, "tok": 7}
+{"id": "2965b43eda417a70-2:44933804", "out": {"command": "git checkout chore/upgrade-eslint-v8"}, "tok": 14}
+{"id": "fixed056v5:57725316", "out": {"command": "crontab -l"}, "tok": 11}
+{"id": "fixed146v1:24039328", "out": {"command": "git reset HEAD"}, "tok": 9}
+{"id": "6ae9ec813a1631d3-8:32319838", "out": {"ask": "What is the current name of the remote you want to rename? (e.g., 'origin', 'backup', etc.)"}, "tok": 31}
+{"id": "53e5c7a818d8e63d-1:14675712", "out": {"ask": "What is the name of the backup remote? (e.g., \"backup\", \"origin\", etc.)"}, "tok": 27}
+{"id": "fixed043v0:51135780", "out": {"command": "git --version"}, "tok": 9}
+{"id": "fixed085v1:35033304", "out": {"command": "sudo poweroff"}, "tok": 9}
+{"id": "fixed007v5:83797352", "out": {"command": "whoami"}, "tok": 8}
+{"id": "eb8b025fe7525aad-7:3400908", "out": {"ask": "Which repository (or directory path) should I run the diff in?"}, "tok": 20}
+{"id": "fixed040v3:7427290", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "0745dae9454e1188-5:31837672", "out": {"command": "git clone --single-branch --branch feature/auth https://github.com/django/django django-auth"}, "tok": 26}
+{"id": "fixed019v0:93082136", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "7e347abe1f28ef20-10:21645537", "out": {"command": "git reset --hard HEAD~1"}, "tok": 13}
+{"id": "70d3671510f9d959-7:14497760", "out": {"command": "git reset HEAD src/components/"}, "tok": 12}
+{"id": "fixed004v0:95960436", "out": {"command": "uptime -p && uptime"}, "tok": 11}
+{"id": "fixed019v4:45980350", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "fixed058v3:28673775", "out": {"command": "pwd"}, "tok": 7}
+{"id": "7f202ee365db8247-4:19201420", "out": {"command": "git log --after=\"2025-01-15\" --before=\"2025-03-01\""}, "tok": 36}
+{"id": "4f51b8a9eeab90cc-7:24125360", "out": {"command": "git checkout -b hotfix/session-expiry v2.4.1"}, "tok": 21}
+{"id": "206bfad1fba8e784-2:99950556", "out": {"command": "git reset HEAD docs/migration_notes.txt"}, "tok": 14}
+{"id": "fixed158v0:32877500", "out": {"command": "git shortlog -sn --all"}, "tok": 13}
+{"id": "d1e0d10739b4d5da-7:35793728", "out": {"command": "git branch --no-merged"}, "tok": 12}
+{"id": "fixed103v3:62927422", "out": {"command": "git status --short"}, "tok": 10}
+{"id": "fixed081v5:42348456", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "fixed005v0:30880991", "out": {"command": "date"}, "tok": 7}
+{"id": "fixed102v0:76650813", "out": {"ask": "Are you using Git (or another version control system) for this project? If so, what is the name/path of the project directory?"}, "tok": 34}
+{"id": "eb8b025fe7525aad-7:3982380", "out": {"ask": "What repository or directory are you referring to? Could you provide the path or name of the git repo you'd like to compare tags in?"}, "tok": 34}
+{"id": "5c562994cb46e282-11:1172584", "out": {"command": "git stash apply stash@{1} && git stash drop stash@{1}"}, "tok": 23}
+{"id": "7f202ee365db8247-7:94939524", "out": {"command": "git log -5 --stat"}, "tok": 12}
+{"id": "17cc3a0a8589a18d-4:71628228", "out": {"command": "git rebase -i develop"}, "tok": 12}
+{"id": "fixed162v0:70067604", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed133v1:77150168", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "fixed012v0:83909904", "out": {"command": "uname -a && cat /etc/os-release"}, "tok": 15}
+{"id": "fixed088v5:25515956", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "fixed031v5:80222381", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed039v0:80368570", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "fixed116v0:1787096", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "7f202ee365db8247-8:69996520", "out": {"command": "git show a4e7f2b"}, "tok": 15}
+{"id": "5d232784dae92668-11:82182216", "out": {"command": "git tag nightly-build-0615"}, "tok": 15}
+{"id": "fixed026v5:50023060", "out": {"command": "who && echo '---' && w"}, "tok": 14}
+{"id": "fixed063v3:9763384", "out": {"command": "ls -lh"}, "tok": 9}
+{"id": "fixed135v5:57326017", "out": {"command": "git stash"}, "tok": 8}
+{"id": "fixed004v4:79151799", "out": {"command": "uptime"}, "tok": 7}
+{"id": "fixed158v2:63459244", "out": {"ask": "Which directory or repo path should I run `git shortlog -sn` in? (e.g., a specific project folder under your home directory)"}, "tok": 36}
+{"id": "506a22bdc294f60e-2:33982540", "out": {"command": "git add -A && git commit -m \"bump lodash to 4.17.21\""}, "tok": 29}
+{"id": "fixed092v1:7368832", "out": {"command": "sudo apt-get clean && sudo apt-get autoremove"}, "tok": 16}
+{"id": "fixed041v2:24054132", "out": {"command": "cat /proc/meminfo"}, "tok": 12}
+{"id": "fixed040v5:32455220", "out": {"command": "cat /proc/cpuinfo"}, "tok": 11}
+{"id": "fixed085v0:10574335", "out": {"command": "sudo shutdown -h now"}, "tok": 11}
+{"id": "fixed039v3:7908312", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "a2371b6c2075f06e-11:36593520", "out": {"command": "git log --all --grep='hotfix' -i --oneline"}, "tok": 21}
+{"id": "fixed133v3:45759893", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "fixed145v4:11375891", "out": {"command": "git checkout -- ."}, "tok": 10}
+{"id": "694c1225e586f015-1:27229293", "out": {"command": "git remote set-url backup https://mirror.devteam.org/repos/analytics-pipeline.git"}, "tok": 23}
+{"id": "0583ffe4ddb83cfa-11:82684682", "out": {"command": "git config --global alias.unstage 'reset HEAD --'"}, "tok": 18}
+{"id": "fixed110v4:50433544", "out": {"command": "git log -1 --stat -p"}, "tok": 14}
+{"id": "fixed050v1:42264488", "out": {"command": "systemctl status"}, "tok": 9}
+{"id": "fixed054v1:4577492", "out": {"command": "dmesg"}, "tok": 9}
+{"id": "a6d5172310597943-7:4516889", "out": {"command": "git add -u && git commit -m 'Refactor session handling logic'"}, "tok": 22}
+{"id": "fixed119v1:32646492", "out": {"command": "git commit --amend --no-edit"}, "tok": 14}
+{"id": "fixed107v4:62099049", "out": {"command": "git log --stat --oneline"}, "tok": 13}
+{"id": "a6100be0b88ad815-4:52142396", "out": {"command": "git branch -d merged-refactor"}, "tok": 13}
+{"id": "fixed015v2:6098480", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed135v2:55339256", "out": {"command": "git stash"}, "tok": 8}
+{"id": "fixed149v2:17204647", "out": {"ask": "Do you want to keep the changes from that commit in your working directory (soft reset), or discard them entirely (hard reset)?"}, "tok": 33}
+{"id": "eb8b025fe7525aad-1:20274780", "out": {"command": "git diff --name-only release-2.4 develop"}, "tok": 17}
+{"id": "fixed148v4:44736185", "out": {"command": "git reset --hard HEAD && git clean -fd"}, "tok": 16}
+{"id": "a2371b6c2075f06e-9:70732968", "out": {"command": "git diff e9b2d4f"}, "tok": 15}
+{"id": "fixed100v2:54860304", "out": {"command": "sudo systemctl daemon-reload"}, "tok": 11}
+{"id": "fixed039v5:34433068", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "fixed034v4:85663550", "out": {"command": "alias"}, "tok": 7}
+{"id": "2b630190c19479e0-11:13852852", "out": {"ask": "What should \"restore from hotfix/logging\" do — e.g., `git checkout hotfix/logging -- infra/deploy.tf`, or something else?"}, "tok": 36}
+{"id": "fixed063v0:36949748", "out": {"command": "ls -lh"}, "tok": 9}
+{"id": "fixed084v1:42348456", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "a2371b6c2075f06e-7:3101253", "out": {"command": "git log --author=\"priya\" --after=\"2025-02-28\" --before=\"2025-04-01\""}, "tok": 42}
+{"id": "fd8f86d2faa238f7-11:63075492", "out": {"command": "git submodule add -b main git@gitlab.com:drift-lab/config-schema.git config-schema"}, "tok": 27}
+{"id": "1bfe3d37d26f258b-8:89208040", "out": {"command": "git add infra/terraform && git commit -m \"Provision staging load balancer\""}, "tok": 24}
+{"id": "b8aed2c81428a8c0-2:41387952", "out": {"command": "git reset HEAD src/models/user.rb"}, "tok": 13}
+{"id": "fixed083v0:41608740", "out": {"command": "sudo shutdown -h now"}, "tok": 11}
+{"id": "b483f41eef4b3c92-10:3312717", "out": {"command": "git stash show --stat"}, "tok": 11}
+{"id": "fixed109v0:19463736", "out": {"command": "git log -1"}, "tok": 10}
+{"id": "fixed032v0:31043428", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed027v5:25525456", "out": {"command": "env"}, "tok": 7}
+{"id": "17cc3a0a8589a18d-7:45402188", "out": {"command": "git cherry-pick f4e5d6c..9a8b7c0"}, "tok": 25}
+{"id": "0745dae9454e1188-6:65838248", "out": {"command": "git clone --depth 5 https://gitlab.com/gitlab-org/gitlab-runner.git"}, "tok": 24}
+{"id": "fixed089v5:24386208", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "fixed044v3:89081579", "out": {"command": "top -o %MEM"}, "tok": 11}
+{"id": "fixed138v3:4069374", "out": {"command": "git stash list"}, "tok": 9}
+{"id": "fixed111v4:15412583", "out": {"command": "git diff"}, "tok": 8}
+{"id": "fixed147v2:33043200", "out": {"command": "git reset"}, "tok": 8}
+{"id": "fixed098v4:38164192", "out": {"command": "passwd"}, "tok": 7}
+{"id": "1fdbc3a12501ac26-9:36902783", "out": {"command": "git clone https://github.com/data-pipeline/transform-kit.git transform-tool"}, "tok": 21}
+{"id": "fixed055v2:50099694", "out": {"command": "ss -tuln"}, "tok": 10}
+{"id": "fixed059v0:90930277", "out": {"command": "ls"}, "tok": 7}
+{"id": "fixed008v5:94307376", "out": {"command": "hostname"}, "tok": 7}
+{"id": "fixed041v1:10096380", "out": {"command": "cat /proc/meminfo"}, "tok": 12}
+{"id": "fixed100v3:70860103", "out": {"command": "sudo systemctl daemon-reload"}, "tok": 11}
+{"id": "fixed042v3:45768430", "out": {"command": "python3 --version"}, "tok": 10}
+{"id": "fixed040v1:2520692", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed113v3:36875952", "out": {"command": "git diff HEAD"}, "tok": 9}
+{"id": "a6d5172310597943-8:52220260", "out": {"command": "git add docs/deployment.md"}, "tok": 12}
+{"id": "fixed070v3:19562342", "out": {"command": "du -sh ."}, "tok": 10}
+{"id": "fixed160v3:6999788", "out": {"command": "git rev-parse HEAD"}, "tok": 10}
+{"id": "fixed047v3:58827349", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "fixed099v4:39090069", "out": {"command": "history -c"}, "tok": 9}
+{"id": "fixed148v0:26191363", "out": {"command": "git checkout -- . && git clean -fd"}, "tok": 15}
+{"id": "99eae2d437ca3705-8:75219729", "out": {"command": "git diff staging..origin/staging"}, "tok": 13}
+{"id": "fixed009v4:54104355", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "fixed080v5:98786688", "out": {"command": "exit"}, "tok": 7}
+{"id": "e7a050e7d4d4925b-7:89428958", "out": {"command": "git rm --cached logs/audit-trace.log"}, "tok": 16}
+{"id": "03819e3f51e2b6b1-0:25946252", "out": {"command": "git tag v2.1-rc1"}, "tok": 15}
+{"id": "fixed072v4:41456428", "out": {"command": "du -h --max-depth=1"}, "tok": 14}
+{"id": "fixed056v3:20955176", "out": {"command": "crontab -l"}, "tok": 11}
+{"id": "fixed115v4:13027333", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed115v5:97500556", "out": {"command": "git add ."}, "tok": 9}
+{"id": "fixed004v3:21595455", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "fixed102v5:18193368", "out": {"command": "git status"}, "tok": 8}
+{"id": "7e347abe1f28ef20-8:38921134", "out": {"command": "git revert --no-commit 9b2e8d4 && git commit --edit"}, "tok": 24}
+{"id": "c817c5e794459348-7:32543276", "out": {"command": "git config --global core.editor nvim"}, "tok": 14}
+{"id": "fixed016v0:81640290", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed053v0:30415179", "out": {"command": "journalctl -xe"}, "tok": 10}
+{"id": "fixed048v0:73760364", "out": {"command": "ps -ef"}, "tok": 9}
+{"id": "fixed028v5:40271032", "out": {"command": "printenv"}, "tok": 8}
+{"id": "506a22bdc294f60e-11:30059088", "out": {"command": "git add -A src/workers && git commit -m 'add SQS consumer worker'"}, "tok": 25}
+{"id": "c1a1250e50c6442c-10:46885808", "out": {"ask": "Which git configuration level should I check — local, global, or system?"}, "tok": 21}
+{"id": "8b2ff34bc15cdf53-10:17089832", "out": {"command": "git show --stat e8b2d4f"}, "tok": 17}
+{"id": "7f202ee365db8247-10:57682008", "out": {"command": "git log --no-merges src/lib/parser.js"}, "tok": 17}
+{"id": "2965b43eda417a70-0:26955328", "out": {"command": "git branch fix/order-total-rounding"}, "tok": 13}
+{"id": "fixed006v2:29963044", "out": {"command": "cal"}, "tok": 7}
+{"id": "fixed026v2:51288702", "out": {"command": "w"}, "tok": 7}
+{"id": "fixed146v5:11069236", "out": {"command": "git restore --staged ."}, "tok": 12}
+{"id": "fixed158v2:23127960", "out": {"command": "git shortlog -sn"}, "tok": 11}
+{"id": "fixed054v0:44233001", "out": {"command": "sudo dmesg"}, "tok": 10}
+{"id": "fixed111v5:4320384", "out": {"command": "git diff"}, "tok": 8}
+{"id": "fd8f86d2faa238f7-9:36915006", "out": {"command": "git clone --branch develop --depth 5 git@github.com:crestline/scheduler-core.git scheduler-core"}, "tok": 28}
+{"id": "fixed041v1:4972992", "out": {"command": "cat /proc/meminfo"}, "tok": 12}
+{"id": "fixed016v1:69682384", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed065v1:34673932", "out": {"command": "ls -laS"}, "tok": 10}
+{"id": "fixed128v4:21773807", "out": {"command": "git fetch origin"}, "tok": 9}
+{"id": "fixed017v5:68281060", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "03819e3f51e2b6b1-6:86764903", "out": {"command": "git tag -d experiment-branch-tag"}, "tok": 14}
+{"id": "fixed151v2:47943494", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "fixed000v3:84084440", "out": {"command": "df -h"}, "tok": 9}
+{"id": "fixed140v1:31246892", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed006v2:4124", "out": {"command": "cal"}, "tok": 7}
+{"id": "fixed151v2:57590550", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "fixed160v4:29908201", "out": {"command": "git rev-parse HEAD"}, "tok": 10}
+{"id": "fixed065v0:26521872", "out": {"command": "ls -laS"}, "tok": 10}
+{"id": "fixed129v2:54735240", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed010v2:94020022", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "fixed012v2:52758791", "out": {"command": "uname -a"}, "tok": 9}
+{"id": "fixed084v2:98824408", "out": {"command": "sudo shutdown -r now"}, "tok": 11}
+{"id": "fixed154v3:68649660", "out": {"ask": "What cleanup do you have in mind? For example: removing untracked files (`git clean`), deleting ignored files, removing merged branches, or something else? And which repo directory should I look at?"}, "tok": 47}
+{"id": "fixed101v3:61432976", "out": {"ask": "Which package manager are you using (apt, yum, dnf, pacman, etc.)? And do you already have sudo access, or do you need to switch to root entirely?"}, "tok": 43}
+{"id": "00195aa8a0d3d957-6:91681712", "out": {"command": "git merge -X ours hotfix-null-check"}, "tok": 15}
+{"id": "fixed021v0:31384015", "out": {"command": "lspci"}, "tok": 9}
+{"id": "fixed075v5:44095616", "out": {"command": "cd ~"}, "tok": 8}
+{"id": "fixed027v1:88522548", "out": {"command": "env"}, "tok": 7}
+{"id": "fixed159v3:6245857", "out": {"command": "git reflog show HEAD"}, "tok": 11}
+{"id": "fixed054v3:20212736", "out": {"command": "sudo dmesg"}, "tok": 10}
+{"id": "fixed152v0:87854900", "out": {"command": "git revert HEAD"}, "tok": 9}
+{"id": "fixed017v2:14399909", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed145v2:99197328", "out": {"command": "git checkout -- . && git clean -fd"}, "tok": 15}
+{"id": "fixed052v3:89786395", "out": {"command": "systemctl list-units --type=service"}, "tok": 15}
+{"id": "b483f41eef4b3c92-8:66810876", "out": {"command": "git stash pop"}, "tok": 9}
+{"id": "dac97dd4611ce03c-2:77877939", "out": {"command": "git config --global user.name \"Yusuf Demir\""}, "tok": 18}
+{"id": "fixed017v3:36658720", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed032v4:15857678", "out": {"command": "echo $USER"}, "tok": 9}
+{"id": "fixed144v5:36926804", "out": {"command": "git checkout -- ."}, "tok": 10}
+{"id": "fixed139v0:69421912", "out": {"command": "git stash drop"}, "tok": 9}
+{"id": "fixed000v5:55594392", "out": {"command": "df -h"}, "tok": 9}
+{"id": "fixed087v4:84733149", "out": {"ask": "Which Linux distribution are you using? The package manager command differs between distributions (e.g., `apt` for Debian/Ubuntu, `dnf` for Fedora/RHEL, `pacman` for Arch, `zypper` for openSUSE, etc.)."}, "tok": 59}
+{"id": "00195aa8a0d3d957-9:76319235", "out": {"command": "git cherry-pick --no-commit e8b2a19"}, "tok": 20}
+{"id": "40008357f8343ecb-5:39513208", "out": {"command": "git rm -f build/artifacts.tar.gz"}, "tok": 15}
+{"id": "077f8350ea813a7e-5:44100029", "out": {"command": "git log -- src/middleware/rateLimiter.ts"}, "tok": 17}
+{"id": "a6d5172310597943-0:4954380", "out": {"command": "git add src/auth/token.go"}, "tok": 12}
+{"id": "70d3671510f9d959-7:65724241", "out": {"command": "git reset HEAD src/components/"}, "tok": 12}
+{"id": "fixed015v4:5516987", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed071v1:28893824", "out": {"command": "du -sh *"}, "tok": 10}
+{"id": "53e5c7a818d8e63d-9:57399840", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "fixed140v0:85137772", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed059v5:11778184", "out": {"command": "ls"}, "tok": 7}
+{"id": "02964abc5716c4e2-7:8913188", "out": {"command": "git push origin --delete v5.1.0-rc2"}, "tok": 20}
+{"id": "139c0caab283f24c-11:82539160", "out": {"command": "git stash show -p --include-untracked stash@{0}"}, "tok": 20}
+{"id": "8b2ff34bc15cdf53-4:60232796", "out": {"command": "git log --oneline --grep='refactor' -i"}, "tok": 19}
+{"id": "4f51b8a9eeab90cc-5:52383412", "out": {"command": "git branch -D abandoned/migration-script"}, "tok": 14}
+{"id": "694c1225e586f015-9:68994720", "out": {"command": "git remote rename origin-old legacy"}, "tok": 12}
+{"id": "fixed017v2:66925944", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed097v1:97010448", "out": {"command": "pip list"}, "tok": 8}
+{"id": "a2371b6c2075f06e-6:68407348", "out": {"command": "git log --graph --oneline --all -12"}, "tok": 18}
+{"id": "6ae9ec813a1631d3-6:46535696", "out": {"command": "git push origin --delete feature/legacy-ui"}, "tok": 15}
+{"id": "cc02c1b60799aec1-2:7300056", "out": {"command": "git mv src/routes.js src/router.js"}, "tok": 14}
+{"id": "fixed156v4:52725109", "out": {"command": "git rebase --abort"}, "tok": 11}
+{"id": "fixed065v1:19256152", "out": {"command": "ls -lhS"}, "tok": 10}
+{"id": "fixed142v2:85842869", "out": {"command": "git checkout master"}, "tok": 9}
+{"id": "fixed044v0:8170922", "out": {"command": "top"}, "tok": 7}
+{"id": "077f8350ea813a7e-5:78637562", "out": {"command": "git log -- src/middleware/rateLimiter.ts"}, "tok": 17}
+{"id": "a6100be0b88ad815-3:74718732", "out": {"command": "git branch -m feature-auth feature-oauth2"}, "tok": 16}
+{"id": "fixed125v4:48014643", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed108v1:56769140", "out": {"command": "git log -p"}, "tok": 10}
+{"id": "fixed102v1:97033332", "out": {"ask": "Which project are you asking about? Please provide the project name or directory path."}, "tok": 22}
+{"id": "fixed089v1:62552860", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "fixed121v3:63574225", "out": {"command": "git pull --rebase"}, "tok": 11}
+{"id": "fixed051v5:44715908", "out": {"command": "systemctl --failed"}, "tok": 10}
+{"id": "fixed096v2:41492972", "out": {"command": "sudo snap refresh"}, "tok": 9}
+{"id": "fixed087v1:1038540", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "fixed060v3:96845148", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "fixed091v2:84397824", "out": {"command": "apt autoremove"}, "tok": 9}
+{"id": "d1e0d10739b4d5da-9:36473486", "out": {"command": "git branch release/v2.3.1 v2.3.0"}, "tok": 21}
+{"id": "fixed127v2:29020848", "out": {"command": "git push --force-with-lease"}, "tok": 13}
+{"id": "fixed085v3:43858744", "out": {"command": "sudo shutdown -h now"}, "tok": 11}
+{"id": "fixed121v0:13074661", "out": {"command": "git pull --rebase"}, "tok": 11}
+{"id": "fixed153v2:23821912", "out": {"command": "git clean -fd"}, "tok": 10}
+{"id": "ce0236b43c19fa6b-8:73478496", "out": {"command": "git diff --stat 9d2c7e0 b4e6f1a"}, "tok": 25}
+{"id": "101e56431e8e602d-7:33449295", "out": {"command": "git submodule add https://github.com/morita/tzdb.git libs/tzdb"}, "tok": 24}
+{"id": "53e5c7a818d8e63d-0:28052318", "out": {"command": "git remote add staging git@github.com:acme/staging-backend.git"}, "tok": 21}
+{"id": "17cc3a0a8589a18d-4:46055580", "out": {"command": "git rebase -i develop"}, "tok": 12}
+{"id": "fixed035v2:72660312", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "fixed028v1:89616936", "out": {"command": "env"}, "tok": 7}
+{"id": "fixed149v4:46600018", "out": {"command": "git reset HEAD~1 --hard"}, "tok": 13}
+{"id": "fixed094v4:89618167", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "fixed113v5:60005356", "out": {"command": "git diff HEAD"}, "tok": 9}
+{"id": "fixed163v0:51347592", "out": {"command": "git init"}, "tok": 8}
+{"id": "fixed026v1:55948916", "out": {"command": "who"}, "tok": 7}
+{"id": "0583ffe4ddb83cfa-11:67176046", "out": {"command": "git config --global alias.unstage 'reset HEAD --'"}, "tok": 18}
+{"id": "fixed150v2:66056388", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "fixed003v5:72912092", "out": {"command": "free -m"}, "tok": 9}
+{"id": "fixed032v0:39656560", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed123v0:32878816", "out": {"command": "git push"}, "tok": 8}
+{"id": "fixed069v2:77727889", "out": {"command": "tree"}, "tok": 7}
+{"id": "7c6f576e384ea878-8:79879303", "out": {"command": "git checkout refactor/db-layer && git reset --soft $(git merge-base refactor/db-layer main) && git commit -m 'Consolidated db-layer refactor'"}, "tok": 38}
+{"id": "ce0236b43c19fa6b-8:80916688", "out": {"command": "git diff --stat 9d2c7e0 b4e6f1a"}, "tok": 25}
+{"id": "fixed127v0:99535004", "out": {"command": "git push --force-with-lease"}, "tok": 13}
+{"id": "00195aa8a0d3d957-8:90806276", "out": {"command": "git rebase -i main"}, "tok": 12}
+{"id": "fixed120v1:24383676", "out": {"command": "git fetch && git merge"}, "tok": 11}
+{"id": "fixed139v2:78495776", "out": {"command": "git stash drop"}, "tok": 9}
+{"id": "139c0caab283f24c-4:382447", "out": {"command": "git stash apply stash@{3}"}, "tok": 14}
+{"id": "fixed014v1:57349556", "out": {"ask": "Could you clarify what you'd like to check? Are you asking about the architecture of a specific file, or do you want to check your system's architecture (e.g., x86_64 vs aarch64)?"}, "tok": 54}
+{"id": "506a22bdc294f60e-2:53634865", "out": {"command": "git add -A && git commit -m 'bump lodash to 4.17.21'"}, "tok": 29}
+{"id": "c817c5e794459348-6:92095948", "out": {"command": "git config --global alias.lg 'log --oneline --graph --color'"}, "tok": 23}
+{"id": "5c562994cb46e282-2:84226704", "out": {"command": "git stash apply stash@{2}"}, "tok": 14}
+{"id": "fixed026v3:59637721", "out": {"command": "who"}, "tok": 7}
+{"id": "fixed145v1:50208832", "out": {"ask": "Revert changes in what? (e.g., a specific git repository, a file, or something else?)"}, "tok": 28}
+{"id": "53e5c7a818d8e63d-11:65583912", "out": {"command": "git remote add docs-site git@github.com:acme/docs-site.git && git fetch docs-site"}, "tok": 26}
+{"id": "2965b43eda417a70-9:98618356", "out": {"ask": "Is this a local branch, a remote branch (e.g., on origin), or both?"}, "tok": 25}
+{"id": "86e70569b253adfc-0:88052568", "out": {"command": "git remote add archive https://codebackup.internal/team/legacy-app.git"}, "tok": 20}
+{"id": "8f191e20fba16962-4:79879316", "out": {"command": "git cherry-pick a3f1c9e"}, "tok": 17}
+{"id": "206bfad1fba8e784-5:13627888", "out": {"command": "git mv lib/compat lib/legacy"}, "tok": 14}
+{"id": "5d232784dae92668-5:42522271", "out": {"command": "git show api-v2-final"}, "tok": 12}
+{"id": "fixed124v5:16984408", "out": {"command": "git push origin main"}, "tok": 10}
+{"id": "fixed010v4:45083685", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "a2371b6c2075f06e-9:77594368", "out": {"command": "git show e9b2d4f --format=\"\""}, "tok": 19}
+{"id": "139c0caab283f24c-3:4566202", "out": {"command": "git stash show --stat stash@{0}"}, "tok": 16}
+{"id": "fixed142v2:37168594", "out": {"ask": "I'd be happy to help, but I don't have access to your terminal to check which branch you're currently on. Could you run `git branch` and tell me what it shows? That way I can give you the right command to switch to master."}, "tok": 59}
+{"id": "fixed159v1:6139984", "out": {"ask": "Which file would you like to see the first 10 lines of? Could you provide the filename?"}, "tok": 27}
+{"id": "694c1225e586f015-1:24105509", "out": {"ask": "What is the name of the backup remote? (e.g., `backup`, `mirror`, etc.)"}, "tok": 27}
+{"id": "139c0caab283f24c-11:36446851", "out": {"command": "git stash show -p --include-untracked stash@{0}"}, "tok": 20}
+{"id": "eb8b025fe7525aad-11:9367140", "out": {"command": "git diff --name-only staging production -- app/"}, "tok": 16}
+{"id": "fixed062v5:37158256", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "fixed141v4:15638011", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed035v2:71525276", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "fixed139v0:96018971", "out": {"command": "git stash drop"}, "tok": 9}
+{"id": "fixed084v0:5078673", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "fixed103v1:85714116", "out": {"command": "git status"}, "tok": 8}
+{"id": "fixed121v0:79776826", "out": {"ask": "Which project (repository URL) would you like to download, and what do you mean by \"your own work\" — do you have existing local changes you want to rebase on top of the latest version?"}, "tok": 48}
+{"id": "e7a050e7d4d4925b-7:90953886", "out": {"command": "git rm --cached logs/audit-trace.log"}, "tok": 16}
+{"id": "b8aed2c81428a8c0-2:23917868", "out": {"command": "git rm --cached src/models/user.rb"}, "tok": 14}
+{"id": "fixed019v3:33964260", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "5d232784dae92668-9:41325597", "out": {"command": "git tag -a patch-2024-11 4d8c2b7 -m \"Security patch for CVE-2024-3094\""}, "tok": 45}
+{"id": "8f191e20fba16962-9:48051240", "out": {"command": "git merge --squash feature/websocket-support"}, "tok": 15}
+{"id": "7e347abe1f28ef20-4:23631749", "out": {"command": "git show feature/auth-refactor:routing.yaml"}, "tok": 15}
+{"id": "fixed040v1:71543416", "out": {"command": "cat /proc/cpuinfo"}, "tok": 11}
+{"id": "fixed140v0:21717984", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed025v3:14245360", "out": {"command": "w"}, "tok": 7}
+{"id": "7f202ee365db8247-10:86466203", "out": {"command": "git log --no-merges -- src/lib/parser.js"}, "tok": 18}
+{"id": "fixed090v4:26337856", "out": {"command": "sudo apt update && sudo apt full-upgrade -y"}, "tok": 17}
+{"id": "fixed132v2:67123980", "out": {"command": "git branch --show-current"}, "tok": 11}
+{"id": "fixed012v1:81820756", "out": {"command": "inxi -Fxx"}, "tok": 11}
+{"id": "fixed070v5:85902324", "out": {"command": "du -sh ."}, "tok": 10}
+{"id": "a2371b6c2075f06e-6:50958508", "out": {"command": "git log --all --graph --oneline -12"}, "tok": 18}
+{"id": "fixed055v4:40338135", "out": {"command": "ss -tlnp"}, "tok": 11}
+{"id": "fixed116v3:27764320", "out": {"command": "git add ."}, "tok": 9}
+{"id": "fixed006v1:89578432", "out": {"ask": "Which month and year would you like to display?"}, "tok": 16}
+{"id": "fixed031v4:225440", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed161v1:28126652", "out": {"ask": "What git settings would you like to configure? For example, do you want to set your name, email, default branch, or something else?"}, "tok": 35}
+{"id": "fixed106v0:50117600", "out": {"command": "git log --all --graph --oneline --decorate"}, "tok": 17}
+{"id": "fixed015v1:59726068", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed011v2:29877140", "out": {"command": "ip route show"}, "tok": 9}
+{"id": "fixed076v2:80048948", "out": {"command": "cd ~"}, "tok": 8}
+{"id": "a6d5172310597943-7:86140930", "out": {"command": "git add -u && git commit -m 'Refactor session handling logic'"}, "tok": 22}
+{"id": "fixed004v2:4530620", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "fixed047v4:30743568", "out": {"command": "ps"}, "tok": 7}
+{"id": "1fdbc3a12501ac26-9:88508774", "out": {"command": "git clone https://github.com/data-pipeline/transform-kit.git transform-tool"}, "tok": 21}
+{"id": "fixed050v4:53719140", "out": {"command": "systemctl status && systemctl list-units --type=service --all"}, "tok": 20}
+{"id": "694c1225e586f015-8:98139524", "out": {"command": "git remote add docs-site git@github.com:team/docs-site.git"}, "tok": 20}
+{"id": "a6d5172310597943-5:24512461", "out": {"command": "git add middleware/rate_limiter.go middleware/logger.go"}, "tok": 17}
+{"id": "fixed121v5:35016280", "out": {"command": "git pull --rebase"}, "tok": 11}
+{"id": "fixed031v5:69850293", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed049v0:65758904", "out": {"command": "free -h && echo '--- CPU/Process Activity ---' && top -bn1 | head -20 && echo '--- I/O Stats ---' && iostat -x 1 3"}, "tok": 47}
+{"id": "eb8b025fe7525aad-3:29648516", "out": {"command": "git diff --name-only 9c44aef 1b82f03"}, "tok": 26}
+{"id": "139c0caab283f24c-3:53194911", "out": {"command": "git stash show --stat stash@{0}"}, "tok": 16}
+{"id": "cc02c1b60799aec1-1:51716716", "out": {"command": "git reset HEAD deploy_notes.txt"}, "tok": 12}
+{"id": "fixed040v2:76769775", "out": {"command": "cat /proc/cpuinfo"}, "tok": 11}
+{"id": "fixed156v4:91504768", "out": {"command": "git rebase --abort"}, "tok": 11}
+{"id": "fixed130v5:89593108", "out": {"command": "git branch"}, "tok": 8}
+{"id": "fixed084v3:41168668", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "fixed142v1:87130812", "out": {"ask": "Do you mean switch to a git branch called `master` (i.e., `git checkout master`), or move to a directory called `master` (i.e., `cd master`)? Also, is this inside a specific repository or directory?"}, "tok": 57}
+{"id": "a6100be0b88ad815-9:49682610", "out": {"command": "git branch perf-dashboard abc1234"}, "tok": 15}
+{"id": "c1a1250e50c6442c-9:35988404", "out": {"command": "git config --global color.ui always"}, "tok": 13}
+{"id": "fixed043v5:32811944", "out": {"command": "git --version"}, "tok": 9}
+{"id": "fixed009v4:92884451", "out": {"command": "hostname -I"}, "tok": 9}
+{"id": "fixed136v4:18768773", "out": {"command": "git stash pop"}, "tok": 9}
+{"id": "fixed076v2:69332068", "out": {"command": "cd ~"}, "tok": 8}
+{"id": "4f51b8a9eeab90cc-1:25063785", "out": {"command": "git checkout -b fix/payment-timeout"}, "tok": 14}
+{"id": "8b2ff34bc15cdf53-3:66152884", "out": {"command": "git log -- src/services/cache.ts"}, "tok": 13}
+{"id": "fixed093v0:81014714", "out": {"command": "dpkg --list"}, "tok": 10}
+{"id": "fixed007v2:36550720", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed018v5:83671888", "out": {"command": "nproc"}, "tok": 8}
+{"id": "fixed006v2:97678560", "out": {"command": "cal"}, "tok": 7}
+{"id": "fd8f86d2faa238f7-3:15200780", "out": {"command": "git clone --depth 10 https://github.com/nordic-lab/frost-cli.git"}, "tok": 26}
+{"id": "fixed123v4:75136447", "out": {"command": "git push"}, "tok": 8}
+{"id": "86e70569b253adfc-1:44212164", "out": {"command": "git remote set-url origin git@github.com:acme/web-dashboard.git"}, "tok": 21}
+{"id": "fixed110v4:89701183", "out": {"command": "git log -1 -p"}, "tok": 12}
+{"id": "fixed111v0:11095104", "out": {"command": "git status --short"}, "tok": 10}
+{"id": "a6100be0b88ad815-7:31504588", "out": {"command": "git checkout -b cleanup-scripts main"}, "tok": 13}
+{"id": "d1e0d10739b4d5da-0:61481771", "out": {"command": "git branch perf/query-cache"}, "tok": 11}
+{"id": "fixed142v3:59820155", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed027v3:59979270", "out": {"command": "env"}, "tok": 7}
+{"id": "99eae2d437ca3705-1:84588676", "out": {"ask": "Which repo directory should I run the diff in? I don't see a git repository in your home folder — can you give me the path to the repo?"}, "tok": 38}
+{"id": "2965b43eda417a70-11:55291188", "out": {"command": "git checkout -b hotfix/csv-injection-sanitize origin/main"}, "tok": 19}
+{"id": "077f8350ea813a7e-5:77061615", "out": {"command": "git log -- src/middleware/rateLimiter.ts"}, "tok": 17}
+{"id": "fixed092v0:23195436", "out": {"command": "sudo apt-get clean && sudo apt-get autoclean"}, "tok": 16}
+{"id": "fixed080v3:74840852", "out": {"ask": "What do you want to close? A tmux session, a screen session, a process, a terminal, or something else?"}, "tok": 32}
+{"id": "fd8f86d2faa238f7-5:26798417", "out": {"command": "git clone -b release/3.2 https://gitlab.com/ember-io/flux-gateway.git flux-gateway"}, "tok": 31}
+{"id": "fixed134v0:86492184", "out": {"ask": "Could you clarify what kind of tags you're referring to? For example: git tags, tags in a specific file, or something else? Also, which project directory are you in?"}, "tok": 43}
+{"id": "fixed119v0:29848138", "out": {"command": "git commit --amend --no-edit"}, "tok": 14}
+{"id": "fixed150v5:578924", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "fixed110v1:85518440", "out": {"command": "git log -1"}, "tok": 10}
+{"id": "fixed060v4:10486867", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "fixed075v2:71019024", "out": {"command": "cd"}, "tok": 7}
+{"id": "fixed045v2:64872631", "out": {"command": "top"}, "tok": 7}
+{"id": "fixed114v0:12887576", "out": {"ask": "Which repository or directory would you like me to check? And do you want changes from a specific commit, branch, or uncommitted changes?"}, "tok": 34}
+{"id": "c1a1250e50c6442c-0:89439209", "out": {"command": "git config --global user.name \"Marina Vassileva\""}, "tok": 20}
+{"id": "fixed084v5:83444380", "out": {"command": "sudo shutdown -r now"}, "tok": 11}
+{"id": "fixed071v5:90999252", "out": {"command": "du -sh *"}, "tok": 10}
+{"id": "fixed017v0:40312944", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed003v4:8119576", "out": {"command": "free -m"}, "tok": 9}
+{"id": "fixed078v1:54815908", "out": {"command": "cd /"}, "tok": 8}
+{"id": "2b630190c19479e0-8:49995780", "out": {"command": "git reset --soft d7e6f5a^"}, "tok": 18}
+{"id": "fixed065v3:62333644", "out": {"command": "du -ah . | sort -hr"}, "tok": 14}
+{"id": "fixed142v2:79344444", "out": {"command": "git checkout master"}, "tok": 9}
+{"id": "fixed000v0:98747552", "out": {"command": "df -h"}, "tok": 9}
+{"id": "fixed123v1:4434584", "out": {"ask": "Could you clarify what you'd like to push? For example, are you trying to push a git repository to a remote, or something else? Also, which directory or repository are you referring to?"}, "tok": 46}
+{"id": "eb8b025fe7525aad-2:62011416", "out": {"command": "git diff a3f19bc e7d2401 -- config/settings.yaml"}, "tok": 25}
+{"id": "206bfad1fba8e784-1:54002560", "out": {"command": "git rm -f scripts/deploy_v1.sh"}, "tok": 16}
+{"id": "fixed162v1:92394996", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed016v0:53042620", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed094v4:43745441", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "fixed093v0:68382123", "out": {"command": "dpkg --list"}, "tok": 10}
+{"id": "dac97dd4611ce03c-6:32104645", "out": {"command": "git config --global alias.undo 'reset --soft HEAD~1'"}, "tok": 20}
+{"id": "53e5c7a818d8e63d-8:27726156", "out": {"ask": "What is the full URL of the remote you want to rename?"}, "tok": 19}
+{"id": "fixed087v0:34609628", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "fixed157v5:45739964", "out": {"command": "git rebase --continue"}, "tok": 11}
+{"id": "fixed153v2:79340476", "out": {"command": "git clean -fd"}, "tok": 10}
+{"id": "fixed129v4:9169379", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed071v3:65263109", "out": {"command": "du -sh *"}, "tok": 10}
+{"id": "fixed051v1:24138716", "out": {"command": "systemctl --failed"}, "tok": 10}
+{"id": "fixed102v4:37637073", "out": {"command": "git status"}, "tok": 8}
+{"id": "1fdbc3a12501ac26-6:57766264", "out": {"command": "git clone --depth 5 https://gitlab.com/frontend/charts-lib.git"}, "tok": 22}
+{"id": "a6d5172310597943-9:71914205", "out": {"command": "git add scripts/migrate.sh scripts/rollback.sh"}, "tok": 16}
+{"id": "fixed046v4:10919389", "out": {"command": "ps aux --sort=-%mem"}, "tok": 13}
+{"id": "fixed105v3:95901516", "out": {"command": "git log --oneline"}, "tok": 11}
+{"id": "fixed001v3:46284057", "out": {"command": "df -h ."}, "tok": 10}
+{"id": "fixed093v0:62437680", "out": {"command": "dpkg -l 2>/dev/null || rpm -qa 2>/dev/null || pacman -Q 2>/dev/null || apk info 2>/dev/null"}, "tok": 41}
+{"id": "206bfad1fba8e784-10:37830342", "out": {"ask": "Which directory should I search for cached *.py files? For example, should I look in `__pycache__` folders, or a specific path within the repository?"}, "tok": 40}
+{"id": "d1e0d10739b4d5da-7:98683959", "out": {"ask": "Which branch do you want to merge them into? (e.g., main, master, develop)"}, "tok": 26}
+{"id": "40008357f8343ecb-7:96424568", "out": {"command": "git mv lib/helpers_old.js lib/helpers_v2.js"}, "tok": 17}
+{"id": "051bfbbb58f837e6-9:91935059", "out": {"command": "git diff --name-only staging production"}, "tok": 13}
+{"id": "fixed062v3:41381296", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "506a22bdc294f60e-4:27457920", "out": {"command": "git add lib/auth/token.ts && git commit -m 'refresh token retry logic'"}, "tok": 23}
+{"id": "5c562994cb46e282-4:84696811", "out": {"command": "git stash push --include-untracked -m \"new prototype assets and mock data\""}, "tok": 23}
+{"id": "fixed084v2:85005163", "out": {"command": "sudo shutdown -r now"}, "tok": 11}
+{"id": "fixed032v3:97797755", "out": {"command": "echo $USER"}, "tok": 9}
+{"id": "fixed052v0:8975540", "out": {"command": "systemctl list-units --type=service"}, "tok": 15}
+{"id": "fixed035v5:69187540", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "8b2ff34bc15cdf53-5:18825000", "out": {"command": "git show a3f7c91"}, "tok": 15}
+{"id": "02964abc5716c4e2-3:22816500", "out": {"command": "git tag -d legacy-v0.9"}, "tok": 15}
+{"id": "8b2ff34bc15cdf53-6:78197332", "out": {"command": "git log -5 -p"}, "tok": 12}
+{"id": "0583ffe4ddb83cfa-9:31573012", "out": {"command": "git config --global core.editor"}, "tok": 12}
+{"id": "d1e0d10739b4d5da-0:93069161", "out": {"command": "git branch perf/query-cache"}, "tok": 11}
+{"id": "fixed155v0:25462303", "out": {"command": "git merge --abort"}, "tok": 10}
+{"id": "fixed082v2:44993597", "out": {"command": "sudo shutdown now"}, "tok": 9}
+{"id": "fixed159v2:47776188", "out": {"command": "git reflog"}, "tok": 9}
+{"id": "fixed130v5:55863684", "out": {"command": "git branch"}, "tok": 8}
+{"id": "fixed069v1:1417468", "out": {"command": "tree"}, "tok": 7}
+{"id": "00195aa8a0d3d957-2:42958380", "out": {"command": "git rebase upstream/release-4.1"}, "tok": 15}
+{"id": "fixed119v5:57335360", "out": {"command": "git commit --amend --no-edit"}, "tok": 14}
+{"id": "fixed140v5:89486200", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed060v5:9099576", "out": {"command": "ls -l"}, "tok": 9}
+{"id": "fixed069v5:70921836", "out": {"command": "tree"}, "tok": 7}
+{"id": "1fdbc3a12501ac26-4:93504288", "out": {"command": "git submodule add https://github.com/dotnet/analyzers-pack.git tools/analyzers"}, "tok": 25}
+{"id": "fixed149v5:14778180", "out": {"command": "git reset --hard HEAD~1"}, "tok": 13}
+{"id": "fixed111v5:2853354", "out": {"command": "git diff"}, "tok": 8}
+{"id": "139c0caab283f24c-0:58982775", "out": {"command": "git stash push --include-untracked -m 'wip auth refactor'"}, "tok": 21}
+{"id": "5d232784dae92668-5:47838313", "out": {"command": "git show api-v2-final"}, "tok": 12}
+{"id": "fixed092v1:27429152", "out": {"command": "sudo apt-get clean"}, "tok": 10}
+{"id": "fixed111v1:58224804", "out": {"command": "git diff"}, "tok": 8}
+{"id": "ce0236b43c19fa6b-8:34341080", "out": {"command": "git diff --stat 9d2c7e0 b4e6f1a"}, "tok": 25}
+{"id": "86e70569b253adfc-0:34409185", "out": {"command": "git remote add archive https://codebackup.internal/team/legacy-app.git"}, "tok": 20}
+{"id": "2b630190c19479e0-3:76867396", "out": {"command": "git checkout 9e4d2a1 -- lib/parser.ex"}, "tok": 20}
+{"id": "206bfad1fba8e784-0:83779068", "out": {"command": "git rm config/legacy_settings.yml"}, "tok": 13}
+{"id": "fixed039v3:94609328", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "fixed061v5:13264252", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "0583ffe4ddb83cfa-11:90539804", "out": {"command": "echo \"alias git='__git_wrapper() { if [ \\\"\\$1\\\" = unstage ]; then command git reset HEAD --; else command git \\\"\\$@\\\"; fi; }; __git_wrapper \\\"\\$@\\\"' >> ~/.bashrc && source ~/.bashrc"}, "tok": 70}
+{"id": "fixed148v3:38788953", "out": {"ask": "Which repository directory should I run this in? I don't see a repo path in your request — could you tell me the folder name (or confirm it's the current directory)?"}, "tok": 43}
+{"id": "a2371b6c2075f06e-4:35020424", "out": {"command": "git log --all --grep='refactor'"}, "tok": 16}
+{"id": "fixed107v4:14557324", "out": {"command": "git log --stat --name-status"}, "tok": 13}
+{"id": "4f51b8a9eeab90cc-2:58255892", "out": {"command": "git checkout staging-hotfix"}, "tok": 11}
+{"id": "fixed129v2:26642692", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed032v1:74490656", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed097v1:87551588", "out": {"command": "pip list"}, "tok": 8}
+{"id": "fixed023v5:13174980", "out": {"command": "id"}, "tok": 7}
+{"id": "fixed053v2:56080762", "out": {"ask": "Could you clarify what kind of journal entries you're referring to? For example, are you looking at systemd journal logs (`journalctl`), application-specific logs, or something else? Also, what does 'full explanations' mean in your context — human-readable formatting, verbose output, or something else?"}, "tok": 66}
+{"id": "99eae2d437ca3705-9:32946640", "out": {"ask": "Which repository or directory should I look in? I need the path to the git repo that contains package.json."}, "tok": 28}
+{"id": "fixed121v5:67537756", "out": {"command": "git pull --rebase"}, "tok": 11}
+{"id": "fixed126v3:5814840", "out": {"command": "git push --tags"}, "tok": 10}
+{"id": "fixed077v4:54707906", "out": {"command": "cd -"}, "tok": 8}
+{"id": "fixed131v2:63181065", "out": {"command": "git branch -a"}, "tok": 10}
+{"id": "fixed037v3:29822957", "out": {"command": "timedatectl"}, "tok": 10}
+{"id": "506a22bdc294f60e-9:69712414", "out": {"command": "git add -A && git commit -m 'remove deprecated v1 API endpoints'"}, "tok": 23}
+{"id": "694c1225e586f015-11:15894724", "out": {"command": "git fetch staging feature/grpc-streaming"}, "tok": 13}
+{"id": "fixed129v3:13156833", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed087v2:47451192", "out": {"command": "sudo apt upgrade"}, "tok": 9}
+{"id": "fixed025v5:70980036", "out": {"command": "who"}, "tok": 7}
+{"id": "fixed022v2:17632715", "out": {"command": "mount"}, "tok": 7}
+{"id": "99eae2d437ca3705-0:50472425", "out": {"command": "git diff HEAD~2 HEAD -- src/utils/logger.ts"}, "tok": 17}
+{"id": "fixed011v5:61698572", "out": {"command": "ip route show"}, "tok": 9}
+{"id": "fixed086v4:99271929", "out": {"command": "sudo apt update"}, "tok": 9}
+{"id": "dac97dd4611ce03c-0:33886384", "out": {"ask": "What email address should I set for the git identity as well? (e.g., `git config --global user.name \"Marta Kowalska\"` and `git config --global user.email \"...\"`)"}, "tok": 51}
+{"id": "fixed017v4:93272649", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed066v3:93516832", "out": {"command": "ls -R"}, "tok": 9}
+{"id": "fixed138v2:57068765", "out": {"command": "git stash list"}, "tok": 9}
+{"id": "70d3671510f9d959-5:37396400", "out": {"ask": "Do you want to create a new revert commit (`git revert a3f7c1e`) or reset/undo the commit entirely (`git reset --hard a3f7c1e^`)?"}, "tok": 48}
+{"id": "139c0caab283f24c-11:37890725", "out": {"command": "git stash show -p --include-untracked stash@{0}"}, "tok": 20}
+{"id": "6ae9ec813a1631d3-8:82234328", "out": {"ask": "What is the URL for the \"cold-storage\" remote?"}, "tok": 18}
+{"id": "fixed131v5:56355480", "out": {"command": "git branch -a"}, "tok": 10}
+{"id": "fixed081v2:97434607", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "b8aed2c81428a8c0-7:71096780", "out": {"command": "git revert --no-commit e8b4d2f"}, "tok": 18}
+{"id": "eb8b025fe7525aad-1:16236534", "out": {"command": "git diff --name-only release-2.4 develop"}, "tok": 17}
+{"id": "fixed119v4:3877432", "out": {"command": "git commit --amend --no-edit"}, "tok": 14}
+{"id": "fixed016v1:33406364", "out": {"command": "lsb_release -a"}, "tok": 11}
+{"id": "fixed133v0:93377464", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "53e5c7a818d8e63d-9:7164056", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "fixed124v2:73746090", "out": {"command": "git push origin main"}, "tok": 10}
+{"id": "fixed002v2:81217872", "out": {"command": "free -h"}, "tok": 9}
+{"id": "fixed125v2:18705948", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed022v2:2869572", "out": {"command": "mount | column -t"}, "tok": 11}
+{"id": "fixed086v2:94659013", "out": {"command": "sudo apt update"}, "tok": 9}
+{"id": "6ae9ec813a1631d3-8:51298308", "out": {"ask": "What is the current name of the archive remote you want to rename?"}, "tok": 20}
+{"id": "fixed086v2:71316968", "out": {"command": "sudo apt update"}, "tok": 9}
+{"id": "fixed135v0:57856147", "out": {"command": "git stash"}, "tok": 8}
+{"id": "fixed102v0:98406789", "out": {"command": "git status"}, "tok": 8}
+{"id": "fixed027v3:13648230", "out": {"command": "env"}, "tok": 7}
+{"id": "fixed079v1:10663992", "out": {"command": "clear"}, "tok": 7}
+{"id": "1bfe3d37d26f258b-4:35937943", "out": {"command": "git add config/database.yml config/cache.yml && git commit -m 'Tune database and cache settings'"}, "tok": 27}
+{"id": "1fdbc3a12501ac26-10:21049500", "out": {"command": "git clone --no-checkout https://github.com/mobile/crash-reporter.git"}, "tok": 22}
+{"id": "fixed051v2:99735097", "out": {"command": "systemctl list-units --type=service --state=failed"}, "tok": 19}
+{"id": "8f191e20fba16962-1:30727992", "out": {"command": "git merge --no-ff fix/rate-limiter"}, "tok": 17}
+{"id": "fixed071v0:63101904", "out": {"command": "du -h --max-depth=1"}, "tok": 14}
+{"id": "fixed071v5:74116132", "out": {"command": "du -sh *"}, "tok": 10}
+{"id": "fixed043v5:10396984", "out": {"command": "git --version"}, "tok": 9}
+{"id": "fixed101v0:92224532", "out": {"command": "sudo -i"}, "tok": 9}
+{"id": "fixed081v5:13397300", "out": {"ask": "Do you want to reboot immediately, or schedule it (e.g., in 5 minutes)? Also, do you have sudo/root access?"}, "tok": 34}
+{"id": "fixed049v4:28558993", "out": {"command": "free -h && vmstat 1 3 && iostat -x 1 3"}, "tok": 25}
+{"id": "ce0236b43c19fa6b-4:76290806", "out": {"ask": "What is the path or URL of the repository you'd like me to compare?"}, "tok": 22}
+{"id": "077f8350ea813a7e-7:99988", "out": {"command": "git log --all --oneline --grep=deprecate"}, "tok": 19}
+{"id": "1bfe3d37d26f258b-1:98491820", "out": {"command": "git add lib/utils/parser.ts lib/utils/serializer.ts"}, "tok": 17}
+{"id": "206bfad1fba8e784-8:27586244", "out": {"command": "git blame -w tests/integration/checkout_test.go"}, "tok": 17}
+{"id": "fixed091v3:82085294", "out": {"command": "sudo apt autoremove"}, "tok": 10}
+{"id": "53e5c7a818d8e63d-3:52400356", "out": {"command": "git push origin feature/pdf-export"}, "tok": 12}
+{"id": "fixed031v1:66152304", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed025v4:47372129", "out": {"command": "w"}, "tok": 7}
+{"id": "fixed021v5:73779228", "out": {"command": "lspci"}, "tok": 9}
+{"id": "fixed009v5:95221504", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "fixed005v3:49792316", "out": {"command": "date"}, "tok": 7}
+{"id": "fixed123v0:69394308", "out": {"ask": "Do you want me to run `git add . && git commit -m 'message' && git push` for you? If so, what commit message would you like to use?"}, "tok": 43}
+{"id": "fixed145v4:91033753", "out": {"command": "git checkout -- . && git clean -fd"}, "tok": 15}
+{"id": "fixed063v4:7359510", "out": {"command": "ls -lh"}, "tok": 9}
+{"id": "fixed026v1:41706620", "out": {"command": "who"}, "tok": 7}
+{"id": "c817c5e794459348-7:56540783", "out": {"command": "git config --global core.editor nvim"}, "tok": 14}
+{"id": "7e347abe1f28ef20-1:17714220", "out": {"command": "git reset HEAD docker-compose.dev.yml"}, "tok": 13}
+{"id": "fixed042v1:45017524", "out": {"command": "python3 --version"}, "tok": 10}
+{"id": "fixed067v2:58973111", "out": {"command": "ls -d */"}, "tok": 10}
+{"id": "fixed000v1:2239604", "out": {"command": "df -h"}, "tok": 9}
+{"id": "fixed062v1:30188272", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "fixed081v5:13853800", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "fixed047v0:51279248", "out": {"command": "ps aux --sort=-%mem | head -20"}, "tok": 18}
+{"id": "fixed118v3:1024148", "out": {"command": "git add -A && git commit --amend"}, "tok": 16}
+{"id": "fixed116v1:50697360", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed025v2:2322590", "out": {"command": "who"}, "tok": 7}
+{"id": "4f51b8a9eeab90cc-3:55753596", "out": {"command": "git branch -m wip-dashboard feature/dashboard-redesign"}, "tok": 17}
+{"id": "fixed087v4:16589133", "out": {"command": "sudo apt update && sudo apt upgrade -y"}, "tok": 15}
+{"id": "cc02c1b60799aec1-10:51833759", "out": {"command": "git mv config/app.yaml config/application.yml"}, "tok": 14}
+{"id": "fixed133v2:92029236", "out": {"command": "git remote -v"}, "tok": 10}
+{"id": "fixed096v4:67823284", "out": {"command": "sudo snap refresh"}, "tok": 9}
+{"id": "fixed141v1:89486200", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "fixed077v3:62957804", "out": {"command": "cd .."}, "tok": 8}
+{"id": "fixed025v4:48101871", "out": {"command": "who"}, "tok": 7}
+{"id": "80cbe7c5dc1265e3-10:87590968", "out": {"command": "git stash clear"}, "tok": 9}
+{"id": "fixed085v4:89746813", "out": {"command": "sudo poweroff"}, "tok": 9}
+{"id": "fixed102v4:53141566", "out": {"command": "git status"}, "tok": 8}
+{"id": "fixed020v3:49078216", "out": {"command": "lsusb"}, "tok": 8}
+{"id": "fixed025v5:84332300", "out": {"command": "who"}, "tok": 7}
+{"id": "fixed058v0:77509855", "out": {"ask": "Which window or directory are you referring to? Could you share the path or the name of the window you want to know the location of?"}, "tok": 34}
+{"id": "2965b43eda417a70-7:68937568", "out": {"command": "git checkout -b feat/wishlist-sharing v2.3.0"}, "tok": 20}
+{"id": "506a22bdc294f60e-5:36452420", "out": {"command": "git add src/components src/hooks"}, "tok": 12}
+{"id": "fixed103v5:92809524", "out": {"command": "git status --porcelain"}, "tok": 11}
+{"id": "fixed142v3:61660690", "out": {"command": "git checkout master"}, "tok": 9}
+{"id": "fixed076v1:94691716", "out": {"command": "cd ~"}, "tok": 8}
+{"id": "a2371b6c2075f06e-7:21800400", "out": {"command": "git log --author=\"priya\" --after=\"2025-02-28\" --before=\"2025-03-31\""}, "tok": 42}
+{"id": "1bfe3d37d26f258b-4:29530010", "out": {"command": "git add config/database.yml config/cache.yml && git commit -m 'Tune database and cache settings'"}, "tok": 27}
+{"id": "80cbe7c5dc1265e3-2:14552888", "out": {"command": "git stash push -m \"pause-for-code-review\""}, "tok": 17}
+{"id": "fixed070v2:71911405", "out": {"command": "du -sh ."}, "tok": 10}
+{"id": "70d3671510f9d959-4:71490017", "out": {"command": "git stash && git reset --hard HEAD~4 && git stash pop"}, "tok": 20}
+{"id": "7c6f576e384ea878-2:31312120", "out": {"command": "git fetch origin && git rebase origin/develop"}, "tok": 16}
+{"id": "eb8b025fe7525aad-8:57606820", "out": {"command": "git diff develop -- tests/cache.test.js"}, "tok": 14}
+{"id": "cc02c1b60799aec1-2:45380148", "out": {"command": "git mv src/routes.js src/router.js"}, "tok": 14}
+{"id": "fixed085v1:10366940", "out": {"command": "sudo poweroff"}, "tok": 9}
+{"id": "8b2ff34bc15cdf53-7:84117533", "out": {"command": "git log --after=\"2025-03-01\" --before=\"2025-04-15\""}, "tok": 36}
+{"id": "0745dae9454e1188-9:94450180", "out": {"command": "mkdir -p configs && git submodule add git@github.com:acme/shared-configs.git configs/shared"}, "tok": 27}
+{"id": "7c6f576e384ea878-7:1207304", "out": {"command": "git cherry-pick f4e5d6c^..a7b8c9e"}, "tok": 26}
+{"id": "a9b266397bb80cdb-4:7201972", "out": {"command": "git commit -am 'chore: bump internal dependency versions'"}, "tok": 19}
+{"id": "fixed156v3:86549584", "out": {"command": "git rebase --abort"}, "tok": 11}
+{"id": "fixed159v0:37008241", "out": {"command": "git reflog"}, "tok": 9}
+{"id": "fixed130v5:40242228", "out": {"command": "git branch"}, "tok": 8}
+{"id": "4f51b8a9eeab90cc-0:25409299", "out": {"command": "git checkout -b feature/auth-flow"}, "tok": 13}
+{"id": "fixed162v0:38169864", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed085v5:79145276", "out": {"command": "sudo poweroff"}, "tok": 9}
+{"id": "2965b43eda417a70-3:36844252", "out": {"command": "git branch -m hotfix/null-checkout hotfix/null-checkout-idempotency"}, "tok": 24}
+{"id": "fixed090v3:18127639", "out": {"command": "sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove -y"}, "tok": 24}
+{"id": "7c6f576e384ea878-1:85034338", "out": {"command": "git merge --no-ff release-5.2"}, "tok": 17}
+{"id": "7f202ee365db8247-7:80501988", "out": {"command": "git log --stat -5"}, "tok": 12}
+{"id": "fixed134v5:6211728", "out": {"command": "git tag -l"}, "tok": 10}
+{"id": "fixed120v5:5421332", "out": {"command": "git pull"}, "tok": 8}
+{"id": "c817c5e794459348-2:93633783", "out": {"command": "git config --global user.name \"Dmitri Ivanov\""}, "tok": 19}
+{"id": "fixed068v2:74740416", "out": {"command": "ls -1 | wc -l"}, "tok": 13}
+{"id": "fixed053v5:56316364", "out": {"command": "journalctl -xe --reverse"}, "tok": 12}
+{"id": "fixed004v0:66619740", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "fixed133v1:31489156", "out": {"ask": "Do you mean list remote Git remotes (git remote -v), or list remote SSH hosts you've connected to?"}, "tok": 30}
+{"id": "6ae9ec813a1631d3-9:67256239", "out": {"ask": "What is the name of the production remote? (e.g., 'production', 'prod', 'origin')"}, "tok": 28}
+{"id": "206bfad1fba8e784-1:73213700", "out": {"command": "git rm -f scripts/deploy_v1.sh"}, "tok": 16}
+{"id": "fixed027v2:82287634", "out": {"command": "env"}, "tok": 7}
+{"id": "fixed094v1:22952028", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "fixed134v2:96161948", "out": {"command": "git tag -l"}, "tok": 10}
+{"id": "fixed037v2:22129234", "out": {"command": "timedatectl"}, "tok": 10}
+{"id": "fixed036v4:17384754", "out": {"command": "locale"}, "tok": 7}
+{"id": "1fdbc3a12501ac26-6:73327468", "out": {"command": "git clone --depth 5 https://gitlab.com/frontend/charts-lib.git"}, "tok": 22}
+{"id": "fixed039v3:53210018", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "fixed032v5:60249696", "out": {"command": "echo $USER"}, "tok": 9}
+{"id": "4ddf9728ad1e7ff5-2:61971755", "out": {"command": "git tag -a patch-0917 4f8bc2a -m 'Emergency fix for login timeout'"}, "tok": 32}
+{"id": "17cc3a0a8589a18d-10:44499879", "out": {"command": "git merge --squash feature/batch-import && git commit -m \"Add batch import support\""}, "tok": 26}
+{"id": "101e56431e8e602d-3:9237336", "out": {"command": "git clone --depth 10 https://github.com/arcos/renderfarm.git"}, "tok": 23}
+{"id": "b8aed2c81428a8c0-11:76950024", "out": {"command": "git reset HEAD src/services/payment_gateway.rb"}, "tok": 14}
+{"id": "077f8350ea813a7e-1:23427288", "out": {"command": "git log -5 -p"}, "tok": 12}
+{"id": "2b630190c19479e0-10:26389788", "out": {"command": "git checkout -- pkg/routes.py"}, "tok": 12}
+{"id": "cc02c1b60799aec1-1:56369134", "out": {"command": "git reset HEAD deploy_notes.txt"}, "tok": 12}
+{"id": "02964abc5716c4e2-4:61552880", "out": {"command": "git push origin v4.0.0"}, "tok": 15}
+{"id": "02964abc5716c4e2-3:56142532", "out": {"command": "git tag -d legacy-v0.9"}, "tok": 15}
+{"id": "fixed162v2:50141053", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed113v4:44148997", "out": {"command": "git diff HEAD"}, "tok": 9}
+{"id": "7f202ee365db8247-8:76543868", "out": {"command": "git show a4e7f2b"}, "tok": 15}
+{"id": "2965b43eda417a70-5:59711044", "out": {"command": "git branch -D experiment/graphql-subscriptions"}, "tok": 14}
+{"id": "40008357f8343ecb-3:84437285", "out": {"command": "git blame src/utils/parser.js"}, "tok": 12}
+{"id": "fixed131v2:58052295", "out": {"command": "git branch -a"}, "tok": 10}
+{"id": "fixed048v5:53109356", "out": {"command": "ps -ef"}, "tok": 9}
+{"id": "c817c5e794459348-2:42268080", "out": {"command": "git config --global user.name \"Dmitri Ivanov\""}, "tok": 19}
+{"id": "fixed112v0:82603867", "out": {"command": "git diff --staged"}, "tok": 11}
+{"id": "fixed095v1:47395772", "out": {"command": "snap list"}, "tok": 8}
+{"id": "fixed114v5:53179444", "out": {"command": "git log --pretty=format: --numstat | awk '{files[$3]+=$1+$2} END{for(f in files) print files[f], f}' | sort -rn"}, "tok": 44}
+{"id": "5d232784dae92668-11:82223116", "out": {"command": "git tag nightly-build-0615"}, "tok": 15}
+{"id": "fixed119v5:4323068", "out": {"command": "git commit --amend --no-edit"}, "tok": 14}
+{"id": "fixed154v2:34721336", "out": {"command": "git clean -n"}, "tok": 10}
+{"id": "fixed138v5:76490782", "out": {"command": "git stash list"}, "tok": 9}
+{"id": "fixed017v1:82412068", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "dac97dd4611ce03c-4:26361924", "out": {"command": "git config --global init.defaultBranch release"}, "tok": 14}
+{"id": "694c1225e586f015-11:15267824", "out": {"command": "git fetch staging feature/grpc-streaming"}, "tok": 13}
+{"id": "fixed070v2:90384645", "out": {"command": "du -sh ."}, "tok": 10}
+{"id": "fixed064v4:22781691", "out": {"command": "ls -lt"}, "tok": 9}
+{"id": "fixed064v2:84207540", "out": {"command": "ls -lt"}, "tok": 9}
+{"id": "fixed086v4:93338044", "out": {"command": "sudo apt update"}, "tok": 9}
+{"id": "ce0236b43c19fa6b-7:73471080", "out": {"ask": "Are `hotfix/login-timeout` and `v2.8.1` both tags/branches in a specific git repository? If so, what is the path to that repository?"}, "tok": 44}
+{"id": "101e56431e8e602d-11:31857148", "out": {"command": "git submodule add git@github.com:sorensen/config-schema.git vendor/config-schema"}, "tok": 23}
+{"id": "99eae2d437ca3705-4:10360992", "out": {"command": "git log origin/release-2.4..release-2.4"}, "tok": 20}
+{"id": "b8aed2c81428a8c0-4:85270304", "out": {"command": "git reset --soft HEAD~3"}, "tok": 13}
+{"id": "fixed132v5:68076020", "out": {"command": "git branch --show-current"}, "tok": 11}
+{"id": "fixed112v3:24828324", "out": {"command": "git status"}, "tok": 8}
+{"id": "fixed052v4:20920940", "out": {"command": "systemctl list-units --type=service --state=loaded"}, "tok": 19}
+{"id": "fixed110v3:61480567", "out": {"command": "git log -1 && git diff HEAD~1 HEAD"}, "tok": 17}
+{"id": "fixed015v2:79818395", "out": {"command": "cat /etc/os-release"}, "tok": 11}
+{"id": "fixed078v4:30343903", "out": {"command": "cd /"}, "tok": 8}
+{"id": "0583ffe4ddb83cfa-10:61476416", "out": {"ask": "Which repository are you referring to? Please provide the path to the repo (e.g., `git config init.defaultBranch trunk` for global config, or `git symbolic-ref HEAD refs/heads/trunk` for a specific repo)."}, "tok": 52}
+{"id": "101e56431e8e602d-6:76284412", "out": {"command": "git clone https://github.com/kowalc/nfs-client.git"}, "tok": 19}
+{"id": "c817c5e794459348-0:23183565", "out": {"command": "git config user.name \"Yuki Tanaka\""}, "tok": 16}
+{"id": "4f51b8a9eeab90cc-4:68263560", "out": {"command": "git branch -d experiment/legacy-nav"}, "tok": 14}
+{"id": "fixed080v5:79620116", "out": {"command": "exit"}, "tok": 7}
+{"id": "03819e3f51e2b6b1-4:58653606", "out": {"command": "git tag -a milestone-beta f4e8b9c -m \"Beta milestone before QA review\""}, "tok": 28}
+{"id": "fixed134v2:15176516", "out": {"ask": "Which project directory would you like to check the tags for? Please provide the path or name of the project."}, "tok": 28}
+{"id": "7e347abe1f28ef20-9:86132544", "out": {"command": "git checkout a1c9f5e -- tests/integration/test_cache.py"}, "tok": 22}
+{"id": "fixed057v1:30922158", "out": {"command": "crontab -e"}, "tok": 11}
+{"id": "fixed055v1:70507596", "out": {"ask": "Which port number(s) do you want to open? Please specify the port number and whether you want to open it for TCP, UDP, or both."}, "tok": 37}
+{"id": "fixed123v1:95357504", "out": {"ask": "Which remote and branch would you like to push to? (e.g., `origin main` or `origin HEAD`?)"}, "tok": 31}
+{"id": "a6100be0b88ad815-9:11894708", "out": {"command": "git branch perf-dashboard abc1234"}, "tok": 15}
+{"id": "fixed100v3:81261028", "out": {"command": "sudo systemctl daemon-reload"}, "tok": 11}
+{"id": "fixed061v5:38282128", "out": {"command": "ls -a"}, "tok": 9}
+{"id": "fixed035v2:99251173", "out": {"command": "jobs -l"}, "tok": 9}
+{"id": "fixed010v5:67696349", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "fixed104v4:92742065", "out": {"command": "git log"}, "tok": 8}
+{"id": "fixed052v4:57473454", "out": {"command": "systemctl list-units --type=service --all"}, "tok": 17}
+{"id": "fixed037v3:55182149", "out": {"command": "timedatectl"}, "tok": 10}
+{"id": "fixed042v0:63350736", "out": {"command": "python --version"}, "tok": 9}
+{"id": "fixed028v2:6343000", "out": {"command": "env"}, "tok": 7}
+{"id": "5c562994cb46e282-9:18922652", "out": {"ask": "What is the name or path of the stash file you saved?"}, "tok": 19}
+{"id": "e7a050e7d4d4925b-11:79773474", "out": {"command": "git rm --cached build/artifacts.zip"}, "tok": 14}
+{"id": "fixed105v5:81681900", "out": {"command": "git log --oneline"}, "tok": 11}
+{"id": "fixed152v3:94051236", "out": {"ask": "Do you want to keep the changes from the last commit in your working directory (soft reset) or discard them entirely (hard reset)? And which repository/directory should I run this in?"}, "tok": 44}
+{"id": "fixed144v1:34393508", "out": {"ask": "What exactly do you want to reset? For example: delete all files in this folder, reset a git repo, or something else?"}, "tok": 33}
+{"id": "051bfbbb58f837e6-3:99126112", "out": {"command": "git diff a1b2c3d e4f5g6h"}, "tok": 22}
+{"id": "02964abc5716c4e2-10:72266016", "out": {"command": "git push origin --tags"}, "tok": 11}
+{"id": "fixed161v1:52304668", "out": {"command": "git config --list"}, "tok": 10}
+{"id": "fixed079v2:26061868", "out": {"command": "clear"}, "tok": 7}
+{"id": "fixed004v3:83354772", "out": {"command": "uptime"}, "tok": 7}
+{"id": "8b2ff34bc15cdf53-11:82283304", "out": {"command": "git log --all --grep='hotfix' --stat --oneline"}, "tok": 21}
+{"id": "c1a1250e50c6442c-4:23674300", "out": {"command": "git config --global init.defaultBranch trunk"}, "tok": 14}
+{"id": "fixed040v1:32926940", "out": {"command": "cat /proc/cpuinfo"}, "tok": 11}
+{"id": "fixed141v2:26180463", "out": {"command": "git checkout main"}, "tok": 9}
+{"id": "5c562994cb46e282-3:83715193", "out": {"command": "git stash pop"}, "tok": 9}
+{"id": "fixed111v1:87622476", "out": {"command": "git diff"}, "tok": 8}
+{"id": "00195aa8a0d3d957-11:33299832", "out": {"ask": "What is the project's repository directory (folder name) in your home directory?"}, "tok": 22}
+{"id": "fixed125v2:15224935", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed026v3:2723568", "out": {"command": "who && whoami && w"}, "tok": 12}
+{"id": "fixed085v4:90511810", "out": {"command": "sudo shutdown now"}, "tok": 9}
+{"id": "fixed048v1:95559960", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "99eae2d437ca3705-4:88422802", "out": {"command": "git fetch origin release-2.4 && git log origin/release-2.4..HEAD --oneline"}, "tok": 28}
+{"id": "99eae2d437ca3705-0:43451728", "out": {"command": "git log -p -2 -- src/utils/logger.ts"}, "tok": 17}
+{"id": "fixed043v0:52416494", "out": {"command": "git --version"}, "tok": 9}
+{"id": "70d3671510f9d959-5:42403828", "out": {"command": "git revert a3f7c1e"}, "tok": 15}
+{"id": "fixed127v2:85792986", "out": {"command": "git push --force-with-lease"}, "tok": 13}
+{"id": "506a22bdc294f60e-0:77647084", "out": {"command": "git add src/utils/logger.ts"}, "tok": 12}
+{"id": "fixed125v3:56670772", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed118v5:13882312", "out": {"command": "git commit --amend"}, "tok": 11}
+{"id": "fixed134v3:92028619", "out": {"command": "git tag -l"}, "tok": 10}
+{"id": "fixed029v4:57328971", "out": {"command": "echo $PATH"}, "tok": 9}
+{"id": "077f8350ea813a7e-4:51672048", "out": {"command": "git log --oneline --since=\"2023-09-01\""}, "tok": 25}
+{"id": "fixed161v4:8424321", "out": {"command": "git config --list --show-origin --show-scope"}, "tok": 17}
+{"id": "b8aed2c81428a8c0-3:70550680", "out": {"command": "git reset HEAD lib/parsers/csv_handler.rb"}, "tok": 15}
+{"id": "fixed157v3:86435173", "out": {"command": "git rebase --continue"}, "tok": 11}
+{"id": "fixed109v0:5419388", "out": {"command": "git log -1"}, "tok": 10}
+{"id": "fixed026v1:56444228", "out": {"command": "w"}, "tok": 7}
+{"id": "506a22bdc294f60e-6:80153446", "out": {"command": "git commit -am \"rename UserCtx to UserContext across codebase\""}, "tok": 21}
+{"id": "8f191e20fba16962-11:19224223", "out": {"command": "git cherry-pick -S d4e8b72"}, "tok": 19}
+{"id": "00195aa8a0d3d957-8:5963131", "out": {"command": "git rebase -i main"}, "tok": 12}
+{"id": "fixed001v4:73421616", "out": {"command": "df -h ."}, "tok": 10}
+{"id": "fixed137v4:99325605", "out": {"command": "git stash apply"}, "tok": 9}
+{"id": "fixed130v4:46105281", "out": {"command": "git branch"}, "tok": 8}
+{"id": "fixed032v1:28845316", "out": {"command": "whoami"}, "tok": 8}
+{"id": "fixed128v5:48017188", "out": {"command": "git fetch"}, "tok": 8}
+{"id": "fixed074v2:71857263", "out": {"command": "cd .."}, "tok": 8}
+{"id": "fixed153v2:31368596", "out": {"command": "yes"}, "tok": 7}
+{"id": "fixed149v2:97900999", "out": {"command": "git reset --hard HEAD~1"}, "tok": 13}
+{"id": "fixed057v4:42224576", "out": {"command": "crontab -e"}, "tok": 11}
+{"id": "fixed137v3:51178024", "out": {"command": "git stash apply"}, "tok": 9}
+{"id": "fixed069v4:36423872", "out": {"command": "tree"}, "tok": 7}
+{"id": "fixed033v2:17402048", "out": {"command": "history"}, "tok": 7}
+{"id": "17cc3a0a8589a18d-9:31852320", "out": {"ask": "What is the name of the upstream remote (e.g., \"upstream\") and the release branch you want to rebase onto (e.g., \"release\", \"main\")?"}, "tok": 43}
+{"id": "8f191e20fba16962-5:30968296", "out": {"ask": "Which branch should be merged into the current branch — is it literally named `integration/payment-gateway`, or is that a directory path?"}, "tok": 33}
+{"id": "e7a050e7d4d4925b-10:89055084", "out": {"command": "git rm --cached tmp/cache.json"}, "tok": 13}
+{"id": "fixed150v1:84836476", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "fixed137v2:84825798", "out": {"command": "git stash apply"}, "tok": 9}
+{"id": "fixed139v1:87978516", "out": {"ask": "Do you have multiple stashes, or just one? If you have more than one, which one do you want to drop? (Run `git stash list` to see them.)"}, "tok": 43}
+{"id": "077f8350ea813a7e-8:9137140", "out": {"command": "git log --all --oneline --grep='hotfix' --regexp-ignore-case"}, "tok": 23}
+{"id": "077f8350ea813a7e-4:16929236", "out": {"ask": "What's the path to the project directory?"}, "tok": 15}
+{"id": "dac97dd4611ce03c-10:71533108", "out": {"command": "git config --global color.ui auto"}, "tok": 13}
+{"id": "a6100be0b88ad815-8:80383577", "out": {"command": "git checkout spike-redis"}, "tok": 11}
+{"id": "e7a050e7d4d4925b-6:82093436", "out": {"command": "git ls-files"}, "tok": 9}
+{"id": "fixed074v2:95589704", "out": {"command": "cd .."}, "tok": 8}
+{"id": "fixed120v3:76710200", "out": {"command": "git pull"}, "tok": 8}
+{"id": "fixed036v1:15806948", "out": {"command": "locale"}, "tok": 7}
+{"id": "fixed025v2:98102243", "out": {"command": "who"}, "tok": 7}
+{"id": "d1e0d10739b4d5da-11:60906660", "out": {"command": "git fetch origin && git checkout -b feature/batch-import origin/main"}, "tok": 20}
+{"id": "fixed117v0:48951264", "out": {"command": "git add -u"}, "tok": 10}
+{"id": "fixed029v3:97131619", "out": {"command": "echo $PATH"}, "tok": 9}
+{"id": "fixed114v1:46932684", "out": {"ask": "Which directory or repository do you want the changed files summary for, and compared against what (e.g., last commit, a specific branch, or uncommitted changes)?"}, "tok": 40}
+{"id": "7e347abe1f28ef20-3:21834540", "out": {"ask": "Which repository should I run `git revert 4f7c3a1` in? Could you provide the path to the git repo?"}, "tok": 35}
+{"id": "40008357f8343ecb-5:93376301", "out": {"command": "git rm --cached build/artifacts.tar.gz && rm build/artifacts.tar.gz"}, "tok": 22}
+{"id": "506a22bdc294f60e-8:1304012", "out": {"command": "git add tests/integration/checkout.test.ts"}, "tok": 15}
+{"id": "fixed125v2:54551149", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed094v1:88960032", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "fixed069v2:34158294", "out": {"command": "tree"}, "tok": 7}
+{"id": "86e70569b253adfc-3:18394148", "out": {"ask": "What is the current name of the remote you want to rename? (e.g., 'upstream'?)"}, "tok": 28}
+{"id": "a6d5172310597943-8:17594516", "out": {"command": "git add docs/deployment.md"}, "tok": 12}
+{"id": "00195aa8a0d3d957-0:91312944", "out": {"command": "git merge staging-v2"}, "tok": 11}
+{"id": "fixed083v5:3380842", "out": {"command": "sudo shutdown -h now"}, "tok": 11}
+{"id": "fixed153v5:82449116", "out": {"command": "git clean -fd"}, "tok": 10}
+{"id": "fixed030v4:15686249", "out": {"command": "echo $HOME"}, "tok": 9}
+{"id": "cc02c1b60799aec1-10:87560920", "out": {"command": "git mv config/app.yaml config/application.yml"}, "tok": 14}
+{"id": "fixed074v3:14575870", "out": {"command": "cd .."}, "tok": 8}
+{"id": "8f191e20fba16962-3:3362292", "out": {"command": "git merge --squash feature/search-engine"}, "tok": 14}
+{"id": "fixed013v1:21530936", "out": {"command": "uname -r"}, "tok": 9}
+{"id": "fixed025v2:891484", "out": {"command": "who"}, "tok": 7}
+{"id": "fixed036v5:69217352", "out": {"ask": "What would you like to do with locale settings? For example: view current settings, list available locales, or set a specific locale (e.g., en_US.UTF-8)?"}, "tok": 43}
+{"id": "fixed104v3:3772992", "out": {"ask": "Which repository would you like to see the commit history for?"}, "tok": 18}
+{"id": "077f8350ea813a7e-9:6961196", "out": {"command": "git show a3f7c1e"}, "tok": 15}
+{"id": "fixed042v3:85537018", "out": {"command": "python3 --version"}, "tok": 10}
+{"id": "fixed116v5:42757006", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed129v0:97760460", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed161v4:76968584", "out": {"command": "git config --list --show-origin"}, "tok": 13}
+{"id": "8f191e20fba16962-10:92336266", "out": {"command": "git rebase -i staging"}, "tok": 12}
+{"id": "fixed125v4:31391681", "out": {"command": "git push -u origin main"}, "tok": 12}
+{"id": "fixed029v5:66263040", "out": {"command": "echo $PATH"}, "tok": 9}
+{"id": "fixed086v1:35524428", "out": {"command": "apt update"}, "tok": 8}
+{"id": "fixed005v5:70304560", "out": {"command": "date"}, "tok": 7}
+{"id": "fixed113v1:5591900", "out": {"command": "git diff HEAD~1"}, "tok": 11}
+{"id": "fixed075v3:41904828", "out": {"command": "cd ~"}, "tok": 8}
+{"id": "fixed156v2:67696120", "out": {"command": "echo 'Yes, git rebase --abort is the correct command to cancel an in-progress rebase. It restores your branch to the state it was in before the rebase started.'"}, "tok": 43}
+{"id": "ce0236b43c19fa6b-2:31162260", "out": {"command": "git diff 4f3c2a1 e9b7d05"}, "tok": 23}
+{"id": "fixed099v0:46088133", "out": {"command": "history -c && history -w"}, "tok": 13}
+{"id": "fixed094v2:70747221", "out": {"command": "apt list --upgradable"}, "tok": 11}
+{"id": "0745dae9454e1188-8:55218188", "out": {"command": "git clone --branch stable https://github.com/flutter/packages.git flutter-packages"}, "tok": 20}
+{"id": "077f8350ea813a7e-9:84431758", "out": {"command": "git show a3f7c1e"}, "tok": 15}
+{"id": "4f51b8a9eeab90cc-4:93217849", "out": {"command": "git branch -d experiment/legacy-nav"}, "tok": 14}
+{"id": "fixed096v2:12031390", "out": {"command": "sudo snap refresh"}, "tok": 9}
+{"id": "fixed028v1:42035793", "out": {"command": "env"}, "tok": 7}
+{"id": "8b2ff34bc15cdf53-4:23530003", "out": {"command": "git log --all --oneline --grep='refactor' -i"}, "tok": 21}
+{"id": "fixed154v5:23009836", "out": {"command": "git status --porcelain | grep '^??'"}, "tok": 16}
+{"id": "00195aa8a0d3d957-4:79046509", "out": {"command": "git cherry-pick abc1f47"}, "tok": 15}
+{"id": "fixed146v5:54563032", "out": {"command": "git reset HEAD"}, "tok": 9}
+{"id": "00195aa8a0d3d957-5:56121593", "out": {"command": "git merge i18n-rewrite -m \"Incorporate i18n rewrite into main\""}, "tok": 28}
+{"id": "fixed134v5:92206920", "out": {"ask": "What file or directory are you referring to? Could you provide the path or name?"}, "tok": 23}
+{"id": "fixed127v1:4339768", "out": {"command": "git push --force-with-lease"}, "tok": 13}
+{"id": "fixed149v3:25406644", "out": {"command": "git revert HEAD --no-edit"}, "tok": 12}
+{"id": "fixed154v1:43447304", "out": {"command": "git clean -n"}, "tok": 10}
+{"id": "fixed066v1:58501360", "out": {"command": "ls -R"}, "tok": 9}
+{"id": "03819e3f51e2b6b1-7:20243196", "out": {"command": "git push origin v4.2-stable"}, "tok": 15}
+{"id": "fixed117v5:47580508", "out": {"command": "git add -u"}, "tok": 10}
+{"id": "fixed107v5:65381929", "out": {"command": "git log --stat"}, "tok": 10}
+{"id": "fixed126v5:23429136", "out": {"command": "git push --tags"}, "tok": 10}
+{"id": "8f191e20fba16962-8:56795021", "out": {"command": "git merge hotfix/null-pointer -m \"Merge hotfix/null-pointer: resolve crash on empty payload\""}, "tok": 27}
+{"id": "03819e3f51e2b6b1-3:88666244", "out": {"command": "git tag legacy-snapshot a1b2c3d"}, "tok": 18}
+{"id": "fixed128v5:47662906", "out": {"command": "git fetch --all"}, "tok": 10}
+{"id": "fixed017v1:61808552", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed102v4:4962101", "out": {"command": "git status"}, "tok": 8}
+{"id": "8b2ff34bc15cdf53-0:77954000", "out": {"command": "git log -30 --oneline"}, "tok": 14}
+{"id": "e7a050e7d4d4925b-10:37756024", "out": {"command": "git reset HEAD tmp/cache.json"}, "tok": 12}
+{"id": "fixed059v4:89162888", "out": {"command": "ls"}, "tok": 7}
+{"id": "e7a050e7d4d4925b-9:7712786", "out": {"ask": "Which commit or revision would you like to attribute the lines in `src/components/Header.tsx` to? (e.g., a specific commit hash, or do you want to compare against a particular branch?)"}, "tok": 47}
+{"id": "1bfe3d37d26f258b-4:41481971", "out": {"command": "git add config/database.yml config/cache.yml && git commit -m 'Tune database and cache settings'"}, "tok": 27}
+{"id": "fixed106v5:42255200", "out": {"command": "git log --all --graph --oneline"}, "tok": 15}
+{"id": "a2371b6c2075f06e-10:70151220", "out": {"command": "git log -5 -- config/database.yml"}, "tok": 14}
+{"id": "a6100be0b88ad815-8:96640552", "out": {"command": "git checkout spike-redis"}, "tok": 11}
+{"id": "fixed099v0:63001744", "out": {"ask": "Which application's session history do you want to clear? (e.g., bash history, a specific app, browser, etc.)"}, "tok": 32}
+{"id": "fixed012v0:89520404", "out": {"command": "uname -a && uname -m && uname -r"}, "tok": 17}
+{"id": "fixed149v4:61921345", "out": {"command": "git reset --hard HEAD~1"}, "tok": 13}
+{"id": "fixed115v4:29060419", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed017v3:22584685", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "fixed030v0:96081376", "out": {"command": "echo $HOME"}, "tok": 9}
+{"id": "fixed007v4:80811892", "out": {"command": "whoami"}, "tok": 8}
+{"id": "a9b266397bb80cdb-3:63853320", "out": {"command": "git add src/api/routes.ts && git commit -m \"feat: add pagination to user listing endpoint\""}, "tok": 27}
+{"id": "fixed098v5:41935452", "out": {"ask": "Which account's password would you like to change — your own account or another user's?"}, "tok": 24}
+{"id": "dac97dd4611ce03c-1:14468116", "out": {"command": "git config user.email m.kowalska@devteam.io"}, "tok": 19}
+{"id": "b483f41eef4b3c92-0:4490557", "out": {"command": "git stash push -m 'WIP on auth refactor'"}, "tok": 18}
+{"id": "fixed131v3:14473491", "out": {"command": "git branch -a"}, "tok": 10}
+{"id": "fixed046v0:73229651", "out": {"command": "ps -ef"}, "tok": 9}
+{"id": "eb8b025fe7525aad-2:40822408", "out": {"command": "git diff a3f19bc e7d2401 -- config/settings.yaml"}, "tok": 25}
+{"id": "eb8b025fe7525aad-6:77585676", "out": {"command": "git diff --name-only hotfix/timeout-bug origin/hotfix/timeout-bug"}, "tok": 25}
+{"id": "fixed112v4:80284223", "out": {"command": "git diff --staged"}, "tok": 11}
+{"id": "fixed142v4:25328978", "out": {"command": "git checkout master"}, "tok": 9}
+{"id": "fixed150v3:23575940", "out": {"command": "git reset --soft HEAD~1"}, "tok": 13}
+{"id": "206bfad1fba8e784-7:24905273", "out": {"command": "git blame -L config/database.json"}, "tok": 13}
+{"id": "fixed031v1:16023368", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "fixed051v0:7243568", "out": {"command": "systemctl --failed"}, "tok": 10}
+{"id": "fixed037v4:3353810", "out": {"command": "timedatectl"}, "tok": 10}
+{"id": "fixed042v1:18732076", "out": {"command": "python --version"}, "tok": 9}
+{"id": "ce0236b43c19fa6b-10:4544544", "out": {"command": "git diff --name-only a1b2c3d f4e5d6c"}, "tok": 25}
+{"id": "fixed050v0:44869996", "out": {"command": "systemctl list-units --type=service --all"}, "tok": 17}
+{"id": "a2371b6c2075f06e-10:50107653", "out": {"command": "git log -5 --oneline -- config/database.yml"}, "tok": 17}
+{"id": "506a22bdc294f60e-3:79841544", "out": {"command": "git commit -am 'fix off-by-one in pagination'"}, "tok": 18}
+{"id": "b8aed2c81428a8c0-11:50859972", "out": {"command": "git reset HEAD src/services/payment_gateway.rb"}, "tok": 14}
+{"id": "fixed112v3:40471132", "out": {"command": "git diff --staged"}, "tok": 11}
+{"id": "fixed068v0:93722072", "out": {"command": "ls | wc -l"}, "tok": 11}
+{"id": "fixed116v5:53503149", "out": {"command": "git add -A"}, "tok": 10}
+{"id": "fixed039v4:46692390", "out": {"command": "ulimit -a"}, "tok": 10}
+{"id": "fixed065v5:39537148", "out": {"command": "ls -laS"}, "tok": 10}
+{"id": "077f8350ea813a7e-4:8278972", "out": {"command": "git log --since='2023-09-01' --oneline"}, "tok": 25}
+{"id": "86e70569b253adfc-8:46899028", "out": {"ask": "Which project/repository are you referring to? Please provide the path to the git repository."}, "tok": 23}
+{"id": "fixed162v3:35455865", "out": {"command": "git config --global --list"}, "tok": 12}
+{"id": "fixed134v0:5883268", "out": {"command": "git tag -l"}, "tok": 10}
+{"id": "fixed050v0:27473566", "out": {"command": "echo '=== UPTIME ===' && uptime && echo '=== DISK USAGE ===' && df -h && echo '=== MEMORY ===' && free -h && echo '=== CPU INFO ===' && lscpu | head -10 && echo '=== TOP PROCESSES ===' && ps aux --sort=-%mem | head -10 && echo '=== SYSTEMD FAILED UNITS ===' && systemctl --failed 2>/dev/null || echo 'systemctl not available' && echo '=== KERNEL ===' && uname -a"}, "tok": 119}
+{"id": "1fdbc3a12501ac26-5:211288", "out": {"command": "git clone git@github.com:embedded/firmware-v2.git fw-v2"}, "tok": 22}
+{"id": "cc02c1b60799aec1-5:34833908", "out": {"command": "git rm --cached secrets.env"}, "tok": 12}
+{"id": "139c0caab283f24c-5:16090972", "out": {"command": "git stash drop stash@{1}"}, "tok": 14}
+{"id": "fixed066v5:26169564", "out": {"ask": "Do you want a recursive listing of all files and directories (e.g., `ls -R`), or do you want to see the contents of every file (e.g., their text contents)?"}, "tok": 47}
+{"id": "fixed040v3:19407581", "out": {"command": "lscpu | grep -E 'CPU\\(s\\)|Core|Thread|Socket|Model name'"}, "tok": 29}
+{"id": "6ae9ec813a1631d3-10:7918064", "out": {"command": "git remote set-url origin git@github.com:nova-suite/api-gateway.git"}, "tok": 22}
+{"id": "40008357f8343ecb-7:64750980", "out": {"command": "git mv lib/helpers_old.js lib/helpers_v2.js"}, "tok": 17}
+{"id": "fixed029v1:20340252", "out": {"ask": "What would you like to do with the PATH variable? For example: display it, add a directory to it, or set a specific value?"}, "tok": 35}
+{"id": "fixed046v1:45750420", "out": {"ask": "Could you clarify what you'd like to do with running programs? For example: list running processes, kill a specific process, or something else?"}, "tok": 35}
+{"id": "fixed067v5:56856124", "out": {"ask": "Which folder do you want to list directories from? (e.g., a specific path or the current home folder?)"}, "tok": 29}
+{"id": "70d3671510f9d959-11:35373495", "out": {"command": "git checkout 7e1a90c -- spec/models/order_spec.rb"}, "tok": 22}
+{"id": "0583ffe4ddb83cfa-4:32211196", "out": {"ask": "Which tool are you configuring? For example: GitHub (global vs per-account), GitLab, Gitea, or just `git init` defaults? The command differs depending on the platform."}, "tok": 45}
+{"id": "5d232784dae92668-10:61661871", "out": {"command": "git push --tags <upstream-remote-name>"}, "tok": 17}
+{"id": "506a22bdc294f60e-1:93908523", "out": {"command": "git add config/prod.yaml config/staging.yaml"}, "tok": 16}
+{"id": "a9b266397bb80cdb-6:69814077", "out": {"command": "git add tests/auth_spec.rb && git commit -m \"test: cover token refresh edge cases\""}, "tok": 26}
+{"id": "051bfbbb58f837e6-8:39465212", "out": {"command": "git diff --name-only 9f8e7d6 3c4b5a1"}, "tok": 27}
+{"id": "1fdbc3a12501ac26-11:1140398", "out": {"command": "git submodule add git@github.com:internal/config-hashes.git infra/config-hashes"}, "tok": 23}
+{"id": "7e347abe1f28ef20-5:93010784", "out": {"ask": "Which version control system are you using — Git, SVN, or something else? And is the file tracked in a repository (i.e., was it committed at some point)?"}, "tok": 42}
+{"id": "ce0236b43c19fa6b-6:72771947", "out": {"command": "git diff --word-diff 7b2e1c4 f0a9d38 -- README.md"}, "tok": 30}
+{"id": "fixed136v0:37436552", "out": {"ask": "Do you mean a git stash (you want to pop/apply a stashed change), or something else like a hidden file or a git branch? If it's a stash, do you want to pop the most recent one or a specific one?"}, "tok": 56}
+{"id": "eb8b025fe7525aad-3:41658072", "out": {"command": "git diff --name-only 9c44aef 1b82f03"}, "tok": 26}
+{"id": "101e56431e8e602d-9:60853064", "out": {"command": "git clone --single-branch --branch hotfix/login-redirect https://gitlab.com/bianchi/webui.git"}, "tok": 30}
+{"id": "03819e3f51e2b6b1-4:92951414", "out": {"command": "git tag -a milestone-beta f4e8b9c -m \"Beta milestone before QA review\""}, "tok": 28}
+{"id": "4ddf9728ad1e7ff5-3:40901429", "out": {"ask": "Do you want to delete the tag only locally (`git tag -d rc-4`) or also remove it from the remote repository (`git push origin :refs/tags/rc-4`)? If remote, what is the remote name (e.g., `origin`)? And is `rc-4` the exact tag name?"}, "tok": 72}
+{"id": "fixed114v4:16185485", "out": {"ask": "Could you clarify which repository or directory you'd like me to check? Also, are you looking for changes compared to a specific branch, commit, or tag (e.g., `main`, `HEAD~1`), or uncommitted changes in your working tree?"}, "tok": 59}
+{"id": "53e5c7a818d8e63d-8:5484812", "out": {"ask": "Could you clarify what you mean by \"legacy remote\"? Are you referring to a Git remote (e.g., `git remote rename legacy archive`), or something else? Also, what is the current name of the remote you want to rename?"}, "tok": 56}

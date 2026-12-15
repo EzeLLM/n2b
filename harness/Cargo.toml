@@ -1,0 +1,17 @@
+[package]
+name = "n2b"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.23.1"
+fancy-regex = "0.21.0"
+matrixmultiply = "0.3.11"
+rustyline = "19.0.0"
+serde_json = "1.0.157"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r1-ep12-ep12-d20-s0/dev_v2.jsonl", "n": 1000, "strict": 0.645, "accepted": 0.784, "judged": 322, "by_kind": {"compound": 0.6794, "basic": 0.881, "task": 0.8415, "invent": 0.803, "ground": 0.6931, "ambiguous": 1.0, "sys": 0.3714, "notfound": 0.6667}, "requests": {"total": 0, "ok": 0, "err": 0, "tok": 0, "skipped": 322}}

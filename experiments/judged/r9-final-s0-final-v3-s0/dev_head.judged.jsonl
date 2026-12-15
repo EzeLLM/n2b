@@ -1,0 +1,121 @@
+{"id": "13", "out": {"ok": true}, "tok": 6}
+{"id": "31", "out": {"ok": true}, "tok": 6}
+{"id": "33", "out": {"ok": true}, "tok": 6}
+{"id": "36", "out": {"ok": true}, "tok": 6}
+{"id": "40", "out": {"ok": true}, "tok": 6}
+{"id": "107", "out": {"ok": true}, "tok": 6}
+{"id": "108", "out": {"ok": true}, "tok": 6}
+{"id": "100", "out": {"ok": true}, "tok": 6}
+{"id": "128", "out": {"ok": true}, "tok": 6}
+{"id": "120", "out": {"ok": true}, "tok": 6}
+{"id": "132", "out": {"ok": true}, "tok": 6}
+{"id": "165", "out": {"ok": true}, "tok": 6}
+{"id": "186", "out": {"ok": true}, "tok": 6}
+{"id": "195", "out": {"ok": true}, "tok": 6}
+{"id": "194", "out": {"ok": true}, "tok": 6}
+{"id": "217", "out": {"ok": true}, "tok": 6}
+{"id": "209", "out": {"ok": true}, "tok": 6}
+{"id": "218", "out": {"ok": true}, "tok": 6}
+{"id": "231", "out": {"ok": true}, "tok": 6}
+{"id": "223", "out": {"ok": true}, "tok": 6}
+{"id": "233", "out": {"ok": true}, "tok": 6}
+{"id": "252", "out": {"ok": true}, "tok": 6}
+{"id": "255", "out": {"ok": true}, "tok": 6}
+{"id": "260", "out": {"ok": true}, "tok": 6}
+{"id": "266", "out": {"ok": true}, "tok": 6}
+{"id": "302", "out": {"ok": true}, "tok": 6}
+{"id": "307", "out": {"ok": true}, "tok": 6}
+{"id": "316", "out": {"ok": true}, "tok": 6}
+{"id": "321", "out": {"ok": true}, "tok": 6}
+{"id": "736", "out": {"ok": true}, "tok": 6}
+{"id": "739", "out": {"ok": true}, "tok": 6}
+{"id": "751", "out": {"ok": true}, "tok": 6}
+{"id": "758", "out": {"ok": true}, "tok": 6}
+{"id": "775", "out": {"ok": true}, "tok": 6}
+{"id": "771", "out": {"ok": true}, "tok": 6}
+{"id": "786", "out": {"ok": true}, "tok": 6}
+{"id": "801", "out": {"ok": true}, "tok": 6}
+{"id": "874", "out": {"ok": true}, "tok": 6}
+{"id": "878", "out": {"ok": true}, "tok": 6}
+{"id": "888", "out": {"ok": true}, "tok": 6}
+{"id": "895", "out": {"ok": true}, "tok": 6}
+{"id": "919", "out": {"ok": true}, "tok": 6}
+{"id": "370", "out": {"ok": true}, "tok": 6}
+{"id": "380", "out": {"ok": true}, "tok": 6}
+{"id": "393", "out": {"ok": true}, "tok": 6}
+{"id": "416", "out": {"ok": true}, "tok": 6}
+{"id": "436", "out": {"ok": true}, "tok": 6}
+{"id": "448", "out": {"ok": true}, "tok": 6}
+{"id": "431", "out": {"ok": true}, "tok": 6}
+{"id": "449", "out": {"ok": true}, "tok": 6}
+{"id": "473", "out": {"ok": true}, "tok": 6}
+{"id": "480", "out": {"ok": true}, "tok": 6}
+{"id": "486", "out": {"ok": true}, "tok": 6}
+{"id": "494", "out": {"ok": true}, "tok": 6}
+{"id": "502", "out": {"ok": true}, "tok": 6}
+{"id": "511", "out": {"ok": true}, "tok": 6}
+{"id": "524", "out": {"ok": true}, "tok": 6}
+{"id": "599", "out": {"ok": true}, "tok": 6}
+{"id": "616", "out": {"ok": true}, "tok": 6}
+{"id": "618", "out": {"ok": true}, "tok": 6}
+{"id": "624", "out": {"ok": true}, "tok": 6}
+{"id": "638", "out": {"ok": true}, "tok": 6}
+{"id": "650", "out": {"ok": true}, "tok": 6}
+{"id": "653", "out": {"ok": true}, "tok": 6}
+{"id": "658", "out": {"ok": true}, "tok": 6}
+{"id": "682", "out": {"ok": true}, "tok": 6}
+{"id": "665", "out": {"ok": true}, "tok": 6}
+{"id": "709", "out": {"ok": true}, "tok": 6}
+{"id": "711", "out": {"ok": true}, "tok": 6}
+{"id": "229", "out": {"ok": false, "why": "git diff HEAD includes staged changes, not just unstaged ones"}, "tok": 23}
+{"id": "257", "out": {"ok": false, "why": "w -s shows logged-in users, not system logs"}, "tok": 22}
+{"id": "741", "out": {"ok": false, "why": "Adds apt upgrade which installs packages, beyond the requested refresh"}, "tok": 22}
+{"id": "856", "out": {"ok": false, "why": "clear only clears the screen, not the command history"}, "tok": 21}
+{"id": "823", "out": {"ok": false, "why": "sudo apt upgrade installs updates instead of just listing pending ones"}, "tok": 22}
+{"id": "262", "out": {"ok": false, "why": "Missing -X ours; does not resolve conflicts in favour of ours"}, "tok": 24}
+{"id": "728", "out": {"ok": false, "why": "bun audit is a dependency security checker, not git blame; wrong command entirely"}, "tok": 27}
+{"id": "331", "out": {"ok": false, "why": "Shows only total size of current folder, not individual item sizes"}, "tok": 23}
+{"id": "112", "out": {"ok": false, "why": "Only lists upgradable packages; does not refresh the package lists. Needs 'sudo apt update'."}, "tok": 31}
+{"id": "519", "out": {"ok": false, "why": "Missing -a flag; hidden files are not shown"}, "tok": 21}
+{"id": "78", "out": {"ok": false, "why": "The -a flag includes remote-tracking branches, not just local ones. The request specifically asked for local branches."}, "tok": 33}
+{"id": "378", "out": {"ok": false, "why": "Command lists AWS CloudWatch log groups, not currently logged-in users"}, "tok": 24}
+{"id": "48", "out": {"ok": false, "why": "crontab -l lists existing entries; crontab -e opens the editor to set up/edit scheduled tasks"}, "tok": 34}
+{"id": "54", "out": {"ok": false, "why": "HEAD~1 shows last commit's changes, not uncommitted working tree edits the user wants to sanity-check before committing"}, "tok": 34}
+{"id": "160", "out": {"ok": false, "why": "df -h / only shows disk usage; it doesn't free space by clearing the apt cache as requested."}, "tok": 33}
+{"id": "216", "out": {"ok": false, "why": "Missing --rebase flag; plain git pull creates a merge commit instead of rebasing local work on top"}, "tok": 32}
+{"id": "781", "out": {"ok": false, "why": "hub browse opens the repo in a web browser; it does not restore stashed changes"}, "tok": 28}
+{"id": "430", "out": {"ok": false, "why": "uname -o typically just prints 'GNU', not the OS distribution name"}, "tok": 25}
+{"id": "419", "out": {"ok": false, "why": "git status gives full output, not short format; missing -s flag"}, "tok": 25}
+{"id": "661", "out": {"ok": false, "why": "lsfd lists open file descriptors, not USB devices"}, "tok": 21}
+{"id": "203", "out": {"ok": false, "why": "git config --list shows all settings, not just the editor; it doesn't specifically peek at the text editor"}, "tok": 33}
+{"id": "748", "out": {"ok": false, "why": "systemd-inhibit is for preventing sleep during operations, not for reloading systemd unit files after edits"}, "tok": 30}
+{"id": "662", "out": {"ok": false, "why": "ls -la only lists files, does not reset anything"}, "tok": 22}
+{"id": "249", "out": {"ok": false, "why": "uname -o --version is invalid; --version is not a valid flag for -o, so the command fails"}, "tok": 34}
+{"id": "445", "out": {"ok": false, "why": "git merge --no-ff performs a merge, not a listing of unmerged branches"}, "tok": 28}
+{"id": "506", "out": {"ok": false, "why": "rm -fd is not a valid command; should be git clean -fd"}, "tok": 26}
+{"id": "527", "out": {"ok": false, "why": "ps -ef shows all system processes, not the current shell's job table"}, "tok": 26}
+{"id": "111", "out": {"ok": false, "why": "du -sh shows directory size used, not disk space (free/total/available) on the filesystem as df -h does"}, "tok": 37}
+{"id": "769", "out": {"ok": false, "why": "Missing -f flag; git rm will refuse to remove a tracked file with uncommitted changes, failing to delete the file"}, "tok": 35}
+{"id": "851", "out": {"ok": false, "why": "Invalid flag: 'env -a' is not a valid option for env; command will fail with an error."}, "tok": 34}
+{"id": "329", "out": {"ok": false, "why": "The command 'sudo shutdown -r instal' is invalid and would reboot the system instead of installing updates."}, "tok": 32}
+{"id": "465", "out": {"ok": false, "why": "git remote -v only lists configured remotes; it does not push commits to the remote repository"}, "tok": 30}
+{"id": "837", "out": {"ok": false, "why": "Tries to change password for nonexistent user 'passowrd' instead of running passwd to change the current user's password"}, "tok": 35}
+{"id": "357", "out": {"ok": false, "why": "Uses apt-get instead of apt, and --auto-remove is a redundant/incorrect flag for apt-get autoremove"}, "tok": 33}
+{"id": "492", "out": {"ok": false, "why": "free --mebi is not a valid flag; the command will fail with an unrecognized option error"}, "tok": 30}
+{"id": "531", "out": {"ok": false, "why": "pwd shows current directory; readlink -f notes resolves a specific file, not the current working directory"}, "tok": 31}
+{"id": "579", "out": {"ok": false, "why": "User only asked to update package lists, not install upgrades; apt upgrade is extra and potentially surprising"}, "tok": 30}
+{"id": "693", "out": {"ok": false, "why": "Arguments are reversed; shows what remote has that local lacks, not what local hasn't pushed"}, "tok": 29}
+{"id": "102", "out": {"ok": false, "why": "--stat shows only file change summaries (insertion/deletion counts), not the complete diffs. The user explicitly asked for full changes, which requires -p (patch)."}, "tok": 44}
+{"id": "927", "out": {"ok": false, "why": "The command sets user.name instead of listing/showing the current settings. The user asked to see their settings, not change them."}, "tok": 37}
+{"id": "394", "out": {"ok": false, "why": "Missing -12 limit (shows all commits, not last dozen) and adds unexpected -C projects/dozen directory change"}, "tok": 35}
+{"id": "870", "out": {"ok": false, "why": "Uses 'git diff' instead of 'git log'; git diff does not support --since or --shortlog flags and will fail."}, "tok": 38}
+{"id": "350", "out": {"ok": false, "why": "Argument order is reversed; shows changes from auth-refactor to develop instead of develop to auth-refactor, inverting the diff direction."}, "tok": 38}
+{"id": "592", "out": {"ok": false, "why": "git reflog shows local commit history changes, not remote repository URLs. The correct command is git remote -v."}, "tok": 34}
+{"id": "687", "out": {"ok": false, "why": "Uses local release-2.4 instead of origin/release-2.4, which may differ from the remote branch"}, "tok": 34}
+{"id": "452", "out": {"ok": false, "why": "git stash apply restores changes but does not remove them from the stash list; the user explicitly asked for the stash to be removed after applying."}, "tok": 39}
+{"id": "332", "out": {"ok": false, "why": "'head log' is not a valid command; it tries to run a nonexistent 'head' binary with argument 'log' instead of showing the git reflog"}, "tok": 42}
+{"id": "896", "out": {"ok": false, "why": "git diff 5 is not valid for showing recent commits; it compares working tree to a ref named '5', not the last 5 commits. The correct command is git log -5 -- config/database.yml."}, "tok": 54}
+{"id": "387", "out": {"ok": false, "why": "git rm --cached only unstages the file but leaves it on disk; it does not remove uncommitted edits as requested. The correct command git rm -f deletes the file and removes it from tracking."}, "tok": 52}
+{"id": "244", "out": {"ok": false, "why": "ps aux | grep bash shows all bash processes system-wide, not processes launched from the current shell. The correct approach uses 'ps' with the current shell's PID (e.g., ps --ppid $$) or 'jobs' for background jobs."}, "tok": 62}
+{"id": "634", "out": {"ok": false, "why": "Not robust: breaks on filenames with spaces, and $9 is wrong for multi-link directories (e.g., 'drwxr-xr-x 2 user group' shifts fields). The known correct command ls -d */ is simpler and handles all cases."}, "tok": 63}
+{"id": "606", "out": {"ok": false, "why": "git reset --soft HEAD~1 moves the branch pointer back, discarding the most recent commit from history. The user wants all previous commits preserved AND the change undone — git revert HEAD creates a new commit that undoes the change while keeping full history intact. git reset --soft removes the commit from history entirely."}, "tok": 74}

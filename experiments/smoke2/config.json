@@ -1,0 +1,48 @@
+{
+ "model": {
+  "vocab": 8202,
+  "d": 192,
+  "n_head": 4,
+  "ff_mult": 4.0,
+  "schedule": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "max_len": 512,
+  "attn": "prefix",
+  "loop_embed": false,
+  "loop_gain": false,
+  "name": "smoke2"
+ },
+ "args": {
+  "data": "data/final/rehearsal",
+  "name": "smoke2",
+  "steps": 1500,
+  "epochs": 10.0,
+  "batch_tokens": 8192,
+  "lr": 0.001,
+  "wd": 0.05,
+  "warmup": 300,
+  "clip": 1.0,
+  "opt": "adamw",
+  "seed": 0,
+  "log_every": 250,
+  "eval_every": 1500,
+  "qat_bits": 0,
+  "qat_frac": 0.1,
+  "resume": false,
+  "train_file": "train.pt",
+  "init": "",
+  "train_frac": 1.0,
+  "compile": false,
+  "cpu": true,
+  "set": [
+   "d=192",
+   "n_head=4",
+   "schedule=unique:4"
+  ]
+ },
+ "params": 3344273
+}

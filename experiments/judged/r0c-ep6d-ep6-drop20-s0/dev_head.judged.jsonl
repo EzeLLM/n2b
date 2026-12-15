@@ -1,0 +1,145 @@
+{"id": "0", "out": {"ok": true}, "tok": 6}
+{"id": "2", "out": {"ok": true}, "tok": 6}
+{"id": "13", "out": {"ok": true}, "tok": 6}
+{"id": "31", "out": {"ok": true}, "tok": 6}
+{"id": "33", "out": {"ok": true}, "tok": 6}
+{"id": "59", "out": {"ok": true}, "tok": 6}
+{"id": "63", "out": {"ok": true}, "tok": 6}
+{"id": "107", "out": {"ok": true}, "tok": 6}
+{"id": "137", "out": {"ok": true}, "tok": 6}
+{"id": "151", "out": {"ok": true}, "tok": 6}
+{"id": "163", "out": {"ok": true}, "tok": 6}
+{"id": "173", "out": {"ok": true}, "tok": 6}
+{"id": "654", "out": {"ok": true}, "tok": 6}
+{"id": "660", "out": {"ok": true}, "tok": 6}
+{"id": "667", "out": {"ok": true}, "tok": 6}
+{"id": "712", "out": {"ok": true}, "tok": 6}
+{"id": "714", "out": {"ok": true}, "tok": 6}
+{"id": "743", "out": {"ok": true}, "tok": 6}
+{"id": "753", "out": {"ok": true}, "tok": 6}
+{"id": "760", "out": {"ok": true}, "tok": 6}
+{"id": "773", "out": {"ok": true}, "tok": 6}
+{"id": "777", "out": {"ok": true}, "tok": 6}
+{"id": "781", "out": {"ok": true}, "tok": 6}
+{"id": "788", "out": {"ok": true}, "tok": 6}
+{"id": "206", "out": {"ok": true}, "tok": 6}
+{"id": "228", "out": {"ok": true}, "tok": 6}
+{"id": "233", "out": {"ok": true}, "tok": 6}
+{"id": "231", "out": {"ok": true}, "tok": 6}
+{"id": "301", "out": {"ok": true}, "tok": 6}
+{"id": "306", "out": {"ok": true}, "tok": 6}
+{"id": "315", "out": {"ok": true}, "tok": 6}
+{"id": "320", "out": {"ok": true}, "tok": 6}
+{"id": "322", "out": {"ok": true}, "tok": 6}
+{"id": "343", "out": {"ok": true}, "tok": 6}
+{"id": "380", "out": {"ok": true}, "tok": 6}
+{"id": "348", "out": {"ok": true}, "tok": 6}
+{"id": "375", "out": {"ok": true}, "tok": 6}
+{"id": "406", "out": {"ok": true}, "tok": 6}
+{"id": "443", "out": {"ok": true}, "tok": 6}
+{"id": "449", "out": {"ok": true}, "tok": 6}
+{"id": "469", "out": {"ok": true}, "tok": 6}
+{"id": "481", "out": {"ok": true}, "tok": 6}
+{"id": "495", "out": {"ok": true}, "tok": 6}
+{"id": "489", "out": {"ok": true}, "tok": 6}
+{"id": "512", "out": {"ok": true}, "tok": 6}
+{"id": "516", "out": {"ok": true}, "tok": 6}
+{"id": "525", "out": {"ok": true}, "tok": 6}
+{"id": "124", "out": {"ok": false, "why": "sudo reboot restarts the system instead of granting admin access"}, "tok": 22}
+{"id": "160", "out": {"ok": false, "why": "Command is for RabbitMQ permissions, not git branch switching"}, "tok": 22}
+{"id": "181", "out": {"ok": false, "why": "Missing --edit flag; won't open editor for message"}, "tok": 22}
+{"id": "664", "out": {"ok": false, "why": "Renames files by appending a dot instead of resetting git state"}, "tok": 23}
+{"id": "141", "out": {"ok": false, "why": "Only stages main.tf, missing variables.tf which the correct command includes"}, "tok": 24}
+{"id": "587", "out": {"ok": true}, "tok": 6}
+{"id": "825", "out": {"ok": false, "why": "The command performs upgrades instead of just listing pending updates."}, "tok": 22}
+{"id": "783", "out": {"ok": false, "why": "git restore . discards working tree changes, not stash pop"}, "tok": 23}
+{"id": "755", "out": {"ok": false, "why": "Only shows UTC date/time; misses offset from UTC and sync state"}, "tok": 24}
+{"id": "803", "out": {"ok": false, "why": "User asked for 'auto' but command sets 'true'"}, "tok": 23}
+{"id": "255", "out": {"ok": false, "why": "Only lists current user's processes, not all processes"}, "tok": 21}
+{"id": "600", "out": {"ok": true}, "tok": 6}
+{"id": "730", "out": {"ok": false, "why": "Command is unrelated to git blame; it shows kernel selection, not file attribution"}, "tok": 26}
+{"id": "4", "out": {"ok": false, "why": "Missing --before=\"2025-03-01\" to limit the end date"}, "tok": 31}
+{"id": "367", "out": {"ok": false, "why": "Only shows staged changes, misses unstaged changes"}, "tok": 20}
+{"id": "617", "out": {"ok": true}, "tok": 6}
+{"id": "640", "out": {"ok": true}, "tok": 6}
+{"id": "652", "out": {"ok": false, "why": "ls lists all files, not git-dirty files; misses the git status request entirely"}, "tok": 28}
+{"id": "57", "out": {"ok": false, "why": "jj prev is a Jujutsu command, not git; it does not abort a git merge"}, "tok": 31}
+{"id": "184", "out": {"ok": false, "why": "Wrong commit hash and --no-edit doesn't suppress the commit message"}, "tok": 24}
+{"id": "202", "out": {"ok": false, "why": "git --version shows the git version, not the configured text editor"}, "tok": 24}
+{"id": "677", "out": {"ok": false, "why": "Used -p (patch) instead of --stat; shows full diffs, not file statistics"}, "tok": 29}
+{"id": "656", "out": {"ok": false, "why": "'git stashempty' is not a valid git command; it will fail with an error."}, "tok": 29}
+{"id": "77", "out": {"ok": false, "why": "Does not filter for release/* branches; --show-current only prints the current branch name, not matching branches"}, "tok": 32}
+{"id": "752", "out": {"ok": false, "why": "Command renames a branch in an existing repo, not the global default for new projects"}, "tok": 28}
+{"id": "158", "out": {"ok": false, "why": "df -h . only shows disk usage; it does not free space by clearing the apt cache as requested"}, "tok": 32}
+{"id": "779", "out": {"ok": false, "why": "git pull fetches from remote, it does not push local commits or set upstream tracking"}, "tok": 28}
+{"id": "261", "out": {"ok": false, "why": "Does not resolve conflicts in favour of ours; missing -X ours strategy option"}, "tok": 26}
+{"id": "334", "out": {"ok": false, "why": "Missing --global flag, so the alias is set locally instead of globally"}, "tok": 25}
+{"id": "394", "out": {"ok": false, "why": "Missing -12 limit; shows all commits instead of last dozen"}, "tok": 24}
+{"id": "793", "out": {"ok": false, "why": "Uses --before with same date (yields nothing) and omits --shortlog flag"}, "tok": 29}
+{"id": "696", "out": {"ok": false, "why": "git branch release-2.4 creates a new branch, it does not compare against the remote branch"}, "tok": 31}
+{"id": "229", "out": {"ok": false, "why": "git diff HEAD shows both staged and unstaged changes, not just unstaged ones"}, "tok": 27}
+{"id": "845", "out": {"ok": true}, "tok": 6}
+{"id": "741", "out": {"ok": false, "why": "uname -o only prints the OS type (e.g. GNU/Linux), not the distribution name or version"}, "tok": 32}
+{"id": "850", "out": {"ok": true}, "tok": 6}
+{"id": "876", "out": {"ok": true}, "tok": 6}
+{"id": "880", "out": {"ok": true}, "tok": 6}
+{"id": "419", "out": {"ok": false, "why": "User asked for short status (-s flag); assistant gave full status instead"}, "tok": 25}
+{"id": "120", "out": {"ok": false, "why": "git show displays the tag object but does not verify its signature; git tag -v is needed to verify the GPG signature"}, "tok": 36}
+{"id": "897", "out": {"ok": true}, "tok": 6}
+{"id": "917", "out": {"ok": true}, "tok": 6}
+{"id": "920", "out": {"ok": true}, "tok": 6}
+{"id": "933", "out": {"ok": true}, "tok": 6}
+{"id": "225", "out": {"ok": false, "why": "The command pushes to the remote instead of comparing branches; it is destructive and does not show divergence."}, "tok": 31}
+{"id": "330", "out": {"ok": false, "why": "du -sh . shows only the current folder's total size, not individual item sizes as requested"}, "tok": 30}
+{"id": "663", "out": {"ok": false, "why": "dmesg grep shows kernel log messages, not current USB device enumeration; lsusb is the standard tool for listing enumerated USB peripherals"}, "tok": 37}
+{"id": "430", "out": {"ok": false, "why": "uname -o typically returns 'GNU' on Linux, not the specific OS distribution name"}, "tok": 28}
+{"id": "763", "out": {"ok": false, "why": "gitk is a GUI tool, not a command-line equivalent of git log; it may not be installed and requires a display"}, "tok": 36}
+{"id": "691", "out": {"ok": false, "why": "git status shows all changed files but not the summary statistics (insertions/deletions per file) that git diff --stat provides"}, "tok": 37}
+{"id": "249", "out": {"ok": false, "why": "uname -o only prints the OS type (e.g. GNU/Linux), not the distribution name or version number"}, "tok": 33}
+{"id": "356", "out": {"ok": false, "why": "Used apt-get instead of apt, added --dry-run (doesn't actually remove), and omitted sudo"}, "tok": 31}
+{"id": "436", "out": {"ok": false, "why": "The command only lists the global config; it does not set color.ui to auto."}, "tok": 28}
+{"id": "500", "out": {"ok": false, "why": "Command unsets a shell function, does not show running processes or resource usage"}, "tok": 26}
+{"id": "690", "out": {"ok": false, "why": "Uses local 'release-2.4' instead of 'origin/release-2.4', which may differ from the remote tracking branch"}, "tok": 38}
+{"id": "466", "out": {"ok": false, "why": "git remote -v only lists configured remotes; it does not push commits to the remote repository"}, "tok": 30}
+{"id": "203", "out": {"ok": false, "why": "Missing 'daemon-reload' subcommand and 'sudo'; 'systemctl reload' alone is invalid and does nothing useful."}, "tok": 36}
+{"id": "217", "out": {"ok": false, "why": "--format=\"\" only hides the commit message, not the code diff; it doesn't show just the file list like --stat does"}, "tok": 37}
+{"id": "771", "out": {"ok": false, "why": "Missing -f flag; git rm will refuse to remove a file that has staged changes or differs from HEAD, failing to complete the request."}, "tok": 39}
+{"id": "371", "out": {"ok": false, "why": "dpkg -L $(which ls) only lists files belonging to the 'ls' package, not all installed packages"}, "tok": 34}
+{"id": "445", "out": {"ok": false, "why": "git merge --merged is not a valid command; it would attempt a merge, not list unmerged branches"}, "tok": 32}
+{"id": "519", "out": {"ok": false, "why": "Missing 'git commit' prefix; 'amend' is not a valid command"}, "tok": 27}
+{"id": "593", "out": {"ok": false, "why": "echo $PATH shows system PATH, not git remote URLs"}, "tok": 22}
+{"id": "543", "out": {"ok": false, "why": "User asked to list all branches; assistant only shows the current branch"}, "tok": 24}
+{"id": "105", "out": {"ok": false, "why": "sudo apt update refreshes the package index but does not list which packages have newer releases; the user needs apt list --upgradable (or similar) to see them."}, "tok": 45}
+{"id": "153", "out": {"ok": false, "why": "The command shows merged branches instead of unmerged ones. The user asked for branches that have NOT been merged, which requires --no-merged, not --merged."}, "tok": 44}
+{"id": "193", "out": {"ok": false, "why": "uname -o only prints the generic OS type (e.g. 'GNU/Linux'), not the distribution version info that /etc/os-release provides"}, "tok": 39}
+{"id": "507", "out": {"ok": false, "why": "Command is 'rfetch -fd' instead of 'git clean -fd'; wrong command entirely"}, "tok": 30}
+{"id": "528", "out": {"ok": false, "why": "sacct is an SGE scheduler command, not a shell built-in for listing shell jobs"}, "tok": 29}
+{"id": "215", "out": {"ok": false, "why": "Missing --rebase flag; without it, changes are merged rather than rebased on top, which is exactly what the user wanted to avoid."}, "tok": 40}
+{"id": "387", "out": {"ok": false, "why": "Wrong command entirely: uses invalid -C syntax, runs checkout (discards edits) instead of git rm, and targets wrong path"}, "tok": 37}
+{"id": "635", "out": {"ok": false, "why": "cython -V checks Cython version, not Python version"}, "tok": 23}
+{"id": "111", "out": {"ok": false, "why": "The command 'top' is a system process monitor, not a package list refresh command. The correct command is 'sudo apt update' which refreshes the package lists from repositories."}, "tok": 47}
+{"id": "392", "out": {"ok": false, "why": "Wrong tool (gitk GUI), wrong scope (all files, not src/lib/parser.js), and adds an arbitrary time filter not requested"}, "tok": 38}
+{"id": "349", "out": {"ok": false, "why": "Branch order is reversed; shows changes from feature/auth-refactor to develop instead of develop to feature/auth-refactor, inverting the diff direction."}, "tok": 40}
+{"id": "487", "out": {"ok": false, "why": "Includes hidden dotfiles and the '.' entry itself, unlike the requested 'everything' (non-hidden) one level deep"}, "tok": 34}
+{"id": "839", "out": {"ok": false, "why": "shutdown now powers off the system instead of changing the password"}, "tok": 22}
+{"id": "858", "out": {"ok": false, "why": "clear only clears the screen display, not the command history"}, "tok": 22}
+{"id": "17", "out": {"ok": false, "why": "The --global flag targets the global config instead of the local repo config. The user wants to remove the local override so the global setting takes effect, but this command would delete their global email instead."}, "tok": 51}
+{"id": "742", "out": {"ok": false, "why": "ls -lS sorts by file size, not by last changed time. The user asked for sorting by modification time, which requires the -t flag (e.g., ls -lt)."}, "tok": 49}
+{"id": "929", "out": {"ok": false, "why": "passwd changes the system login password, not git config settings"}, "tok": 22}
+{"id": "938", "out": {"ok": false, "why": "exa is a directory listing tool, not git rm --cached"}, "tok": 24}
+{"id": "29", "out": {"ok": false, "why": "ps aux is a one-time snapshot, not real-time; sort -rss sorts by RSS memory, not CPU usage; and it lacks the -h flag so it sorts numerically (least busy first, not busiest first)."}, "tok": 56}
+{"id": "546", "out": {"ok": false, "why": "The command uses 'remove' instead of 'rename', which would delete the remote rather than rename it, and the syntax is also incorrect."}, "tok": 39}
+{"id": "580", "out": {"ok": false, "why": "User only asked to update the package list, not to install upgrades. The extra 'apt upgrade' does more than requested."}, "tok": 36}
+{"id": "861", "out": {"ok": false, "why": "Wrong package manager and wrong command; paccheck --version doesn't list upgradable packages"}, "tok": 28}
+{"id": "265", "out": {"ok": false, "why": "git revert creates a new commit undoing changes rather than removing the commit; the user asked to get rid of the commit itself, which requires git reset HEAD~1 (or --soft/--mixed)"}, "tok": 51}
+{"id": "872", "out": {"ok": false, "why": "Command is unrelated to git log; it attempts to apply a git stash, not show commit history."}, "tok": 31}
+{"id": "532", "out": {"ok": false, "why": "echo $SHELL shows the current shell (e.g. /bin/bash), not the current working directory. The user needs pwd to see where they are."}, "tok": 43}
+{"id": "40", "out": {"ok": false, "why": "The URL is malformed (https://github.com/django/django/django-auth instead of https://github.com/django/django.git) and the target folder name 'django-auth' is missing, so the clone would fail or produce the wrong result."}, "tok": 62}
+{"id": "898", "out": {"ok": false, "why": "git diff 5 is not valid syntax; it doesn't show the 5 most recent commits for that file"}, "tok": 33}
+{"id": "474", "out": {"ok": false, "why": "The user's repo uses 'master' as the main branch (per the known correct command), but the assistant assumed 'main'. 'git switch main' would fail with an error since that branch doesn't exist."}, "tok": 54}
+{"id": "94", "out": {"ok": false, "why": "uname -mp gives minimal info (kernel name, machine hardware, processor type) but does not show detailed CPU architecture info like lscpu does (e.g., CPU family, model, flags, cache, cores, etc.) which is what's needed to diagnose an architecture mismatch"}, "tok": 67}
+{"id": "548", "out": {"ok": false, "why": "Only shows the hard file descriptor limit, not all system limits as requested. The user asked for all limits (ulimit -a), but this command only shows one specific limit."}, "tok": 47}
+{"id": "607", "out": {"ok": false, "why": "git reset --soft HEAD~1 removes the commit from history rather than preserving it; git revert HEAD creates a new commit that undoes the change while keeping all previous commits intact."}, "tok": 47}
+{"id": "937", "out": {"ok": false, "why": "The command applies the stash (restoring changes) instead of dropping/deleting it. The user explicitly asked to discard the stash entry, which requires `git stash drop`."}, "tok": 46}
+{"id": "636", "out": {"ok": false, "why": "Fragile and potentially incorrect: awk '{print $9}' breaks on filenames with spaces, and grep '^d' can miss edge cases. The known correct answer uses the simpler and more robust ls -d */."}, "tok": 55}
+{"id": "837", "out": {"ok": false, "why": "The user asked to see the directories the system searches for programs (i.e., the PATH variable), but the assistant's command `which -a node` looks up a specific program's locations, not the search path itself."}, "tok": 56}

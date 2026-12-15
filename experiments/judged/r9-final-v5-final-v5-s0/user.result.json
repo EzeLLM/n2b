@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r9-final-v5-final-v5-s0/user.jsonl", "n": 92, "strict": 0.8913, "accepted": 0.913, "judged": 9, "by_kind": {"user": 0.913}, "requests": {"total": 9, "ok": 9, "err": 0, "tok": 257, "skipped": 0, "seconds": 0.8}}

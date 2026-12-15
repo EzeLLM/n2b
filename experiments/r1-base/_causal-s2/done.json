@@ -1,0 +1,1 @@
+{"name": "r1-base/_causal-s2", "final_dev_loss": {"causal-s2": 0.1599}, "best_dev_loss": {"causal-s2": 0.1572}, "best_step": {"causal-s2": 21000}, "steps": 24438, "seconds": 1306.0}

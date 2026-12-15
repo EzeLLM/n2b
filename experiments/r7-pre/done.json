@@ -1,0 +1,1 @@
+{"name": "r7-pre", "final_dev_loss": {"pre-s0": 0.1906}, "best_dev_loss": {"pre-s0": 0.1599}, "best_step": {"pre-s0": 12000}, "steps": 24438, "seconds": 1279.1}

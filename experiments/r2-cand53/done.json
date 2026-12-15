@@ -1,0 +1,1 @@
+{"name": "r2-cand53", "final_dev_loss": {"u12x576-pre2-d20-ep12-s0": 0.1905}, "best_dev_loss": {"u12x576-pre2-d20-ep12-s0": 0.1637}, "best_step": {"u12x576-pre2-d20-ep12-s0": 52000}, "steps": 97944, "seconds": 5616.6}

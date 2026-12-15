@@ -1,0 +1,532 @@
+{"id": "5", "out": {"ok": true}, "tok": 6}
+{"id": "6", "out": {"ok": true}, "tok": 6}
+{"id": "7", "out": {"ok": true}, "tok": 6}
+{"id": "8", "out": {"ok": true}, "tok": 6}
+{"id": "12", "out": {"ok": true}, "tok": 6}
+{"id": "15", "out": {"ok": true}, "tok": 6}
+{"id": "34", "out": {"ok": true}, "tok": 6}
+{"id": "36", "out": {"ok": true}, "tok": 6}
+{"id": "39", "out": {"ok": true}, "tok": 6}
+{"id": "0", "out": {"ok": false, "why": "Checksummed .txt files instead of the three .docx files requested"}, "tok": 25}
+{"id": "41", "out": {"ok": true}, "tok": 6}
+{"id": "46", "out": {"ok": true}, "tok": 6}
+{"id": "42", "out": {"ok": true}, "tok": 6}
+{"id": "48", "out": {"ok": true}, "tok": 6}
+{"id": "50", "out": {"ok": true}, "tok": 6}
+{"id": "49", "out": {"ok": true}, "tok": 6}
+{"id": "51", "out": {"ok": true}, "tok": 6}
+{"id": "54", "out": {"ok": true}, "tok": 6}
+{"id": "35", "out": {"ok": false, "why": "Misses deploy.log.1 which is also a log file; the glob *.log doesn't match it, so not all log files were copied."}, "tok": 41}
+{"id": "40", "out": {"ok": false, "why": "Directory names differ from the expected 'directory', 'subdirectory', 'subsubdirectory' naming convention"}, "tok": 31}
+{"id": "38", "out": {"ok": false, "why": "Misses rotated .log files (auth.log.1, nginx.log.1) and files in subdirectories (old/) that the correct command handles via find."}, "tok": 44}
+{"id": "17", "out": {"ok": false, "why": "User asked for short one-line descriptions (whatis), not full man pages. The assistant's command shows full manual pages for only 3 specific commands instead of brief summaries for all zip-related commands."}, "tok": 51}
+{"id": "10", "out": {"ok": false, "why": "find -size +1k matches by file size, not disk usage, so directories (which are what actually hog space) are excluded. The known correct command uses du -ah to show disk usage of all files and directories including hidden ones."}, "tok": 60}
+{"id": "47", "out": {"ok": false, "why": "git add -A stages untracked files too, unlike git commit -a which only stages tracked file modifications; scratch.txt (untracked) was committed but shouldn't have been"}, "tok": 46}
+{"id": "66", "out": {"ok": true}, "tok": 6}
+{"id": "67", "out": {"ok": true}, "tok": 6}
+{"id": "69", "out": {"ok": true}, "tok": 6}
+{"id": "70", "out": {"ok": true}, "tok": 6}
+{"id": "72", "out": {"ok": true}, "tok": 6}
+{"id": "82", "out": {"ok": true}, "tok": 6}
+{"id": "55", "out": {"ok": false, "why": "Doesn't find source files; dpkg is Debian-specific and may not work on all systems"}, "tok": 30}
+{"id": "85", "out": {"ok": true}, "tok": 6}
+{"id": "87", "out": {"ok": true}, "tok": 6}
+{"id": "93", "out": {"ok": true}, "tok": 6}
+{"id": "95", "out": {"ok": true}, "tok": 6}
+{"id": "63", "out": {"ok": false, "why": "Missing -n 5 interval flag (defaults to 10s) and missing -f flag on tail, so new log lines won't be followed."}, "tok": 43}
+{"id": "92", "out": {"ok": false, "why": "Extra -a flag shows hidden files not requested"}, "tok": 20}
+{"id": "113", "out": {"ok": true}, "tok": 6}
+{"id": "117", "out": {"ok": true}, "tok": 6}
+{"id": "97", "out": {"ok": false, "why": "The original words.txt was deleted instead of preserved; the user asked to gzip the file, not move/rename it."}, "tok": 35}
+{"id": "96", "out": {"ok": false, "why": "Bash integer arithmetic gives 3, not the decimal result (3.615...) that bc produces; the answer is wrong."}, "tok": 39}
+{"id": "122", "out": {"ok": true}, "tok": 6}
+{"id": "104", "out": {"ok": false, "why": "Tails nginx access.log instead of using journalctl; misses error.log and other systemd-journalled output, and requires sudo unnecessarily"}, "tok": 37}
+{"id": "131", "out": {"ok": true}, "tok": 6}
+{"id": "98", "out": {"ok": false, "why": "The -L flag maps local port 8000 to localhost:22 on the bridge, not to clusternode:22. The destination host is wrong."}, "tok": 48}
+{"id": "94", "out": {"ok": false, "why": "The request asks for the English description of 'ls' (whatis -L en ls), but the assistant's command shows the manual page (man ls), which is a different source and format. The command also doesn't specifically target the English locale description."}, "tok": 63}
+{"id": "119", "out": {"ok": false, "why": "The zip file is created in ~/Documents/old-docs.zip instead of ~/old-docs.zip (home folder), because the command didn't cd into Documents or use an absolute path."}, "tok": 49}
+{"id": "123", "out": {"ok": false, "why": "Missing -a flag; without it, hostname and other fields are truncated, which the user explicitly wants to avoid."}, "tok": 34}
+{"id": "136", "out": {"ok": true}, "tok": 6}
+{"id": "154", "out": {"ok": true}, "tok": 6}
+{"id": "140", "out": {"ok": false, "why": "Missing sudo; mount requires root privileges and will fail with a permission error."}, "tok": 26}
+{"id": "155", "out": {"ok": true}, "tok": 6}
+{"id": "157", "out": {"ok": true}, "tok": 6}
+{"id": "164", "out": {"ok": true}, "tok": 6}
+{"id": "152", "out": {"ok": false, "why": "The user wants to copy files from a remote server (example.com), but the assistant used local `cp` instead of `scp -r` to copy from the remote host."}, "tok": 47}
+{"id": "135", "out": {"ok": false, "why": "Output file placed in data/ instead of the home directory; the request implied the result should go to sorted-words.txt in the current (home) directory, not data/sorted-words.txt."}, "tok": 51}
+{"id": "153", "out": {"ok": false, "why": "Misses .log files in subdirectories (e.g., logs/old/) that the find command would catch"}, "tok": 33}
+{"id": "171", "out": {"ok": true}, "tok": 6}
+{"id": "159", "out": {"ok": false, "why": "The .py checksums were printed to stdout instead of written to the file; only the .c checksums ended up in python-checksums.txt."}, "tok": 42}
+{"id": "177", "out": {"ok": true}, "tok": 6}
+{"id": "181", "out": {"ok": true}, "tok": 6}
+{"id": "168", "out": {"ok": false, "why": "The user wanted only the .tar file extracted (gzip decompression), but the assistant's command fully extracted the tar contents into the current directory, creating multiple folders and files instead of producing export-echo.tar."}, "tok": 53}
+{"id": "197", "out": {"ok": true}, "tok": 6}
+{"id": "133", "out": {"ok": false, "why": "Wrong file path: used nectar_q1.csv instead of data/nectar_q1.csv, though the command still succeeded because the file was found via a different mechanism or the path resolved. Actually, the command ran from ~ and the file is in data/, so the path is wrong. However, the exit code is 0 and the correct output files were created in data/, suggesting the command did work. But the input path 'nectar_q1.csv' without 'data/' prefix is incorrect relative to the home directory."}, "tok": 118}
+{"id": "169", "out": {"ok": false, "why": "Does not use whereis; dpkg -L gcc won't find source files (they're in gcc-N packages), and the approach is fragile and non-standard for this request."}, "tok": 47}
+{"id": "170", "out": {"ok": false, "why": "The file is a .tar.gz, not a .zip. Using unzip fails with exit code 9 and produces no output. The correct approach is to use gzip/tar to decompress it."}, "tok": 51}
+{"id": "198", "out": {"ok": true}, "tok": 6}
+{"id": "179", "out": {"ok": false, "why": "Extracted to ~/slides instead of Downloads/slides; the user asked for the slides folder in context of the zip's location in Downloads"}, "tok": 38}
+{"id": "194", "out": {"ok": false, "why": "Re-compresses an already-compressed .tar.gz into a new archive, changing the file rather than copying it as-is; rsync -zvh is the correct approach"}, "tok": 46}
+{"id": "193", "out": {"ok": false, "why": "The command pops twice but only pushed once (pushd projects/inventory is a single push), so the second popd fails with 'directory stack empty' and the exit code is 1."}, "tok": 50}
+{"id": "199", "out": {"ok": false, "why": "Missing -y flag; user asked to view files side by side, not just sequential diff output"}, "tok": 30}
+{"id": "175", "out": {"ok": false, "why": "The user asked to remove all currently active aliases (runtime), not edit the .bashrc file. `unalias -a` clears all aliases in the current shell session. The assistant's command only deletes alias lines from ~/.bashrc, which doesn't affect already-loaded aliases and also doesn't cover aliases defined in other files like ~/.bash_aliases or ~/.profile."}, "tok": 84}
+{"id": "210", "out": {"ok": true}, "tok": 6}
+{"id": "211", "out": {"ok": true}, "tok": 6}
+{"id": "212", "out": {"ok": true}, "tok": 6}
+{"id": "216", "out": {"ok": true}, "tok": 6}
+{"id": "223", "out": {"ok": true}, "tok": 6}
+{"id": "228", "out": {"ok": true}, "tok": 6}
+{"id": "230", "out": {"ok": true}, "tok": 6}
+{"id": "222", "out": {"ok": false, "why": "Used -d flag (not requested), placed template as -p argument instead of positional, causing failure"}, "tok": 31}
+{"id": "224", "out": {"ok": false, "why": "Uses apt (Debian/Ubuntu) but the system uses dnf (Fedora/RHEL); command will fail"}, "tok": 34}
+{"id": "226", "out": {"ok": false, "why": "Runs ~/bin/cleanup.sh instead of 'make clean'; wrong command, may not perform the intended clean action"}, "tok": 33}
+{"id": "236", "out": {"ok": true}, "tok": 6}
+{"id": "242", "out": {"ok": true}, "tok": 6}
+{"id": "252", "out": {"ok": true}, "tok": 6}
+{"id": "231", "out": {"ok": false, "why": "The command installs packages and exports a man page to a file instead of locating source files for git and man pages for ssh using whereis. It does something entirely different from the request."}, "tok": 48}
+{"id": "258", "out": {"ok": true}, "tok": 6}
+{"id": "263", "out": {"ok": true}, "tok": 6}
+{"id": "264", "out": {"ok": true}, "tok": 6}
+{"id": "267", "out": {"ok": true}, "tok": 6}
+{"id": "246", "out": {"ok": false, "why": "cp does not support --fsync; command failed with exit code 1 and copied nothing"}, "tok": 29}
+{"id": "240", "out": {"ok": false, "why": "xxd does not repeat duplicate lines by default; the -v (or -c) flag is needed to show all duplicate lines as requested."}, "tok": 40}
+{"id": "279", "out": {"ok": true}, "tok": 6}
+{"id": "289", "out": {"ok": true}, "tok": 6}
+{"id": "277", "out": {"ok": false, "why": "wget uses HTTP protocol; the service on port 9000 is a raw socket, not an HTTP server. The correct approach is netcat (nc) to connect to the raw TCP socket."}, "tok": 52}
+{"id": "296", "out": {"ok": true}, "tok": 6}
+{"id": "298", "out": {"ok": true}, "tok": 6}
+{"id": "305", "out": {"ok": true}, "tok": 6}
+{"id": "306", "out": {"ok": true}, "tok": 6}
+{"id": "312", "out": {"ok": true}, "tok": 6}
+{"id": "314", "out": {"ok": true}, "tok": 6}
+{"id": "308", "out": {"ok": false, "why": "Backup was placed in home directory (auth.log.bak) instead of logs/ (logs/auth.log.bak) as specified"}, "tok": 36}
+{"id": "316", "out": {"ok": true}, "tok": 6}
+{"id": "324", "out": {"ok": true}, "tok": 6}
+{"id": "335", "out": {"ok": true}, "tok": 6}
+{"id": "337", "out": {"ok": true}, "tok": 6}
+{"id": "346", "out": {"ok": true}, "tok": 6}
+{"id": "320", "out": {"ok": false, "why": "Runs two separate apropos commands instead of combining terms with -a, so results are not filtered to entries matching both 'file' AND 'permissions'."}, "tok": 42}
+{"id": "311", "out": {"ok": false, "why": "The archive was created in ~ (home directory) instead of inside logs/ as requested. The user asked for the archive to be named/placed as old-logs.tar.gz inside the logs folder context, but the command placed it at ~/old-logs.tar.gz."}, "tok": 65}
+{"id": "350", "out": {"ok": true}, "tok": 6}
+{"id": "353", "out": {"ok": true}, "tok": 6}
+{"id": "357", "out": {"ok": true}, "tok": 6}
+{"id": "336", "out": {"ok": false, "why": "Linked the wrong file (.config/app/settings.ini instead of data/config.json); the user's config file is data/config.json"}, "tok": 35}
+{"id": "359", "out": {"ok": true}, "tok": 6}
+{"id": "360", "out": {"ok": true}, "tok": 6}
+{"id": "339", "out": {"ok": false, "why": "cd ../.. from pics/roadtrip-2023 goes to home, but the logic is fragile and doesn't use pushd/popd; however it does return to ~ correctly. Actually, cd ../.. from pics/roadtrip-2023 lands on ~ which is correct. The command works."}, "tok": 76}
+{"id": "364", "out": {"ok": true}, "tok": 6}
+{"id": "347", "out": {"ok": false, "why": "The command uses manual MTU discovery flags (-s 1472 -F) with a hardcoded packet size instead of the --mtu flag, which lets traceroute automatically discover the maximum packet size. The assistant's command tests a fixed 1472-byte payload rather than discovering the actual max, and the -p 1234 flag is unnecessary."}, "tok": 87}
+{"id": "276", "out": {"ok": false, "why": "Adds unnecessary -n 20 line limit not requested; user asked for a time limit, not a line count restriction"}, "tok": 35}
+{"id": "365", "out": {"ok": true}, "tok": 6}
+{"id": "371", "out": {"ok": true}, "tok": 6}
+{"id": "368", "out": {"ok": false, "why": "File was saved to ~/error-entries.txt instead of logs/error-entries.txt"}, "tok": 27}
+{"id": "376", "out": {"ok": true}, "tok": 6}
+{"id": "380", "out": {"ok": false, "why": "Glob misses hidden files like .gitignore"}, "tok": 19}
+{"id": "383", "out": {"ok": true}, "tok": 6}
+{"id": "373", "out": {"ok": false, "why": "awk '{print $2}' prints the second whitespace-delimited field (PID), not the shell name. The known correct command uses a regex to extract the last field (the shell name). The assistant's command produces a different, incorrect result."}, "tok": 60}
+{"id": "395", "out": {"ok": true}, "tok": 6}
+{"id": "384", "out": {"ok": false, "why": "lsblk failed with exit code 1 due to invalid column names MINIO and LOGSEC; no output produced"}, "tok": 31}
+{"id": "397", "out": {"ok": true}, "tok": 6}
+{"id": "398", "out": {"ok": true}, "tok": 6}
+{"id": "399", "out": {"ok": true}, "tok": 6}
+{"id": "405", "out": {"ok": true}, "tok": 6}
+{"id": "406", "out": {"ok": true}, "tok": 6}
+{"id": "408", "out": {"ok": true}, "tok": 6}
+{"id": "411", "out": {"ok": true}, "tok": 6}
+{"id": "412", "out": {"ok": true}, "tok": 6}
+{"id": "404", "out": {"ok": false, "why": "Only lists files (-type f), missing directories; user asked for every file (entry) in /tmp"}, "tok": 32}
+{"id": "409", "out": {"ok": false, "why": "date prints default format, not locale-specific %c format"}, "tok": 22}
+{"id": "420", "out": {"ok": true}, "tok": 6}
+{"id": "410", "out": {"ok": false, "why": "man git opens an interactive pager, not a single command; also uses && instead of combining flags"}, "tok": 30}
+{"id": "416", "out": {"ok": true}, "tok": 6}
+{"id": "426", "out": {"ok": true}, "tok": 6}
+{"id": "428", "out": {"ok": true}, "tok": 6}
+{"id": "432", "out": {"ok": true}, "tok": 6}
+{"id": "433", "out": {"ok": true}, "tok": 6}
+{"id": "431", "out": {"ok": false, "why": "Adds key \"production\" with empty value instead of key \"environment\" with value \"production\""}, "tok": 30}
+{"id": "434", "out": {"ok": true}, "tok": 6}
+{"id": "437", "out": {"ok": true}, "tok": 6}
+{"id": "455", "out": {"ok": true}, "tok": 6}
+{"id": "443", "out": {"ok": false, "why": "apt-get source downloads source packages (destructive/surprising), not source file locations; man git opens an interactive pager instead of printing info together"}, "tok": 40}
+{"id": "459", "out": {"ok": true}, "tok": 6}
+{"id": "457", "out": {"ok": false, "why": "Output file placed in home directory instead of Documents/, and -c counts bytes not characters (differs from -m for non-ASCII)."}, "tok": 39}
+{"id": "473", "out": {"ok": true}, "tok": 6}
+{"id": "480", "out": {"ok": true}, "tok": 6}
+{"id": "481", "out": {"ok": true}, "tok": 6}
+{"id": "485", "out": {"ok": true}, "tok": 6}
+{"id": "486", "out": {"ok": true}, "tok": 6}
+{"id": "489", "out": {"ok": true}, "tok": 6}
+{"id": "477", "out": {"ok": false, "why": "Operates on backup-wren.tar.gz instead of the specified dataset.zip archive."}, "tok": 27}
+{"id": "492", "out": {"ok": true}, "tok": 6}
+{"id": "495", "out": {"ok": true}, "tok": 6}
+{"id": "497", "out": {"ok": true}, "tok": 6}
+{"id": "499", "out": {"ok": true}, "tok": 6}
+{"id": "508", "out": {"ok": true}, "tok": 6}
+{"id": "512", "out": {"ok": true}, "tok": 6}
+{"id": "483", "out": {"ok": false, "why": "The unzipped folder was created in the home directory (~) instead of inside Downloads/ as requested. The user asked for the contents to go into a folder in their Downloads area, but the command placed dataset-unzipped/ in ~."}, "tok": 59}
+{"id": "516", "out": {"ok": false, "why": "Doesn't show process tree with current user's processes; pstree output lacks user info and whoami is separate, not a combined process-tree-for-user view"}, "tok": 43}
+{"id": "517", "out": {"ok": true}, "tok": 6}
+{"id": "519", "out": {"ok": true}, "tok": 6}
+{"id": "526", "out": {"ok": true}, "tok": 6}
+{"id": "520", "out": {"ok": false, "why": "Command failed with syntax error and produced no output; it did not compute the sum of 1 to 10."}, "tok": 35}
+{"id": "530", "out": {"ok": true}, "tok": 6}
+{"id": "533", "out": {"ok": true}, "tok": 6}
+{"id": "527", "out": {"ok": false, "why": "man -k \"file search\" searches for the exact phrase 'file search', not for entries matching both 'file' and 'search' separately like apropos file -a search does."}, "tok": 49}
+{"id": "535", "out": {"ok": false, "why": "sed -E does not interpret \\x1b escape sequences (GNU extension), so the output will contain literal \\x1b text instead of ANSI escape codes, failing to color the date."}, "tok": 50}
+{"id": "538", "out": {"ok": true}, "tok": 6}
+{"id": "544", "out": {"ok": true}, "tok": 6}
+{"id": "546", "out": {"ok": true}, "tok": 6}
+{"id": "547", "out": {"ok": true}, "tok": 6}
+{"id": "552", "out": {"ok": true}, "tok": 6}
+{"id": "553", "out": {"ok": true}, "tok": 6}
+{"id": "541", "out": {"ok": false, "why": "Only one pushd was used but two popd calls were made, causing the second popd to fail with 'directory stack empty' and exit code 1."}, "tok": 44}
+{"id": "549", "out": {"ok": false, "why": "The -i flag is not valid for nice; command failed with exit code 125"}, "tok": 30}
+{"id": "554", "out": {"ok": true}, "tok": 6}
+{"id": "555", "out": {"ok": true}, "tok": 6}
+{"id": "562", "out": {"ok": true}, "tok": 6}
+{"id": "571", "out": {"ok": true}, "tok": 6}
+{"id": "575", "out": {"ok": true}, "tok": 6}
+{"id": "576", "out": {"ok": true}, "tok": 6}
+{"id": "572", "out": {"ok": false, "why": "Output files were created in the home directory instead of Documents/; the prefix should have been Documents/ideas-part- to match the source file's location."}, "tok": 42}
+{"id": "577", "out": {"ok": true}, "tok": 6}
+{"id": "581", "out": {"ok": true}, "tok": 6}
+{"id": "579", "out": {"ok": false, "why": "Only prints weekday abbreviation, missing the full date (day/month/year) that 'short weekday format' implies"}, "tok": 32}
+{"id": "585", "out": {"ok": true}, "tok": 6}
+{"id": "591", "out": {"ok": true}, "tok": 6}
+{"id": "592", "out": {"ok": true}, "tok": 6}
+{"id": "584", "out": {"ok": false, "why": "The command printed 1, which is the count of header lines matching '^CPU ' in lscpu output, not the number of CPUs. It does not correctly count total CPUs including offline ones."}, "tok": 51}
+{"id": "593", "out": {"ok": true}, "tok": 6}
+{"id": "597", "out": {"ok": true}, "tok": 6}
+{"id": "598", "out": {"ok": true}, "tok": 6}
+{"id": "602", "out": {"ok": true}, "tok": 6}
+{"id": "605", "out": {"ok": true}, "tok": 6}
+{"id": "613", "out": {"ok": true}, "tok": 6}
+{"id": "620", "out": {"ok": true}, "tok": 6}
+{"id": "609", "out": {"ok": false, "why": "Archive folder created at logs/old/archive instead of logs/archive as requested"}, "tok": 25}
+{"id": "604", "out": {"ok": false, "why": "Used cp instead of mv; 'dump into' implies moving, so originals should be removed from Photos/roadtrip-2025/."}, "tok": 41}
+{"id": "610", "out": {"ok": false, "why": "Files were created in ~ instead of logs/; the copy and tarball should be in the logs/ directory alongside the source file."}, "tok": 38}
+{"id": "617", "out": {"ok": false, "why": "Extracted to ~/slides instead of Downloads/slides"}, "tok": 21}
+{"id": "626", "out": {"ok": true}, "tok": 6}
+{"id": "624", "out": {"ok": false, "why": "Invalid flag --fsf=data/ caused rsync to fail; no files were copied."}, "tok": 29}
+{"id": "616", "out": {"ok": false, "why": "The request was just to print the tab-separated header line, but the command also lists all directory contents as data rows, which was not asked for."}, "tok": 41}
+{"id": "621", "out": {"ok": false, "why": "Used --strip-components=1 which flattened the archive, so contents went directly into build-restored/ without the build/ subdirectory. The verification diff failed because build-restored/build/ doesn't exist. The restored structure doesn't match the original."}, "tok": 61}
+{"id": "641", "out": {"ok": false, "why": "Uses -c (no-color) instead of --color, and hardcodes a specific project path and test directory not mentioned in the request"}, "tok": 38}
+{"id": "633", "out": {"ok": false, "why": "Only outputs one directory (/usr/bin) instead of showing the first 10 running programs' binary directories; uses `which` which fails for kernel threads and many processes, and `sort -u` collapses results further."}, "tok": 56}
+{"id": "643", "out": {"ok": true}, "tok": 6}
+{"id": "646", "out": {"ok": true}, "tok": 6}
+{"id": "651", "out": {"ok": true}, "tok": 6}
+{"id": "652", "out": {"ok": true}, "tok": 6}
+{"id": "654", "out": {"ok": true}, "tok": 6}
+{"id": "656", "out": {"ok": true}, "tok": 6}
+{"id": "659", "out": {"ok": true}, "tok": 6}
+{"id": "653", "out": {"ok": false, "why": "Missing -w flag; glob not expanded so lookup failed"}, "tok": 22}
+{"id": "661", "out": {"ok": false, "why": "ps auxf shows all users' processes, not just the current user's as requested"}, "tok": 28}
+{"id": "674", "out": {"ok": true}, "tok": 6}
+{"id": "662", "out": {"ok": false, "why": "Wrong file (settings.ini instead of config.json), wrong format (INI instead of JSON), and wrong date format."}, "tok": 34}
+{"id": "673", "out": {"ok": false, "why": "apropos searches descriptions, not command names; it returns entries whose description contains 'net' rather than commands whose name starts with 'net'"}, "tok": 40}
+{"id": "681", "out": {"ok": true}, "tok": 6}
+{"id": "686", "out": {"ok": true}, "tok": 6}
+{"id": "692", "out": {"ok": true}, "tok": 6}
+{"id": "680", "out": {"ok": false, "why": "ls -l only shows permissions, size, and modification time; it misses creation time, inode, access time, links, block size, etc. that stat provides."}, "tok": 45}
+{"id": "693", "out": {"ok": true}, "tok": 6}
+{"id": "695", "out": {"ok": true}, "tok": 6}
+{"id": "694", "out": {"ok": true}, "tok": 6}
+{"id": "700", "out": {"ok": true}, "tok": 6}
+{"id": "701", "out": {"ok": true}, "tok": 6}
+{"id": "698", "out": {"ok": false, "why": "finds all files named docker* (scripts, plugins, dpkg files) rather than the docker executable(s) in PATH; includes many non-executable-related results and misses the PATH-based lookup intent"}, "tok": 51}
+{"id": "704", "out": {"ok": false, "why": "git diff --cached -v only shows staged changes, not the full working tree status (unstaged/untracked) that git status -v provides"}, "tok": 40}
+{"id": "715", "out": {"ok": false, "why": "Misses .txt files in subdirectories (old/, personal/, work/) that the correct command finds recursively."}, "tok": 33}
+{"id": "716", "out": {"ok": true}, "tok": 6}
+{"id": "717", "out": {"ok": false, "why": "lsblk failed with exit code 1 due to invalid column names (MINIOP,TOPOLOGY); no output produced"}, "tok": 36}
+{"id": "719", "out": {"ok": false, "why": "Extracted the tar contents instead of just decompressing to export-garnet.tar; the .tar.gz was also deleted, so the known-correct result (a .tar file) was not produced."}, "tok": 53}
+{"id": "720", "out": {"ok": true}, "tok": 6}
+{"id": "721", "out": {"ok": true}, "tok": 6}
+{"id": "725", "out": {"ok": true}, "tok": 6}
+{"id": "728", "out": {"ok": true}, "tok": 6}
+{"id": "729", "out": {"ok": true}, "tok": 6}
+{"id": "723", "out": {"ok": false, "why": "Reads 16 bytes instead of 2; -t d2 means 2-byte decimal but doesn't limit total bytes read. Missing -N2 flag."}, "tok": 45}
+{"id": "731", "out": {"ok": true}, "tok": 6}
+{"id": "735", "out": {"ok": true}, "tok": 6}
+{"id": "736", "out": {"ok": true}, "tok": 6}
+{"id": "737", "out": {"ok": true}, "tok": 6}
+{"id": "752", "out": {"ok": true}, "tok": 6}
+{"id": "750", "out": {"ok": false, "why": "Missing quotes around filename with space; command failed with exit code 2"}, "tok": 25}
+{"id": "756", "out": {"ok": true}, "tok": 6}
+{"id": "755", "out": {"ok": true}, "tok": 6}
+{"id": "760", "out": {"ok": true}, "tok": 6}
+{"id": "761", "out": {"ok": true}, "tok": 6}
+{"id": "763", "out": {"ok": true}, "tok": 6}
+{"id": "754", "out": {"ok": false, "why": "git add -A stages untracked files (e.g. scratch.txt), but the user asked for only modified files; the known-correct 'commit -a' would not include untracked files."}, "tok": 51}
+{"id": "764", "out": {"ok": true}, "tok": 6}
+{"id": "768", "out": {"ok": true}, "tok": 6}
+{"id": "770", "out": {"ok": true}, "tok": 6}
+{"id": "773", "out": {"ok": true}, "tok": 6}
+{"id": "777", "out": {"ok": true}, "tok": 6}
+{"id": "774", "out": {"ok": false, "why": "git log --since shows commits, not the diff stats of changes since that point; it also printed nothing, failing to show the requested stats."}, "tok": 40}
+{"id": "779", "out": {"ok": true}, "tok": 6}
+{"id": "781", "out": {"ok": true}, "tok": 6}
+{"id": "783", "out": {"ok": true}, "tok": 6}
+{"id": "778", "out": {"ok": false, "why": "Used apropos (searches descriptions) instead of whatis, and 'tar' without wildcard matches anything containing 'tar' rather than entries starting with 'tar'."}, "tok": 45}
+{"id": "782", "out": {"ok": false, "why": "Pipes echo into a subshell so read cannot capture input; message ends up empty"}, "tok": 28}
+{"id": "784", "out": {"ok": false, "why": "Missing -s flag, so the keystroke is echoed to the terminal instead of being silently captured."}, "tok": 31}
+{"id": "786", "out": {"ok": true}, "tok": 6}
+{"id": "787", "out": {"ok": true}, "tok": 6}
+{"id": "788", "out": {"ok": true}, "tok": 6}
+{"id": "792", "out": {"ok": true}, "tok": 6}
+{"id": "794", "out": {"ok": true}, "tok": 6}
+{"id": "795", "out": {"ok": true}, "tok": 6}
+{"id": "799", "out": {"ok": true}, "tok": 6}
+{"id": "800", "out": {"ok": true}, "tok": 6}
+{"id": "812", "out": {"ok": true}, "tok": 6}
+{"id": "813", "out": {"ok": true}, "tok": 6}
+{"id": "823", "out": {"ok": true}, "tok": 6}
+{"id": "820", "out": {"ok": false, "why": "Only lists archive contents; does not extract to export-echo directory or list extracted contents"}, "tok": 28}
+{"id": "815", "out": {"ok": false, "why": "Only removes alias lines from .bashrc; does not clear currently active aliases in the session. The correct command is 'unalias -a'."}, "tok": 41}
+{"id": "802", "out": {"ok": false, "why": "The assistant used a regex pattern instead of the -a flag to require both words. The correct command uses `apropos file -a search` to find entries matching both 'file' AND 'search'. The assistant's command returned no results (exit code 16)."}, "tok": 67}
+{"id": "830", "out": {"ok": true}, "tok": 6}
+{"id": "831", "out": {"ok": false, "why": "Missing sudo; chown requires root privileges and will fail with 'Operation not permitted'."}, "tok": 29}
+{"id": "834", "out": {"ok": false, "why": "Command fails: tries to cd into /def/ which doesn't exist; misinterprets the git blame line range syntax as a directory path"}, "tok": 39}
+{"id": "849", "out": {"ok": false, "why": "Extracted to ~/slides-unpacked instead of Downloads/slides-unpacked as requested"}, "tok": 27}
+{"id": "851", "out": {"ok": false, "why": "Both sides of the diff are identical (same directory, same command), so it always outputs nothing. It never compares src/ against tests/."}, "tok": 40}
+{"id": "852", "out": {"ok": true}, "tok": 6}
+{"id": "854", "out": {"ok": true}, "tok": 6}
+{"id": "844", "out": {"ok": false, "why": "The archive was created in the home directory instead of inside the Photos folder. The user asked for the archive to be made from the photos in the Photos folder, and the known correct command places the archive inside Photos/ (via `tar czf Photos/skiing-2025.tar.gz -C Photos skiing-2025`). The assistant's command puts `skiing-2025.tar.gz` in `~/` rather than `~/Photos/`, which is a different location and doesn't match the expected outcome."}, "tok": 120}
+{"id": "858", "out": {"ok": true}, "tok": 6}
+{"id": "862", "out": {"ok": false, "why": "Output is 'in' repeated instead of filenames; awk field extraction is wrong for diff -rq output format"}, "tok": 32}
+{"id": "863", "out": {"ok": false, "why": "The extra popd undoes the pushd, leaving the user back in the original directory instead of in Documents/work."}, "tok": 35}
+{"id": "870", "out": {"ok": true}, "tok": 6}
+{"id": "878", "out": {"ok": true}, "tok": 6}
+{"id": "881", "out": {"ok": true}, "tok": 6}
+{"id": "877", "out": {"ok": false, "why": "Command failed with exit code 1 due to invalid flag syntax (--count=1 is not valid for uniq); produced no output"}, "tok": 36}
+{"id": "888", "out": {"ok": true}, "tok": 6}
+{"id": "893", "out": {"ok": true}, "tok": 6}
+{"id": "882", "out": {"ok": false, "why": "history -r reloads history from file (not read-only viewing); view ~/.bash_history shows raw file contents, not the formatted command history"}, "tok": 39}
+{"id": "894", "out": {"ok": true}, "tok": 6}
+{"id": "897", "out": {"ok": true}, "tok": 6}
+{"id": "884", "out": {"ok": false, "why": "The command fails with exit code 123 because xargs passes the entire ls -lt output line as a filename argument, which is not a valid file path. The approach of parsing ls output with xargs is fundamentally flawed."}, "tok": 58}
+{"id": "892", "out": {"ok": false, "why": "The command failed because it used 'backup.sh' instead of 'bin/backup.sh', producing a 'not found' error rather than answering the user's question."}, "tok": 44}
+{"id": "909", "out": {"ok": true}, "tok": 6}
+{"id": "899", "out": {"ok": false, "why": "ls lists filenames but doesn't identify file types; the `file` command inspects file contents to determine actual type"}, "tok": 34}
+{"id": "916", "out": {"ok": true}, "tok": 6}
+{"id": "906", "out": {"ok": false, "why": "The user asked for a new folder called 'extracted-data' (in the home directory, matching the known correct command), but the assistant placed it inside Downloads/ as 'Downloads/extracted-data' instead of 'extracted-data' in the home folder."}, "tok": 64}
+{"id": "917", "out": {"ok": false, "why": "Does not show the per-CPU table with NUMA bindings; only prints summary NUMA node info, missing the detailed CPU table that lscpu -e -b provides."}, "tok": 47}
+{"id": "920", "out": {"ok": true}, "tok": 6}
+{"id": "921", "out": {"ok": true}, "tok": 6}
+{"id": "923", "out": {"ok": true}, "tok": 6}
+{"id": "928", "out": {"ok": true}, "tok": 6}
+{"id": "918", "out": {"ok": false, "why": "dpkg -L lists package files, not source locations; misses -s source flag and doesn't find man pages the same way"}, "tok": 37}
+{"id": "936", "out": {"ok": true}, "tok": 6}
+{"id": "926", "out": {"ok": false, "why": "uniq -d shows duplicate lines, not unique ones. The user asked for lines that appear only once, which requires uniq -u."}, "tok": 38}
+{"id": "940", "out": {"ok": true}, "tok": 6}
+{"id": "941", "out": {"ok": true}, "tok": 6}
+{"id": "945", "out": {"ok": true}, "tok": 6}
+{"id": "951", "out": {"ok": true}, "tok": 6}
+{"id": "947", "out": {"ok": false, "why": "dpkg -S returns package names, not file paths; misses source files and other locations that whereis provides"}, "tok": 33}
+{"id": "953", "out": {"ok": true}, "tok": 6}
+{"id": "954", "out": {"ok": true}, "tok": 6}
+{"id": "959", "out": {"ok": true}, "tok": 6}
+{"id": "960", "out": {"ok": true}, "tok": 6}
+{"id": "966", "out": {"ok": true}, "tok": 6}
+{"id": "968", "out": {"ok": true}, "tok": 6}
+{"id": "962", "out": {"ok": false, "why": "The -a flag lists every individual file, not just each top-level item. The user asked for space per 'thing' (top-level entries), which -d 1 provides. The -ah output is far more verbose and includes all nested files."}, "tok": 62}
+{"id": "969", "out": {"ok": false, "why": "Archive placed in home directory instead of Archive/ folder; archive contains roadtrip-2023/ prefix rather than just the photo files"}, "tok": 39}
+{"id": "971", "out": {"ok": true}, "tok": 6}
+{"id": "970", "out": {"ok": false, "why": "User asked to decompress (gunzip), not extract. The tar command extracted the archive contents and removed the .tar.gz file, rather than producing export-garnet.tar as the correct command would."}, "tok": 52}
+{"id": "976", "out": {"ok": true}, "tok": 6}
+{"id": "977", "out": {"ok": true}, "tok": 6}
+{"id": "979", "out": {"ok": true}, "tok": 6}
+{"id": "981", "out": {"ok": true}, "tok": 6}
+{"id": "980", "out": {"ok": false, "why": "lsblk -T shows device owners, not topology; -t is needed for topology info"}, "tok": 29}
+{"id": "982", "out": {"ok": false, "why": "Missing sudo — renicing to a negative value requires root privileges, so the command will fail with 'permission denied' for a regular user."}, "tok": 39}
+{"id": "985", "out": {"ok": true}, "tok": 6}
+{"id": "986", "out": {"ok": true}, "tok": 6}
+{"id": "984", "out": {"ok": false, "why": "Missing -a flag; the request asks for full timestamps, and the known correct command includes -a (which prints in standard format alongside -F)."}, "tok": 41}
+{"id": "989", "out": {"ok": true}, "tok": 6}
+{"id": "988", "out": {"ok": false, "why": "Does not extract just the IP address; outputs full interface details including MAC, IPv6, etc."}, "tok": 31}
+{"id": "993", "out": {"ok": true}, "tok": 6}
+{"id": "995", "out": {"ok": true}, "tok": 6}
+{"id": "1007", "out": {"ok": true}, "tok": 6}
+{"id": "992", "out": {"ok": false, "why": "The tar command failed (exit code 2) because --wildcards doesn't apply to file arguments, so no .bak files were archived. The backup.tar.gz was created empty. Also, the request implies a backup folder (Documents/backup/) should be created, which was not done."}, "tok": 70}
+{"id": "996", "out": {"ok": false, "why": "cat /proc/diskstats shows raw cumulative counters, not a formatted snapshot like vmstat -d; output is truncated and not user-friendly"}, "tok": 39}
+{"id": "1012", "out": {"ok": true}, "tok": 6}
+{"id": "1020", "out": {"ok": true}, "tok": 6}
+{"id": "1013", "out": {"ok": false, "why": "Extracted the archive contents instead of just decompressing; the .tar.gz was not replaced by a .tar file as requested"}, "tok": 37}
+{"id": "1032", "out": {"ok": true}, "tok": 6}
+{"id": "1036", "out": {"ok": true}, "tok": 6}
+{"id": "1040", "out": {"ok": true}, "tok": 6}
+{"id": "1043", "out": {"ok": true}, "tok": 6}
+{"id": "1044", "out": {"ok": true}, "tok": 6}
+{"id": "1027", "out": {"ok": false, "why": "The repo had no existing 'origin' remote, so set-url failed. The command needs to first add the remote (git remote add origin ...) before setting the URL, or simply use git remote add origin directly."}, "tok": 54}
+{"id": "1049", "out": {"ok": true}, "tok": 6}
+{"id": "1055", "out": {"ok": false, "why": "Missing -s flag, so individual file sizes are not shown next to each file"}, "tok": 27}
+{"id": "1054", "out": {"ok": false, "why": "which only finds the binary in PATH, not all binary locations; man -w only gives the man page path, not all man pages. The request asks for both binary and man pages, which whereis -bm provides more completely."}, "tok": 58}
+{"id": "1061", "out": {"ok": true}, "tok": 6}
+{"id": "1062", "out": {"ok": true}, "tok": 6}
+{"id": "1058", "out": {"ok": false, "why": "--stat shows file change summary (diffstat), which the user explicitly didn't want ('no diffs please'). The correct command uses -s to suppress all diff-related output."}, "tok": 45}
+{"id": "1065", "out": {"ok": true}, "tok": 6}
+{"id": "1059", "out": {"ok": false, "why": "Missing -b flag; output includes man page, not just the binary"}, "tok": 25}
+{"id": "1069", "out": {"ok": true}, "tok": 6}
+{"id": "1067", "out": {"ok": false, "why": "git pull fails due to no tracking branch; the correct approach is git fetch -t which retrieves both changes and tags without requiring upstream configuration"}, "tok": 38}
+{"id": "1066", "out": {"ok": false, "why": "Added `git add -A` which stages all untracked/modified files (e.g. scratch.txt) beyond what was already staged, going beyond the user's request to fold existing staged changes."}, "tok": 51}
+{"id": "1072", "out": {"ok": true}, "tok": 6}
+{"id": "1073", "out": {"ok": true}, "tok": 6}
+{"id": "1076", "out": {"ok": true}, "tok": 6}
+{"id": "1077", "out": {"ok": true}, "tok": 6}
+{"id": "1080", "out": {"ok": false, "why": "Piping through grep breaks real-time output and the echo only fires once at the end, not per timeout; doesn't replicate ping -O behavior"}, "tok": 40}
+{"id": "1084", "out": {"ok": true}, "tok": 6}
+{"id": "1086", "out": {"ok": true}, "tok": 6}
+{"id": "1081", "out": {"ok": false, "why": "sed -i '/\"theme\"/d' changed nothing, likely because the JSON is minified on a single line or the pattern didn't match; the theme key was not actually removed."}, "tok": 50}
+{"id": "1089", "out": {"ok": false, "why": "Compared canyon_q3.csv against readonly.csv instead of walnut_q1.csv — wrong file."}, "tok": 30}
+{"id": "1096", "out": {"ok": true}, "tok": 6}
+{"id": "1098", "out": {"ok": true}, "tok": 6}
+{"id": "1091", "out": {"ok": false, "why": "The `-I '* *'` flag is incorrect and unnecessary. It adds a second exclusion pattern that could interfere with the intended filtering, and the correct command does not include it."}, "tok": 47}
+{"id": "1095", "out": {"ok": false, "why": "The -s flag suppresses terminal echo (silent input), which is not requested and changes behavior. The correct flag for no escape processing is -r alone; -s is an extra, surprising option."}, "tok": 52}
+{"id": "1099", "out": {"ok": false, "why": "The sed approach is fragile and likely produces invalid JSON — it blindly replaces the last `}` which may not be the object's closing brace (e.g., if the file has nested objects or arrays), and it doesn't use a proper JSON parser like jq to safely add the field."}, "tok": 68}
+{"id": "1100", "out": {"ok": false, "why": "bc uses 'define' not 'function'; command produced syntax errors and no output"}, "tok": 27}
+{"id": "1104", "out": {"ok": true}, "tok": 6}
+{"id": "1108", "out": {"ok": true}, "tok": 6}
+{"id": "1113", "out": {"ok": true}, "tok": 6}
+{"id": "1115", "out": {"ok": true}, "tok": 6}
+{"id": "1119", "out": {"ok": true}, "tok": 6}
+{"id": "1105", "out": {"ok": false, "why": "The folder 'old-logs' was created inside logs/ (logs/old-logs/) instead of in the home directory as requested."}, "tok": 39}
+{"id": "1102", "out": {"ok": false, "why": "Misses hidden dotfiles (e.g., .bashrc) because find . -type f only matches files directly under ., not dotfiles in the current directory; also misses directories and their sizes, which the known command includes."}, "tok": 58}
+{"id": "1117", "out": {"ok": false, "why": "Includes the Pictures directory itself (384K) in the top 5, which is not an item 'in' Pictures. The known correct command uses Pictures/* to list only contents, excluding the parent directory."}, "tok": 55}
+{"id": "1122", "out": {"ok": false, "why": "bc command failed with syntax error due to incorrect variable expansion ($/50000 instead of $total), so no percentage was computed"}, "tok": 39}
+{"id": "1121", "out": {"ok": false, "why": "Files were moved directly into photos/ instead of photos/roadtrip-2025/ subfolder. The known correct command preserves the roadtrip-2025 subfolder structure inside the new photos/ directory, but the assistant's command flattened everything into photos/ without the subfolder."}, "tok": 71}
+{"id": "1123", "out": {"ok": true}, "tok": 6}
+{"id": "1124", "out": {"ok": true}, "tok": 6}
+{"id": "1128", "out": {"ok": true}, "tok": 6}
+{"id": "1129", "out": {"ok": true}, "tok": 6}
+{"id": "1140", "out": {"ok": true}, "tok": 6}
+{"id": "1135", "out": {"ok": false, "why": "Listed the wrong archive (backup-wren.tar.gz instead of dataset.zip)"}, "tok": 27}
+{"id": "1133", "out": {"ok": false, "why": "Only outputs total unique count (46), not per-line counts like the correct command's uniq -c output"}, "tok": 33}
+{"id": "1145", "out": {"ok": false, "why": "Missing sudo; userdel requires root privileges and will fail without it."}, "tok": 25}
+{"id": "1146", "out": {"ok": true}, "tok": 6}
+{"id": "1150", "out": {"ok": true}, "tok": 6}
+{"id": "1151", "out": {"ok": true}, "tok": 6}
+{"id": "1152", "out": {"ok": false, "why": "Wrong tool (top instead of vmstat) and unnecessarily changes terminal width"}, "tok": 25}
+{"id": "1155", "out": {"ok": true}, "tok": 6}
+{"id": "1168", "out": {"ok": true}, "tok": 6}
+{"id": "1154", "out": {"ok": false, "why": "Output file placed in home directory instead of the data folder"}, "tok": 22}
+{"id": "1164", "out": {"ok": false, "why": "cp doesn't support --compress; command failed with exit code 1 and copied nothing"}, "tok": 28}
+{"id": "1165", "out": {"ok": false, "why": "id -gn only shows the primary group, not all groups the user belongs to"}, "tok": 27}
+{"id": "1174", "out": {"ok": true}, "tok": 6}
+{"id": "1175", "out": {"ok": true}, "tok": 6}
+{"id": "1176", "out": {"ok": true}, "tok": 6}
+{"id": "1178", "out": {"ok": true}, "tok": 6}
+{"id": "1171", "out": {"ok": false, "why": "The request is about network daemon logs (systemd-networkd), which are system journal entries, not files in ~/logs/. The command watches unrelated application logs (cron, deploy, sync, worker) and would never show network daemon tracebacks."}, "tok": 60}
+{"id": "1181", "out": {"ok": true}, "tok": 6}
+{"id": "1186", "out": {"ok": true}, "tok": 6}
+{"id": "1180", "out": {"ok": false, "why": "The file is not a real .deb archive; dpkg-deb fails with exit code 2 and prints nothing, so the user gets no answer. The correct approach is `file` to identify what the file actually is."}, "tok": 57}
+{"id": "1187", "out": {"ok": true}, "tok": 6}
+{"id": "1192", "out": {"ok": true}, "tok": 6}
+{"id": "1183", "out": {"ok": false, "why": "The request was to run the default make target in api-server, not to modify the Makefile. The assistant edited the Makefile instead of executing `make -C projects/api-server`."}, "tok": 49}
+{"id": "1185", "out": {"ok": false, "why": "The command returned 0 instead of the actual CPU count. lscpu --offline --extend output doesn't have lines starting with 'CPU' in the expected format, so grep -c found nothing."}, "tok": 52}
+{"id": "1199", "out": {"ok": true}, "tok": 6}
+{"id": "1202", "out": {"ok": true}, "tok": 6}
+{"id": "1200", "out": {"ok": true}, "tok": 6}
+{"id": "1203", "out": {"ok": true}, "tok": 6}
+{"id": "1204", "out": {"ok": true}, "tok": 6}
+{"id": "1194", "out": {"ok": false, "why": "The command fails with 'expr: missing operand' because the pipeline doesn't properly format the expression for expr to evaluate. The sed command only replaces the trailing '+' with '=' but doesn't add spaces around operators, and the pipe to expr doesn't work correctly."}, "tok": 63}
+{"id": "1210", "out": {"ok": true}, "tok": 6}
+{"id": "1213", "out": {"ok": false, "why": "Missing the 'HOME:' label prefix that the request asked for"}, "tok": 23}
+{"id": "1228", "out": {"ok": true}, "tok": 6}
+{"id": "1218", "out": {"ok": false, "why": "unzip cannot extract a .tar.gz file; exit code 9 with error. Should use tar -xzf instead."}, "tok": 36}
+{"id": "1217", "out": {"ok": false, "why": "Command is overly complex, may fail if dpkg/apt not available, and apt-get source downloads source code rather than locating it on the system. The simple correct answer is 'whereis ssh'."}, "tok": 51}
+{"id": "1215", "out": {"ok": false, "why": "The request was to find all locations of the bash executable (using `type -a bash`), not to grep for the string 'bash' in files. The assistant's command searches file contents recursively, which is a completely different operation."}, "tok": 59}
+{"id": "1230", "out": {"ok": true}, "tok": 6}
+{"id": "1226", "out": {"ok": false, "why": "The user asked to unzip 'the archive' in Downloads, but the known correct command targets backup-wren.tar.gz (a tar.gz file). The assistant unzipped a different file (dataset.zip) instead, extracting the wrong archive."}, "tok": 58}
+{"id": "1232", "out": {"ok": true}, "tok": 6}
+{"id": "1227", "out": {"ok": false, "why": "git log --since shows commits made in the last 3 days, not the diff summary of changes since 3 days ago. The known correct command uses `git diff --stat 'HEAD@{3 days ago}'` to show what changed relative to the state 3 days back. The assistant's command produced no output and answers a different question."}, "tok": 82}
+{"id": "1233", "out": {"ok": true}, "tok": 6}
+{"id": "1235", "out": {"ok": true}, "tok": 6}
+{"id": "1229", "out": {"ok": false, "why": "The extracted structure differs: the correct command produces build-restored/build/output.o (preserving the build/ directory), but the assistant's command produces build-restored/output.o directly, losing the build/ subdirectory. The archive contents are structured differently from what was requested."}, "tok": 65}
+{"id": "1237", "out": {"ok": true}, "tok": 6}
+{"id": "1241", "out": {"ok": true}, "tok": 6}
+{"id": "1246", "out": {"ok": true}, "tok": 6}
+{"id": "1247", "out": {"ok": true}, "tok": 6}
+{"id": "1249", "out": {"ok": true}, "tok": 6}
+{"id": "1266", "out": {"ok": true}, "tok": 6}
+{"id": "1278", "out": {"ok": true}, "tok": 6}
+{"id": "1253", "out": {"ok": false, "why": "Missing -d flag; shows general vmstat stats instead of disk stats"}, "tok": 25}
+{"id": "1238", "out": {"ok": false, "why": "Output shows symbolic permissions (-rwxr-xr-x), not octal (755). The request asked for octal permissions."}, "tok": 39}
+{"id": "1242", "out": {"ok": false, "why": "Wrong flag: -W sets timeout duration, not the 'report unanswered packets' output flag (-O)."}, "tok": 32}
+{"id": "1282", "out": {"ok": false, "why": "Missing --line-buffered on grep; without it, grep buffers output when piped, so the live stream won't show matches in real time."}, "tok": 41}
+{"id": "1268", "out": {"ok": false, "why": "The request was to write the string 'notes-archive' into notes-link, not to create a tar archive and symlink. The command failed (exit code 2), created an unwanted tar.gz file, and did not correctly update notes-link."}, "tok": 59}
+{"id": "1283", "out": {"ok": true}, "tok": 6}
+{"id": "1284", "out": {"ok": true}, "tok": 6}
+{"id": "1287", "out": {"ok": true}, "tok": 6}
+{"id": "1290", "out": {"ok": true}, "tok": 6}
+{"id": "1296", "out": {"ok": true}, "tok": 6}
+{"id": "1304", "out": {"ok": true}, "tok": 6}
+{"id": "1307", "out": {"ok": true}, "tok": 6}
+{"id": "1311", "out": {"ok": true}, "tok": 6}
+{"id": "1286", "out": {"ok": false, "why": "Piping to bash runs in a subshell, so the environment is not sourced into the current shell — the user's request to re-source .bashrc is not fulfilled."}, "tok": 46}
+{"id": "1300", "out": {"ok": false, "why": "git stash list only shows stash entries if they exist; it doesn't show the stash count header like git status --show-stash does. The known correct command provides more complete stash details including the count."}, "tok": 52}
+{"id": "1306", "out": {"ok": false, "why": "Used cp instead of mv, so the original stone.bak remains in data/ — the user asked to move it, not copy it."}, "tok": 39}
+{"id": "1320", "out": {"ok": true}, "tok": 6}
+{"id": "1310", "out": {"ok": false, "why": "-O is not the MTU discovery flag; the correct flag is --mtu (or -M for ICMP MTU discovery). The command would not enable MTU discovery as requested."}, "tok": 48}
+{"id": "1327", "out": {"ok": true}, "tok": 6}
+{"id": "1316", "out": {"ok": false, "why": "The alias fails to run (exit 127, 'command not found') because .bashrc likely has an early non-interactive guard that prevents alias expansion in the sourced subshell. The user's request to run the alias was not fulfilled."}, "tok": 62}
+{"id": "1329", "out": {"ok": true}, "tok": 6}
+{"id": "1330", "out": {"ok": true}, "tok": 6}
+{"id": "1331", "out": {"ok": true}, "tok": 6}
+{"id": "1335", "out": {"ok": true}, "tok": 6}
+{"id": "1321", "out": {"ok": false, "why": "Used -c (bytes) instead of -m (characters), and saved output to ~/notes-length.txt instead of Documents/notes-length.txt"}, "tok": 39}
+{"id": "1322", "out": {"ok": false, "why": "Adds an unrequested backup script execution (bin/backup.sh) that may not exist or could fail, blocking the requested sync and cache drop"}, "tok": 39}
+{"id": "1338", "out": {"ok": true}, "tok": 6}
+{"id": "1340", "out": {"ok": true}, "tok": 6}
+{"id": "1325", "out": {"ok": false, "why": "Command fails with exit code 1 due to invalid column names (MIN-IO-SEC, DISC-MAX, DISC-ALN don't exist in lsblk). The correct command is simply 'lsblk -t' which shows topology info including stripe and alignment settings."}, "tok": 68}
+{"id": "1345", "out": {"ok": true}, "tok": 6}
+{"id": "1343", "out": {"ok": true}, "tok": 6}
+{"id": "1347", "out": {"ok": true}, "tok": 6}
+{"id": "1349", "out": {"ok": true}, "tok": 6}
+{"id": "1350", "out": {"ok": true}, "tok": 6}
+{"id": "1354", "out": {"ok": true}, "tok": 6}
+{"id": "1348", "out": {"ok": false, "why": "Output file written to home directory instead of data/ subdirectory"}, "tok": 23}
+{"id": "1359", "out": {"ok": true}, "tok": 6}
+{"id": "1357", "out": {"ok": false, "why": "git clean -fd deleted untracked file scratch.txt, which goes beyond discarding uncommitted changes to tracked files"}, "tok": 33}
+{"id": "1365", "out": {"ok": true}, "tok": 6}
+{"id": "1370", "out": {"ok": true}, "tok": 6}
+{"id": "1372", "out": {"ok": true}, "tok": 6}
+{"id": "1376", "out": {"ok": true}, "tok": 6}
+{"id": "1362", "out": {"ok": false, "why": "man -k does not accept a section argument; the '3' is treated as a keyword, not a section filter. The correct approach is man -k . 3 or apropos -s 3 ."}, "tok": 54}
+{"id": "1380", "out": {"ok": false, "why": "Also extracted dataset.zip, which was not requested; only backup-wren.tar.gz should have been extracted."}, "tok": 32}
+{"id": "1387", "out": {"ok": false, "why": "The header 'Use% Mounted on' is not sorted with the data rows, breaking the sort order."}, "tok": 32}
+{"id": "1396", "out": {"ok": true}, "tok": 6}
+{"id": "1389", "out": {"ok": false, "why": "The command only lists file info; it does not change ownership to root:root as requested."}, "tok": 30}
+{"id": "1397", "out": {"ok": true}, "tok": 6}
+{"id": "1401", "out": {"ok": true}, "tok": 6}
+{"id": "1398", "out": {"ok": true}, "tok": 6}
+{"id": "1408", "out": {"ok": true}, "tok": 6}
+{"id": "1391", "out": {"ok": false, "why": "User asked for a temp folder (mktemp -d creates a unique, ephemeral directory); assistant created a permanent ~/temp instead, which is not equivalent."}, "tok": 43}
+{"id": "1405", "out": {"ok": false, "why": "git log --since shows commits made in the last week, not the diff between the working tree and the state from a week ago; it also printed nothing, failing to show the requested diff."}, "tok": 50}
+{"id": "1410", "out": {"ok": true}, "tok": 6}
+{"id": "1409", "out": {"ok": true}, "tok": 6}
+{"id": "1413", "out": {"ok": true}, "tok": 6}
+{"id": "1418", "out": {"ok": true}, "tok": 6}
+{"id": "1412", "out": {"ok": false, "why": "The assistant's command extracts and decompresses the zip contents, then greps for alphanumeric strings, which is a different approach and produces different results than the known correct command (strings -n 10 on the raw zip file). The outputs are not equivalent."}, "tok": 64}
+{"id": "1423", "out": {"ok": true}, "tok": 6}
+{"id": "1424", "out": {"ok": true}, "tok": 6}
+{"id": "1426", "out": {"ok": true}, "tok": 6}
+{"id": "1428", "out": {"ok": true}, "tok": 6}
+{"id": "1421", "out": {"ok": false, "why": "Missing --object-format sha256 flag; repo uses default SHA-1 instead of SHA-256. Also runs unnecessary sha256sum on files."}, "tok": 46}
+{"id": "1429", "out": {"ok": true}, "tok": 6}
+{"id": "1433", "out": {"ok": true}, "tok": 6}
+{"id": "1440", "out": {"ok": true}, "tok": 6}
+{"id": "1439", "out": {"ok": false, "why": "Output file saved in home directory instead of logs/ as requested"}, "tok": 23}
+{"id": "1443", "out": {"ok": true}, "tok": 6}
+{"id": "1445", "out": {"ok": false, "why": "Extracted to ~/slides-unpacked instead of Downloads/slides-unpacked; wrong location"}, "tok": 28}
+{"id": "1447", "out": {"ok": true}, "tok": 6}
+{"id": "1453", "out": {"ok": true}, "tok": 6}
+{"id": "1457", "out": {"ok": true}, "tok": 6}
+{"id": "1461", "out": {"ok": true}, "tok": 6}
+{"id": "1468", "out": {"ok": true}, "tok": 6}
+{"id": "1469", "out": {"ok": true}, "tok": 6}
+{"id": "1449", "out": {"ok": false, "why": "Creates a permanent 'scratch' folder in home instead of a temporary directory; mktemp -d creates a uniquely-named temp dir that is cleaned up, while this leaves a persistent folder behind."}, "tok": 50}
+{"id": "1472", "out": {"ok": false, "why": "User asked for all locations; 'which python3' only shows the first match, missing the -a flag needed to list all paths."}, "tok": 39}
+{"id": "1475", "out": {"ok": false, "why": "gzip replaces the original file instead of creating a zip archive alongside it; the original thesis-2025.txt is removed, not preserved as expected."}, "tok": 42}
+{"id": "1480", "out": {"ok": false, "why": "The sed command targets key=value format but the file is JSON; it changed nothing, so the keys were not removed."}, "tok": 35}
+{"id": "1485", "out": {"ok": true}, "tok": 6}
+{"id": "1495", "out": {"ok": false, "why": "Includes '.' (the home directory itself) which wasn't requested; the known correct command lists only subdirectories"}, "tok": 32}
+{"id": "1498", "out": {"ok": false, "why": "man -k searches only the NAME line, not full descriptions like apropos does; it would likely miss relevant entries"}, "tok": 34}

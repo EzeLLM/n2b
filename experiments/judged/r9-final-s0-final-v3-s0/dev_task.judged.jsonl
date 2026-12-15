@@ -1,0 +1,204 @@
+{"id": "2", "out": {"ok": true}, "tok": 6}
+{"id": "25", "out": {"ok": true}, "tok": 6}
+{"id": "509", "out": {"ok": true}, "tok": 6}
+{"id": "46", "out": {"ok": true}, "tok": 6}
+{"id": "518", "out": {"ok": true}, "tok": 6}
+{"id": "528", "out": {"ok": true}, "tok": 6}
+{"id": "544", "out": {"ok": true}, "tok": 6}
+{"id": "551", "out": {"ok": true}, "tok": 6}
+{"id": "561", "out": {"ok": true}, "tok": 6}
+{"id": "563", "out": {"ok": true}, "tok": 6}
+{"id": "569", "out": {"ok": true}, "tok": 6}
+{"id": "582", "out": {"ok": true}, "tok": 6}
+{"id": "587", "out": {"ok": true}, "tok": 6}
+{"id": "594", "out": {"ok": true}, "tok": 6}
+{"id": "605", "out": {"ok": true}, "tok": 6}
+{"id": "606", "out": {"ok": true}, "tok": 6}
+{"id": "619", "out": {"ok": true}, "tok": 6}
+{"id": "624", "out": {"ok": true}, "tok": 6}
+{"id": "627", "out": {"ok": true}, "tok": 6}
+{"id": "628", "out": {"ok": true}, "tok": 6}
+{"id": "634", "out": {"ok": true}, "tok": 6}
+{"id": "636", "out": {"ok": true}, "tok": 6}
+{"id": "658", "out": {"ok": true}, "tok": 6}
+{"id": "661", "out": {"ok": true}, "tok": 6}
+{"id": "664", "out": {"ok": true}, "tok": 6}
+{"id": "60", "out": {"ok": true}, "tok": 6}
+{"id": "71", "out": {"ok": true}, "tok": 6}
+{"id": "65", "out": {"ok": true}, "tok": 6}
+{"id": "85", "out": {"ok": true}, "tok": 6}
+{"id": "95", "out": {"ok": true}, "tok": 6}
+{"id": "94", "out": {"ok": true}, "tok": 6}
+{"id": "102", "out": {"ok": true}, "tok": 6}
+{"id": "109", "out": {"ok": true}, "tok": 6}
+{"id": "124", "out": {"ok": true}, "tok": 6}
+{"id": "153", "out": {"ok": true}, "tok": 6}
+{"id": "159", "out": {"ok": true}, "tok": 6}
+{"id": "164", "out": {"ok": true}, "tok": 6}
+{"id": "166", "out": {"ok": true}, "tok": 6}
+{"id": "176", "out": {"ok": true}, "tok": 6}
+{"id": "181", "out": {"ok": true}, "tok": 6}
+{"id": "178", "out": {"ok": true}, "tok": 6}
+{"id": "194", "out": {"ok": true}, "tok": 6}
+{"id": "195", "out": {"ok": true}, "tok": 6}
+{"id": "193", "out": {"ok": true}, "tok": 6}
+{"id": "205", "out": {"ok": true}, "tok": 6}
+{"id": "219", "out": {"ok": true}, "tok": 6}
+{"id": "222", "out": {"ok": true}, "tok": 6}
+{"id": "232", "out": {"ok": true}, "tok": 6}
+{"id": "234", "out": {"ok": true}, "tok": 6}
+{"id": "239", "out": {"ok": true}, "tok": 6}
+{"id": "235", "out": {"ok": true}, "tok": 6}
+{"id": "252", "out": {"ok": true}, "tok": 6}
+{"id": "258", "out": {"ok": true}, "tok": 6}
+{"id": "255", "out": {"ok": true}, "tok": 6}
+{"id": "262", "out": {"ok": true}, "tok": 6}
+{"id": "271", "out": {"ok": true}, "tok": 6}
+{"id": "268", "out": {"ok": true}, "tok": 6}
+{"id": "278", "out": {"ok": true}, "tok": 6}
+{"id": "290", "out": {"ok": true}, "tok": 6}
+{"id": "297", "out": {"ok": true}, "tok": 6}
+{"id": "281", "out": {"ok": true}, "tok": 6}
+{"id": "301", "out": {"ok": true}, "tok": 6}
+{"id": "323", "out": {"ok": true}, "tok": 6}
+{"id": "314", "out": {"ok": true}, "tok": 6}
+{"id": "325", "out": {"ok": true}, "tok": 6}
+{"id": "336", "out": {"ok": true}, "tok": 6}
+{"id": "344", "out": {"ok": true}, "tok": 6}
+{"id": "342", "out": {"ok": true}, "tok": 6}
+{"id": "343", "out": {"ok": true}, "tok": 6}
+{"id": "355", "out": {"ok": true}, "tok": 6}
+{"id": "357", "out": {"ok": true}, "tok": 6}
+{"id": "358", "out": {"ok": true}, "tok": 6}
+{"id": "363", "out": {"ok": true}, "tok": 6}
+{"id": "374", "out": {"ok": true}, "tok": 6}
+{"id": "388", "out": {"ok": true}, "tok": 6}
+{"id": "375", "out": {"ok": true}, "tok": 6}
+{"id": "392", "out": {"ok": true}, "tok": 6}
+{"id": "14", "out": {"ok": false, "why": "Missing -9 flag; does not force kill"}, "tok": 20}
+{"id": "393", "out": {"ok": true}, "tok": 6}
+{"id": "407", "out": {"ok": true}, "tok": 6}
+{"id": "430", "out": {"ok": true}, "tok": 6}
+{"id": "411", "out": {"ok": true}, "tok": 6}
+{"id": "432", "out": {"ok": true}, "tok": 6}
+{"id": "450", "out": {"ok": true}, "tok": 6}
+{"id": "452", "out": {"ok": true}, "tok": 6}
+{"id": "456", "out": {"ok": true}, "tok": 6}
+{"id": "460", "out": {"ok": true}, "tok": 6}
+{"id": "469", "out": {"ok": true}, "tok": 6}
+{"id": "470", "out": {"ok": true}, "tok": 6}
+{"id": "22", "out": {"ok": false, "why": "Command unsets the variable instead of setting it to teal"}, "tok": 22}
+{"id": "477", "out": {"ok": true}, "tok": 6}
+{"id": "485", "out": {"ok": true}, "tok": 6}
+{"id": "666", "out": {"ok": true}, "tok": 6}
+{"id": "674", "out": {"ok": true}, "tok": 6}
+{"id": "671", "out": {"ok": true}, "tok": 6}
+{"id": "675", "out": {"ok": true}, "tok": 6}
+{"id": "679", "out": {"ok": true}, "tok": 6}
+{"id": "678", "out": {"ok": true}, "tok": 6}
+{"id": "688", "out": {"ok": true}, "tok": 6}
+{"id": "708", "out": {"ok": true}, "tok": 6}
+{"id": "21", "out": {"ok": false, "why": "Wrong username: uses /home/alice instead of /home/maria"}, "tok": 25}
+{"id": "757", "out": {"ok": true}, "tok": 6}
+{"id": "755", "out": {"ok": true}, "tok": 6}
+{"id": "761", "out": {"ok": true}, "tok": 6}
+{"id": "762", "out": {"ok": true}, "tok": 6}
+{"id": "794", "out": {"ok": true}, "tok": 6}
+{"id": "776", "out": {"ok": true}, "tok": 6}
+{"id": "795", "out": {"ok": true}, "tok": 6}
+{"id": "799", "out": {"ok": true}, "tok": 6}
+{"id": "827", "out": {"ok": true}, "tok": 6}
+{"id": "828", "out": {"ok": true}, "tok": 6}
+{"id": "821", "out": {"ok": true}, "tok": 6}
+{"id": "812", "out": {"ok": true}, "tok": 6}
+{"id": "839", "out": {"ok": true}, "tok": 6}
+{"id": "840", "out": {"ok": true}, "tok": 6}
+{"id": "848", "out": {"ok": true}, "tok": 6}
+{"id": "597", "out": {"ok": false, "why": "ssh-keygen -lf shows fingerprint, not the public key content needed for GitHub"}, "tok": 27}
+{"id": "67", "out": {"ok": false, "why": "exit only closes the current shell, not the user's full login session"}, "tok": 25}
+{"id": "112", "out": {"ok": false, "why": "Missing sudo; systemctl reboot requires root privileges and will fail without it."}, "tok": 25}
+{"id": "240", "out": {"ok": false, "why": "Locks a user account password, not the screen session"}, "tok": 22}
+{"id": "570", "out": {"ok": false, "why": "Missing -n (numeric) and -p (process) flags; output differs from expected"}, "tok": 29}
+{"id": "214", "out": {"ok": false, "why": "Missing 'self' argument; command will fail without a session ID"}, "tok": 24}
+{"id": "881", "out": {"ok": true}, "tok": 6}
+{"id": "898", "out": {"ok": true}, "tok": 6}
+{"id": "502", "out": {"ok": false, "why": "btop -p htop is not a valid uninstall command; it doesn't remove htop or its settings"}, "tok": 33}
+{"id": "541", "out": {"ok": false, "why": "Uses pacman (Arch) instead of apt (Debian/Ubuntu); wrong package manager for the system."}, "tok": 32}
+{"id": "626", "out": {"ok": false, "why": "env lists all environment variables, not just exported ones; export -p specifically shows only exported variables"}, "tok": 30}
+{"id": "56", "out": {"ok": false, "why": "Missing -h flag; output is in raw 1K blocks, not human-readable as requested"}, "tok": 30}
+{"id": "925", "out": {"ok": true}, "tok": 6}
+{"id": "899", "out": {"ok": true}, "tok": 6}
+{"id": "929", "out": {"ok": true}, "tok": 6}
+{"id": "930", "out": {"ok": true}, "tok": 6}
+{"id": "420", "out": {"ok": false, "why": "systemctl cat shows the unit file, not the service status"}, "tok": 23}
+{"id": "559", "out": {"ok": false, "why": "usermod -U alone may not unlock the password; passwd -u is the correct command to unlock a user's password"}, "tok": 35}
+{"id": "966", "out": {"ok": true}, "tok": 6}
+{"id": "974", "out": {"ok": true}, "tok": 6}
+{"id": "524", "out": {"ok": false, "why": "Wrong path: 'documents' (lowercase) doesn't match 'Documents'; should be ~/Documents or /home/maria/Documents"}, "tok": 37}
+{"id": "57", "out": {"ok": false, "why": "Plain `date` output varies by locale and may not include timezone offset; doesn't reliably match the requested format"}, "tok": 33}
+{"id": "973", "out": {"ok": true}, "tok": 6}
+{"id": "967", "out": {"ok": true}, "tok": 6}
+{"id": "552", "out": {"ok": false, "why": "docker restart ufw restarts a Docker container, not the UFW firewall service. The correct command is systemctl restart ufw."}, "tok": 37}
+{"id": "681", "out": {"ok": false, "why": "Missing the autoremove step requested by the user."}, "tok": 21}
+{"id": "981", "out": {"ok": true}, "tok": 6}
+{"id": "982", "out": {"ok": true}, "tok": 6}
+{"id": "997", "out": {"ok": true}, "tok": 6}
+{"id": "992", "out": {"ok": true}, "tok": 6}
+{"id": "203", "out": {"ok": true, "why": "TZ=Asia/Tokyo date outputs the Tokyo time (with extra date info), which satisfies the request."}, "tok": 33}
+{"id": "637", "out": {"ok": false, "why": "ps aux shows currently running processes, not scheduled/cron jobs. The user asked for scheduled tasks (crontab -l)."}, "tok": 37}
+{"id": "991", "out": {"ok": true}, "tok": 6}
+{"id": "472", "out": {"ok": false, "why": "Missing -l flag; without it, owner and pending status are not shown"}, "tok": 26}
+{"id": "221", "out": {"ok": false, "why": "su -l prompts for the target user's password, not the current user's; sudo su - is the correct approach"}, "tok": 35}
+{"id": "667", "out": {"ok": false, "why": "Missing -h flag; system will only warn, not actually halt/power off"}, "tok": 26}
+{"id": "789", "out": {"ok": false, "why": "source runs the script in the current shell, not timed"}, "tok": 22}
+{"id": "822", "out": {"ok": false, "why": "Missing sudo; will fail unless root password is known"}, "tok": 21}
+{"id": "511", "out": {"ok": false, "why": "Missing quotes around the command; 'tail -f /var/log/syslog' is not quoted so tmux misinterprets the arguments, causing an error."}, "tok": 43}
+{"id": "263", "out": {"ok": false, "why": "Missing TCP flag (-t), missing grep pipe, and uses a filter expression instead of grep :3306"}, "tok": 34}
+{"id": "441", "out": {"ok": false, "why": "history -c clears command history, not the visible terminal screen; 'clear' is needed"}, "tok": 29}
+{"id": "687", "out": {"ok": false, "why": "Rotates right (clockwise) instead of left (counterclockwise)"}, "tok": 27}
+{"id": "320", "out": {"ok": false, "why": "Wrong path: 'documents' (lowercase) doesn't exist; should be 'Documents' (capitalized)"}, "tok": 34}
+{"id": "395", "out": {"ok": false, "why": "Runs ./cleanup.py directly instead of python3 cleanup.py; may fail if not executable or lacks shebang"}, "tok": 32}
+{"id": "643", "out": {"ok": false, "why": "The request was to make deploy.sh executable (chmod +x), not to run it. The assistant's command executes the script instead of changing its permissions."}, "tok": 42}
+{"id": "487", "out": {"ok": false, "why": "Missing -h flag; output is in raw 1K blocks, not human-readable as requested"}, "tok": 30}
+{"id": "715", "out": {"ok": false, "why": "ls lists contents in terminal; xdg-open opens the folder in a file manager GUI"}, "tok": 28}
+{"id": "330", "out": {"ok": false, "why": "Command is completely unrelated to checking open ports; 'neo' is not a valid networking tool and does not list listening ports."}, "tok": 36}
+{"id": "741", "out": {"ok": false, "why": "pacman-mirrors --status checks package mirror status, not screen mirroring"}, "tok": 27}
+{"id": "885", "out": {"ok": false, "why": "Prints entire PATH, not just the first folder"}, "tok": 21}
+{"id": "434", "out": {"ok": false, "why": "autoremove --purge removes orphaned dependencies, not the gimp package itself; gimp would remain installed"}, "tok": 33}
+{"id": "654", "out": {"ok": false, "why": "lsblk output is far less detailed than fdisk -l; misses partition table type, sector sizes, start/end sectors, and partition IDs that fdisk provides"}, "tok": 43}
+{"id": "699", "out": {"ok": false, "why": "dzdo is a CyberArk tool, not a standard Linux command; sudo bash is the correct approach"}, "tok": 31}
+{"id": "742", "out": {"ok": false, "why": "Missing -r flag; without recursive copy, scp will fail to download the directory contents."}, "tok": 29}
+{"id": "857", "out": {"ok": false, "why": "abrt-cli list shows crash reports, not the value of variable MYNAME"}, "tok": 26}
+{"id": "328", "out": {"ok": false, "why": "Command runs locally instead of on ssh.corp.example; it would check the local user's authorized_keys, not jack's on the remote host."}, "tok": 40}
+{"id": "172", "out": {"ok": false, "why": "The command is syntactically invalid awk and does not execute sleep 10 at all. It does not measure the elapsed time of a 10-second sleep."}, "tok": 45}
+{"id": "672", "out": {"ok": false, "why": "dpkg -P only removes the named package, not the postgresql-* sub-packages; apt purge handles all related packages"}, "tok": 35}
+{"id": "724", "out": {"ok": false, "why": "lsblk -f shows block devices and filesystem types, not mounted filesystem usage (how full) or mount points"}, "tok": 33}
+{"id": "423", "out": {"ok": false, "why": "User asked for docs (man page), not a brief help summary. rsync --help gives a short overview, not the full documentation."}, "tok": 39}
+{"id": "223", "out": {"ok": false, "why": "Unquoted format string causes shell to split arguments; date interprets %H:%M:%S as a filename, producing an error instead of the date/time output."}, "tok": 44}
+{"id": "722", "out": {"ok": false, "why": "cat displays file contents in terminal; xdg-open opens the file with its default application, which is the expected behavior"}, "tok": 34}
+{"id": "890", "out": {"ok": false, "why": "Missing 'source' (filesystem device) column; 'target' is duplicated instead"}, "tok": 27}
+{"id": "365", "out": {"ok": false, "why": "Direction is reversed — the request is to upload photos.tar.gz to the remote home folder, but the assistant's command downloads it from the remote host."}, "tok": 41}
+{"id": "905", "out": {"ok": false, "why": "Missing sudo; shutdown -c requires root privileges and will fail without it."}, "tok": 26}
+{"id": "933", "out": {"ok": false, "why": "Shows all connections, not just active ones; missing --active flag"}, "tok": 24}
+{"id": "707", "out": {"ok": false, "why": "The user explicitly asked to avoid a restart; 'service apache2 restart' restarts the service, causing downtime for connected clients."}, "tok": 37}
+{"id": "917", "out": {"ok": false, "why": "dnf is for Fedora/RHEL systems, not Debian/Ubuntu (apt)"}, "tok": 27}
+{"id": "988", "out": {"ok": false, "why": "Missing -q flag, so it produces output"}, "tok": 20}
+{"id": "782", "out": {"ok": false, "why": "Uses %a (abbreviated weekday) instead of %A, and omits the month name and day number entirely."}, "tok": 35}
+{"id": "725", "out": {"ok": false, "why": "dpkg -s git shows package status but not the version number clearly; git --version is the standard way to check git version"}, "tok": 37}
+{"id": "841", "out": {"ok": false, "why": "--sort=-size sorts by virtual memory size (VSZ), not by memory usage percentage (%mem) as requested"}, "tok": 33}
+{"id": "751", "out": {"ok": false, "why": "lpstat -v shows device assignments, not all configured printers. The correct command is lpstat -a which lists all accepting printers."}, "tok": 38}
+{"id": "786", "out": {"ok": false, "why": "lsof -i :card0 searches network connections on port 'card0', not the file /dev/dri/card0"}, "tok": 37}
+{"id": "668", "out": {"ok": false, "why": "uname -a and uname -r are redundant (both show kernel info); neither command reveals the Linux distribution version, which lsb_release -a provides."}, "tok": 42}
+{"id": "717", "out": {"ok": false, "why": "killall 'Full off' is not a valid command; it tries to kill processes named 'Full off' instead of powering off the system."}, "tok": 40}
+{"id": "962", "out": {"ok": false, "why": "Lists 'git' twice instead of 'curl'; curl is missing from the install command."}, "tok": 29}
+{"id": "721", "out": {"ok": false, "why": "Missing the title 'System'; arguments are wrong — 'Backup complete' is passed as the title instead of the body, and no title is set."}, "tok": 41}
+{"id": "971", "out": {"ok": false, "why": "Missing sudo; sport filter unquoted will be parsed as separate arguments, causing incorrect behavior"}, "tok": 28}
+{"id": "737", "out": {"ok": false, "why": "Command is fabricated; vncserver doesn't have --kill or --set enabled flags, and it doesn't enable the service for future boots via systemd."}, "tok": 42}
+{"id": "838", "out": {"ok": false, "why": "The awk filter only prints the second line's value, not the summary statistics (min/avg/max/mdev) that the user explicitly asked to see."}, "tok": 42}
+{"id": "855", "out": {"ok": false, "why": "Missing -d flag shows all block devices (partitions, loops, etc.) not just physical drives; includes many extra columns beyond what was requested"}, "tok": 40}
+{"id": "846", "out": {"ok": false, "why": "head -10 omits the 10th process because the header line consumes one slot; should be head -11 to get 10 actual processes"}, "tok": 44}
+{"id": "940", "out": {"ok": false, "why": "head -10 shows only 9 processes because the first line is the header; need head -11 to get 10 processes"}, "tok": 39}
+{"id": "958", "out": {"ok": false, "why": "Missing '+' means it shuts down at 2:00 AM (or 02:00), not in 2 minutes from now."}, "tok": 41}
+{"id": "915", "out": {"ok": false, "why": "Misses most CPU info (architecture, cache, NUMA, flags, model name, etc.) and only shows lines matching Socket/Core/Thread, not 'everything' as requested"}, "tok": 47}
+{"id": "926", "out": {"ok": false, "why": "lp -n 2 sets the number of copies to 2, not page range 2-5. It prints all pages twice instead of only pages 2 through 5."}, "tok": 48}
+{"id": "249", "out": {"ok": false, "why": "ss -tlnp sport = :1234 filters by source port 1234, not by PID 1234. It shows TCP listening sockets with source port 1234, which is unrelated to the process with PID 1234. It also misses UDP connections entirely."}, "tok": 77}

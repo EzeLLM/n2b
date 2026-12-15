@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r0c-ep6d-ep6-drop20-s0/dev_v2.jsonl", "n": 1000, "strict": 0.54, "accepted": 0.678, "judged": 436, "by_kind": {"compound": 0.5397, "basic": 0.8182, "invent": 0.7239, "ground": 0.6107, "ambiguous": 1.0, "sys": 0.3409, "notfound": 0.8333}, "requests": {"total": 436, "ok": 436, "err": 0, "tok": 12552, "skipped": 0, "seconds": 9.0}}

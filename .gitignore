@@ -1,0 +1,16 @@
+/data/
+.venv/
+__pycache__/
+*.pyc
+experiments/*/ckpt*
+harness/target/
+*.pt
+*.bin
+/dist/
+# run logs and queue state (machine paths; the results are in results.jsonl, tables.txt and RESEARCH_LOG.md)
+experiments/*.log
+experiments/queue.done
+experiments/queue.fail
+experiments/_bench/
+# third-party benchmark tasks are not redistributed here
+experiments/alfa/

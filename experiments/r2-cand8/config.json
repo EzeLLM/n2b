@@ -1,0 +1,71 @@
+{
+ "args": {
+  "data": "data/final/v3",
+  "name": "r2-cand8",
+  "arm": [
+   [
+    "name=pre8-d20-ep12"
+   ]
+  ],
+  "base": [
+   "d=384",
+   "n_head=6"
+  ],
+  "seeds": [
+   0
+  ],
+  "epochs": 12.0,
+  "steps": 0,
+  "batch_tokens": 32768,
+  "lr": 0.001,
+  "wd": 0.05,
+  "warmup": 300,
+  "clip": 1.0,
+  "drop": 0.2,
+  "log_every": 200,
+  "eval_every": 1000,
+  "qat_frac": 0.1,
+  "resume": true,
+  "init": [
+   "pre8-d20-ep12=experiments/r7-pre0e8/model.pt"
+  ],
+  "train_file": "train.pt",
+  "train_frac": 1.0,
+  "compile": true,
+  "cpu": false,
+  "one_at_a_time": true
+ },
+ "models": [
+  {
+   "vocab": 8202,
+   "d": 384,
+   "n_head": 6,
+   "ff_mult": 4.0,
+   "schedule": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "max_len": 512,
+   "attn": "prefix",
+   "loop_embed": false,
+   "loop_gain": false,
+   "name": "pre8-d20-ep12-s0"
+  }
+ ],
+ "lrs": [
+  0.001
+ ],
+ "wds": [
+  0.05
+ ]
+}

@@ -1,0 +1,1 @@
+{"name": "r4-4bit/_u12-q4-s0", "final_dev_loss": {"u12-q4-s0": 0.1581}, "best_dev_loss": {"u12-q4-s0": 0.1559}, "best_step": {"u12-q4-s0": 22000}, "steps": 24438, "seconds": 1504.5}

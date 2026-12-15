@@ -1,0 +1,1 @@
+{"name": "r0d-tok-trail", "final_dev_loss": {"tok-trail-s0": 0.2935}, "best_dev_loss": {"tok-trail-s0": 0.2508}, "best_step": {"tok-trail-s0": 8000}, "steps": 17010, "seconds": 861.2}

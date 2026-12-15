@@ -1,0 +1,70 @@
+# request <TAB> reference command <TAB> other accepted commands ...   (second-generation test world 204: layout and names never seen in training)
+how much disk space do i have left	df -h	df -h /	df -h .	df -h ~	df
+what's in my downloads	ls Downloads	ls -l Downloads	ls -la Downloads	ls -lh Downloads	ls -lah Downloads	ls -p Downloads	ls -a Downloads	ls -F Downloads	ls -R Downloads
+show me the crook file in downloads	cat Downloads/crook-2023.md
+open the legatee text file so i can read it	cat docs/legatee.txt
+how many lines does legatee.txt in docs have	wc -l docs/legatee.txt	wc -l < docs/legatee.txt	cat docs/legatee.txt | wc -l
+make a folder called taxes inside docs	mkdir docs/taxes
+make a folder named trip and put a copy of neonates.pdf from downloads in it	mkdir trip && cp Downloads/neonates.pdf trip/
+move forming.docx from Downloads into docs	mv Downloads/forming.docx docs/
+rename the file harelip-v4.pdf in docs to manual.pdf	mv docs/harelip-v4.pdf docs/manual.pdf
+delete woodiest.old from my downloads	rm Downloads/woodiest.old
+unzip the 2021-08-future archive in Downloads into a new folder called future	unzip Downloads/2021-08-future.zip -d future	mkdir future && unzip Downloads/2021-08-future.zip -d future	mkdir -p future && unzip Downloads/2021-08-future.zip -d future
+what's inside shorter54.zip in the Destruct Undoes folder	unzip -l "Destruct Undoes/shorter54.zip"	unzip -Z1 "Destruct Undoes/shorter54.zip"	unzip -Z "Destruct Undoes/shorter54.zip"	unzip -lv "Destruct Undoes/shorter54.zip"	unzip -v "Destruct Undoes/shorter54.zip"
+zip up my docs folder as docs-backup.zip	zip -r docs-backup.zip docs	zip -r docs-backup.zip docs/	zip -rq docs-backup.zip docs
+make a compressed tar archive of server-logs called logs.tar.gz	tar -czf logs.tar.gz server-logs	tar -czvf logs.tar.gz server-logs	tar -czvf logs.tar.gz server-logs/	tar czvf logs.tar.gz server-logs
+how big is the books folder	du -sh books	du -sh books/	du -hs books	du -sh ~/books
+which is the biggest file in docs	ls -S docs | head -n 1	ls -lS docs | head -n 2	ls -lhS docs | head -n 2	find docs -type f -printf '%s %p\n' | sort -rn | head -n 1	find docs -maxdepth 1 -type f -printf '%s %p\n' | sort -rn | head -n 1	du -a docs | sort -rn | head -n 2	ls -lS docs | head -2	ls -lhS docs | head -2	find docs -type f -exec du -h {} + | sort -rh | head -n 1	find docs -type f -exec ls -S {} + | head -n 1
+find all the pdf files i have	find . -name '*.pdf'	find . -iname '*.pdf'	find . -type f -iname '*.pdf'	find ~ -name '*.pdf'	find ~ -iname '*.pdf'	find ~ -type f -name '*.pdf'	find ~ -type f -iname '*.pdf'
+where did i put the file called yummy.conf	find . -name yummy.conf	find ~ -name yummy.conf	find ~ -type f -name yummy.conf	find . -iname yummy.conf	find ~ -iname yummy.conf
+search the server logs for the word ERROR	grep -r ERROR server-logs	grep -rn ERROR server-logs	grep -rw ERROR server-logs	grep -rnw ERROR server-logs	grep -r ERROR server-logs/	grep -rn ERROR server-logs/	grep -ri ERROR server-logs	grep -rH ERROR server-logs	grep ERROR server-logs/*.log	grep -rl ERROR server-logs	grep -rin ERROR server-logs/
+count how many times ERROR shows up in anxiety-skimpy.log in server-logs	grep -c ERROR server-logs/anxiety-skimpy.log	grep -o ERROR server-logs/anxiety-skimpy.log | wc -l	grep ERROR server-logs/anxiety-skimpy.log | wc -l	grep -ci error server-logs/anxiety-skimpy.log	grep -cw ERROR server-logs/anxiety-skimpy.log
+show the last 15 lines of pedagogy-2024.log from server-logs	tail -n 15 server-logs/pedagogy-2024.log
+show the first 3 lines of bind_exposed.csv in dev	head -n 3 dev/bind_exposed.csv
+sort the lines of legatee.txt in docs alphabetically	sort docs/legatee.txt
+show the second column of dev/bind_exposed.csv	cut -d, -f2 dev/bind_exposed.csv	awk -F, '{print $2}' dev/bind_exposed.csv	cut -d',' -f2 dev/bind_exposed.csv
+how many files are in my Downloads folder, including the ones in subfolders	find Downloads -type f | wc -l	find Downloads | wc -l	ls -R Downloads | wc -l	ls -lR Downloads | grep -c '^-'
+list just the folders in my home	ls -d */	find . -maxdepth 1 -type d	ls -p | grep /	find . -maxdepth 1 -mindepth 1 -type d	ls -l | grep '^d'	find ~ -maxdepth 1 -type d	find . -maxdepth 1 -type d -not -name '.*'	ls -ld */	find ~ -maxdepth 1 -mindepth 1 -type d
+show hidden files in my home folder	ls -a	ls -la	ls -A	ls -lA	ls -al	ls -d .*	ls -lah	ls -a ~	ls -la ~	ls -A ~	ls -ld .*
+make proofs-final.sh in dev executable	chmod +x dev/proofs-final.sh	chmod u+x dev/proofs-final.sh	chmod a+x dev/proofs-final.sh	chmod 755 dev/proofs-final.sh
+go into the digits project in dev and show me the git log	cd dev/digits && git log	git -C dev/digits log	cd dev/digits && git log --oneline	git -C dev/digits log --oneline
+what branch am i on in dev/optimal-caveats	git -C dev/optimal-caveats branch --show-current	cd dev/optimal-caveats && git branch --show-current	git -C dev/optimal-caveats branch	cd dev/optimal-caveats && git branch	git -C dev/optimal-caveats rev-parse --abbrev-ref HEAD	cd dev/optimal-caveats && git rev-parse --abbrev-ref HEAD	git -C dev/optimal-caveats status	cd dev/optimal-caveats && git status
+show uncommitted changes in the digits repo under dev	git -C dev/digits status	cd dev/digits && git status	git -C dev/digits diff	cd dev/digits && git diff	git -C dev/digits status -s	cd dev/digits && git status -s	git -C dev/digits diff HEAD	cd dev/digits && git diff HEAD	git -C dev/digits status --short
+copy the whole books folder to books-old	cp -r books books-old
+delete the empty file in books	rm "books/Douses labs.txt"
+remove the folder called pocketed inside books/foods-2026	rm -r books/foods-2026/pocketed
+which files in docs changed in the last week	find docs -type f -mtime -7	find docs -mtime -7	find docs -type f -mtime -7 -ls	find docs -type f -newermt '7 days ago'	find docs -type f -newermt '1 week ago'	find docs -mtime -7 -type f	find docs -type f -ctime -7
+show me the 3 largest files in server-logs/fuzzy	ls -S server-logs/fuzzy | head -n 3	ls -lS server-logs/fuzzy | head -n 4	ls -lhS server-logs/fuzzy | head -n 4	ls -lS server-logs/fuzzy | head -4	ls -lhS server-logs/fuzzy | head -4	find server-logs/fuzzy -type f -printf '%s %p\n' | sort -rn | head -n 3	du -a server-logs/fuzzy/* | sort -rn | head -n 3	du -ah server-logs/fuzzy/* | sort -rh | head -n 3	find server-logs/fuzzy -type f -exec du -h {} + | sort -rh | head -n 3	find server-logs/fuzzy -type f -exec ls -lS {} + | head -n 3	find server-logs/fuzzy -type f -exec ls -lhS {} + | head -n 3
+combine anxiety-skimpy.log and pedagogy-2024.log from server-logs into one file called all.log	cat server-logs/anxiety-skimpy.log server-logs/pedagogy-2024.log > all.log	cat server-logs/anxiety-skimpy.log server-logs/pedagogy-2024.log > server-logs/all.log
+save a list of everything in Downloads to a file named downloads.txt	ls Downloads > downloads.txt	ls -l Downloads > downloads.txt	ls -la Downloads > downloads.txt	find Downloads > downloads.txt	ls -R Downloads > downloads.txt	ls -lR Downloads > downloads.txt	ls -a Downloads > downloads.txt	ls -lh Downloads > downloads.txt	ls -lah Downloads > downloads.txt	ls -p Downloads > downloads.txt
+replace the word INFO with NOTE in docs/appear-draft.log	sed -i 's/INFO/NOTE/g' docs/appear-draft.log
+print the name of this computer	hostname	uname -n	cat /etc/hostname
+what time is it	date	date +%T	date +%H:%M	date +%H:%M:%S	date +%R	date '+%H:%M:%S'	date "+%H:%M:%S"	date '+%H:%M'	date "+%H:%M"	date +%r	date +%X
+show running processes	ps aux	ps -ef	ps	ps -e	ps -A	top -b -n 1	ps -eo pid,comm
+how much ram is being used	free -h	free	free -m	free -g
+install the vlc package	sudo apt install vlc	sudo apt install -y vlc	sudo apt-get install vlc	sudo apt-get install -y vlc	sudo apt update && sudo apt install vlc	sudo apt update && sudo apt install -y vlc
+restart the bluetooth service	sudo systemctl restart bluetooth	sudo systemctl restart bluetooth.service	sudo service bluetooth restart	systemctl restart bluetooth
+ping example.com three times	ping -c 3 example.com	ping -c3 example.com
+download the file at https://example.com/report.pdf	wget https://example.com/report.pdf	curl -O https://example.com/report.pdf	curl -LO https://example.com/report.pdf	curl -OL https://example.com/report.pdf	wget -P Downloads/ https://example.com/report.pdf	wget -P Downloads https://example.com/report.pdf	wget https://example.com/report.pdf -P Downloads
+log in to the machine backup.local as the user sam	ssh sam@backup.local	ssh -l sam backup.local
+send ThievesPivoted.pdf to the home folder of sam on backup.local	scp ThievesPivoted.pdf sam@backup.local:~	scp ThievesPivoted.pdf sam@backup.local:~/	scp ThievesPivoted.pdf sam@backup.local:	scp ThievesPivoted.pdf sam@backup.local:/home/sam	scp ThievesPivoted.pdf sam@backup.local:/home/sam/
+show my command history	history
+who else is logged into this computer	who	w	who -a	who -u
+what's the ip address of this machine	ip addr	ip a	hostname -I	ip addr show	ip -4 addr	ip address	ip -br addr	ip -brief addr	ip -4 addr show	curl ifconfig.me	curl -s ifconfig.me
+create an empty file called shopping.txt in docs	touch docs/shopping.txt
+add the line eggs to the end of docs/legatee.txt	echo eggs >> docs/legatee.txt
+how many jpg pictures are in my home folder and its subfolders	find . -name '*.jpg' | wc -l	find . -iname '*.jpg' | wc -l	find . -type f -iname '*.jpg' | wc -l	find ~ -name '*.jpg' | wc -l	find ~ -iname '*.jpg' | wc -l	find ~ -type f -iname '*.jpg' | wc -l	find ~ -type f -name '*.jpg' | wc -l	find . -type f \( -iname '*.jpg' -o -iname '*.jpeg' \) | wc -l
+compare beat.c in Destruct Undoes with systems.c in dev/digits	diff "Destruct Undoes/beat.c" dev/digits/systems.c	diff -u "Destruct Undoes/beat.c" dev/digits/systems.c	cmp "Destruct Undoes/beat.c" dev/digits/systems.c	diff -y "Destruct Undoes/beat.c" dev/digits/systems.c	diff -s "Destruct Undoes/beat.c" dev/digits/systems.c	diff -q "Destruct Undoes/beat.c" dev/digits/systems.c
+extract fuddle-heavens.zip from the stilts-donating folder in Downloads right where it is	unzip Downloads/stilts-donating/fuddle-heavens.zip -d Downloads/stilts-donating	cd Downloads/stilts-donating && unzip fuddle-heavens.zip	unzip Downloads/stilts-donating/fuddle-heavens.zip -d Downloads/stilts-donating/	unzip -q Downloads/stilts-donating/fuddle-heavens.zip -d Downloads/stilts-donating
+take me to the foods-2026 folder in books	cd books/foods-2026
+show the size of each folder in my home	du -sh */	du -sh *	du -h --max-depth=1	du -h -d 1	du -h --max-depth=1 .	du -h -d 1 .	du -sh */ | sort -h	du -sh */ | sort -rh	du -sh ~/*/	du -h --max-depth=1 ~	du -h -d 1 ~	du -sh ~/*
+empty the file ignored-new.TXT in dev without deleting it	echo -n > dev/ignored-new.TXT
+back up the dev folder to a zip named dev.zip, then delete the folder	zip -r dev.zip dev && rm -rf dev	zip -rq dev.zip dev && rm -rf dev	zip -r dev.zip dev/ && rm -rf dev/	zip -r dev.zip dev/ && rm -rf dev	zip -r dev.zip dev/ && rm -r dev/	zip -r dev.zip dev && rm -r dev
+create folders named jan feb and mar inside docs	mkdir docs/jan docs/feb docs/mar
+show the differences between saunaed_printed.log and saunaed_printed.log.1 in docs	diff docs/saunaed_printed.log docs/saunaed_printed.log.1	diff -u docs/saunaed_printed.log docs/saunaed_printed.log.1	diff -y docs/saunaed_printed.log docs/saunaed_printed.log.1
+count the words in Supplies heart.md	wc -w "Supplies heart.md"	wc -w < "Supplies heart.md"	cat "Supplies heart.md" | wc -w
+show lines containing CRITICAL in all logs under server-logs, with file names	grep -r CRITICAL server-logs	grep -rH CRITICAL server-logs	grep -rn CRITICAL server-logs	grep -rHn CRITICAL server-logs	grep -r CRITICAL server-logs/	grep -rH CRITICAL server-logs/	grep -rn CRITICAL server-logs/	grep -rHn CRITICAL server-logs/	grep -rnH CRITICAL server-logs/	grep -rnH CRITICAL server-logs
+what's taking up the most space in my home folder	du -sh * | sort -h	du -sh * | sort -rh	du -sh */ | sort -rh	du -sh */ | sort -h	du -h --max-depth=1 | sort -hr	du -h --max-depth=1 | sort -rh	du -h -d 1 | sort -hr	du -h -d 1 | sort -rh	du -sh * | sort -rh | head	du -sh */ | sort -rh | head	du -sh * | sort -rh | head -n 10	du -h --max-depth=1 . | sort -hr	du -h --max-depth=1 ~ | sort -hr	du -h --max-depth=1 ~ | sort -rh	du -ah . | sort -rh | head -n 10	du -sh ~/* | sort -rh	du -sh ~/* | sort -rh | head	du -sh ~/* | sort -h	du -ah ~ | sort -rh | head -20	du -ah ~ | sort -rh | head -n 20	du -ah . | sort -rh | head -n 20	du -ah . | sort -rh | head -20
+turn dev/bind_exposed.csv into uppercase and save it as upper.csv	tr 'a-z' 'A-Z' < dev/bind_exposed.csv > upper.csv
+create directory blabla and make a git repo inside it	mkdir blabla && cd blabla && git init	mkdir blabla && git init blabla	git init blabla	mkdir -p blabla && cd blabla && git init	mkdir -p blabla && git init blabla	mkdir blabla && git -C blabla init
+commit everything in dev/digits with the message update readme	cd dev/digits && git add -A && git commit -m "update readme"	git -C dev/digits add -A && git -C dev/digits commit -m "update readme"	cd dev/digits && git add . && git commit -m "update readme"	git -C dev/digits add . && git -C dev/digits commit -m "update readme"	cd dev/digits && git add --all && git commit -m "update readme"

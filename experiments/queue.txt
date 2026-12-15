@@ -1,0 +1,34 @@
+# GPU job queue (scripts/gpu_queue.sh). One command per line; append new lines at any time.
+DATA=data/final/v2 scripts/tourney.sh lr
+DATA=data/final/v2 scripts/tourney.sh reg
+DATA=data/final/v2 scripts/tourney.sh tok
+DATA=data/final/v2 scripts/tourney.sh looks
+scripts/teacher_session.sh
+DATA=data/final/v2 scripts/tourney.sh noise
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh v3
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" SEEDS=0 DATA=data/final/v3 scripts/tourney.sh size
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh long12
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" SEEDS=0 DATA=data/final/v3 scripts/tourney.sh pre
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh cand
+MODEL=experiments/r1-ep12/ep12-d20-s0.pt DATA=data/final/v3 WAVE=c1 WORLDS=contrast GO_WAIT=60 AFTER="scripts/build_v4.sh" scripts/teacher_session.sh
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh cand2
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh v4
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh cand3
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh base
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" SEEDS=0 DATA=data/final/v3 scripts/tourney.sh share
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" SEEDS=0 DATA=data/final/v3 scripts/tourney.sh bytes
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" SEEDS=0 DATA=data/final/v3 scripts/tourney.sh scale
+SEEDS=0 DATA=data/final/v3 scripts/tourney.sh tools
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh final
+MODEL=experiments/r9-final-s0/final-v3-s0.pt DATA=data/final/v3 WAVE=h3 WORLDS=here GO_WAIT=30 AFTER="scripts/build_v5.sh" scripts/teacher_session.sh
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh final5
+scripts/ship.sh
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" DATA=data/final/v3 scripts/tourney.sh final4
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" FSEED=1 DATA=data/final/v3 scripts/tourney.sh final
+scripts/ship.sh # again, with every final model
+DATA=data/final/v3 scripts/tourney.sh docs
+SHIP=experiments/r9-final-v5/final-v5-s0.pt scripts/ship.sh # Tue morning: ship the v5 model
+SHIP=experiments/r9-final-v5/final-v5-s0.pt scripts/ship.sh # rebuilt: typed y also for /bin/rm and git rm
+NO_WAVE=1 MODEL=experiments/r9-final-v5/final-v5-s0.pt DATA=data/final/v3 scripts/teacher_session.sh
+DATA=data/final/v3 scripts/tourney.sh here
+SPLITS="dev dev_v2 dev_head dev_task dev_oos user user2 test_tpl test_docs" FSEED=1 DATA=data/final/v3 scripts/tourney.sh final5

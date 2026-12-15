@@ -1,0 +1,1 @@
+{"name": "r1-base/_prefix-s1", "final_dev_loss": {"prefix-s1": 0.1542}, "best_dev_loss": {"prefix-s1": 0.1522}, "best_step": {"prefix-s1": 20000}, "steps": 24438, "seconds": 1305.0}

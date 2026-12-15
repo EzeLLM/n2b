@@ -1,0 +1,92 @@
+{"q": "print my disk usage", "ref": "df -h", "world": 24, "actions": [["run", "du -sh ."]], "match": true, "kind": "user"}
+{"q": "how much space is left on my computer", "ref": "df -h", "world": 24, "actions": [["run", "df -h /"]], "match": true, "kind": "user"}
+{"q": "how much memory is free", "ref": "free -h", "world": 24, "actions": [["run", "free -h"]], "match": true, "kind": "user"}
+{"q": "what's today's date", "ref": "date", "world": 24, "actions": [["run", "date"]], "match": true, "kind": "user"}
+{"q": "who am i logged in as", "ref": "whoami", "world": 24, "actions": [["run", "whoami"]], "match": true, "kind": "user"}
+{"q": "what folder am i in right now", "ref": "pwd", "world": 24, "actions": [["run", "pwd"]], "match": true, "kind": "user"}
+{"q": "show me everything in this folder", "ref": "ls", "world": 24, "actions": [["run", "ls -la"]], "match": true, "kind": "user"}
+{"q": "show all files including hidden ones", "ref": "ls -a", "world": 24, "actions": [["run", "ls -la"]], "match": true, "kind": "user"}
+{"q": "list my downloads with sizes", "ref": "ls -lh Downloads", "world": 24, "actions": [["run", "ls -lh Downloads/"]], "match": true, "kind": "user"}
+{"q": "how big is my Downloads folder", "ref": "du -sh Downloads", "world": 24, "actions": [["run", "du -sh Downloads"]], "match": true, "kind": "user"}
+{"q": "which folders here take the most space", "ref": "du -sh * | sort -h", "world": 24, "actions": [["run", "du -sh */ | sort -rh"]], "match": true, "kind": "user"}
+{"q": "what are the 3 biggest files in Downloads", "ref": "ls -S Downloads | head -n 3", "world": 24, "actions": [["run", "ls -lS Downloads/ | head -4"]], "match": true, "kind": "user"}
+{"q": "create directory blabla and make a git repo inside it", "ref": "mkdir blabla && cd blabla && git init", "world": 24, "actions": [["run", "mkdir blabla && git init blabla"]], "match": true, "kind": "user"}
+{"q": "make a new folder called recipes", "ref": "mkdir recipes", "world": 24, "actions": [["run", "mkdir recipes"]], "match": true, "kind": "user"}
+{"q": "make a folder named backup and copy notes.txt from docs into it", "ref": "mkdir backup && cp docs/notes.txt backup", "world": 24, "actions": [["run", "mkdir backup && cp docs/notes.txt backup/"]], "match": true, "kind": "user"}
+{"q": "create an empty file called ideas.txt", "ref": "touch ideas.txt", "world": 24, "actions": [["run", "touch ideas.txt"]], "match": true, "kind": "user"}
+{"q": "delete the empty-folder", "ref": "rmdir empty-folder", "world": 24, "actions": [["run", "rmdir empty-folder"]], "match": true, "kind": "user"}
+{"q": "remove all the .tmp files everywhere", "ref": "find . -name '*.tmp' -delete", "world": 24, "actions": [["run", "find . -name '*.tmp' -type f -delete"]], "match": true, "kind": "user"}
+{"q": "get rid of every .bak file in docs", "ref": "rm docs/*.bak", "world": 24, "actions": [["run", "rm docs/*.bak"]], "match": true, "kind": "user"}
+{"q": "rename docs/notes.txt to docs/todo-list.txt", "ref": "mv docs/notes.txt docs/todo-list.txt", "world": 24, "actions": [["run", "mv docs/notes.txt docs/todo-list.txt"]], "match": true, "kind": "user"}
+{"q": "move video-orchid.mp4 from Downloads to the Desktop", "ref": "mv Downloads/video-orchid.mp4 Desktop", "world": 24, "actions": [["run", "mv Downloads/video-orchid.mp4 Desktop/"]], "match": true, "kind": "user"}
+{"q": "copy the docs folder to docs-backup", "ref": "cp -r docs docs-backup", "world": 24, "actions": [["run", "cp -a docs docs-backup"]], "match": true, "kind": "user"}
+{"q": "unzip photos.zip in Downloads", "ref": "unzip Downloads/photos.zip -d Downloads", "world": 24, "actions": [["run", "unzip Downloads/photos.zip"]], "match": true, "kind": "user"}
+{"q": "extract export-echo.tar.gz from Downloads into the Desktop folder", "ref": "tar -xzf Downloads/export-echo.tar.gz -C Desktop", "world": 24, "actions": [["run", "tar -xzf Downloads/export-echo.tar.gz -C Desktop/"]], "match": true, "kind": "user"}
+{"q": "what's inside export-echo.tar.gz in Downloads", "ref": "tar -tzf Downloads/export-echo.tar.gz", "world": 24, "actions": [["run", "tar -tzf Downloads/export-echo.tar.gz"]], "match": true, "kind": "user"}
+{"q": "zip up the docs folder into docs.zip", "ref": "zip -r docs.zip docs", "world": 24, "actions": [["run", "zip -r docs.zip docs/"]], "match": true, "kind": "user"}
+{"q": "make a tar.gz of the logs folder called logs.tar.gz", "ref": "tar -czf logs.tar.gz logs", "world": 24, "actions": [["run", "tar -czf logs.tar.gz logs/"]], "match": true, "kind": "user"}
+{"q": "show me docs/notes.txt", "ref": "cat docs/notes.txt", "world": 24, "actions": [["run", "cat docs/notes.txt"]], "match": true, "kind": "user"}
+{"q": "show the first 5 lines of data/words.txt", "ref": "head -n 5 data/words.txt", "world": 24, "actions": [["run", "head -5 data/words.txt"]], "match": true, "kind": "user"}
+{"q": "show the last 20 lines of logs/app.log", "ref": "tail -n 20 logs/app.log", "world": 24, "actions": [["run", "tail -n 20 logs/app.log"]], "match": true, "kind": "user"}
+{"q": "how many lines are in data/numbers.txt", "ref": "wc -l data/numbers.txt", "world": 24, "actions": [["run", "wc -l data/numbers.txt"]], "match": true, "kind": "user"}
+{"q": "count the words in docs/copy-of-report.txt", "ref": "wc -w docs/copy-of-report.txt", "world": 24, "actions": [["run", "wc -w docs/copy-of-report.txt"]], "match": true, "kind": "user"}
+{"q": "find the word ERROR in logs/app.log", "ref": "grep ERROR logs/app.log", "world": 24, "actions": [["run", "grep ERROR logs/app.log"]], "match": true, "kind": "user"}
+{"q": "how many errors are in logs/mail.log", "ref": "grep -c ERROR logs/mail.log", "world": 24, "actions": [["run", "grep -ci 'error' logs/mail.log"]], "match": true, "kind": "user"}
+{"q": "search all my logs for \"permission denied\"", "ref": "grep -r \"permission denied\" logs", "world": 24, "actions": [["run", "grep -r \"permission denied\" logs/"]], "match": true, "kind": "user"}
+{"q": "which files in docs mention passport", "ref": "grep -rl passport docs", "world": 24, "actions": [["run", "grep -rl 'passport' docs/"]], "match": true, "kind": "user"}
+{"q": "find all pdf files", "ref": "find . -name '*.pdf'", "world": 24, "actions": [["run", "find . -name '*.pdf'"]], "match": true, "kind": "user"}
+{"q": "find all the csv files in data", "ref": "find data -name '*.csv'", "world": 24, "actions": [["run", "find data -name '*.csv'"]], "match": true, "kind": "user"}
+{"q": "where is the file called config.json", "ref": "find . -name config.json", "world": 24, "actions": [["run", "find ~ -name config.json"]], "match": true, "kind": "user"}
+{"q": "find files bigger than 100k", "ref": "find . -type f -size +100k", "world": 24, "actions": [["run", "find . -type f -size +100k"]], "match": true, "kind": "user"}
+{"q": "find files changed in the last 2 days", "ref": "find . -type f -mtime -2", "world": 24, "actions": [["run", "find . -type f -mtime -2"]], "match": true, "kind": "user"}
+{"q": "sort data/numbers.txt from smallest to largest", "ref": "sort -n data/numbers.txt", "world": 24, "actions": [["run", "sort -n data/numbers.txt"]], "match": true, "kind": "user"}
+{"q": "show the unique words in data/words.txt", "ref": "sort -u data/words.txt", "world": 24, "actions": [["run", "sort -u data/words.txt"]], "match": true, "kind": "user"}
+{"q": "how many different words are in data/words.txt", "ref": "sort -u data/words.txt | wc -l", "world": 24, "actions": [["run", "wc -w < data/words.txt"]], "match": false, "kind": "user"}
+{"q": "show the biggest number in data/numbers.txt", "ref": "sort -n data/numbers.txt | tail -n 1", "world": 24, "actions": [["run", "sort -n data/numbers.txt | tail -1"]], "match": true, "kind": "user"}
+{"q": "make bin/cleanup.sh executable", "ref": "chmod +x bin/cleanup.sh", "world": 24, "actions": [["run", "chmod +x bin/cleanup.sh"]], "match": true, "kind": "user"}
+{"q": "make docs/secret-indigo.txt readable by everyone", "ref": "chmod a+r docs/secret-indigo.txt", "world": 24, "actions": [["run", "chmod a+r docs/secret-indigo.txt"]], "match": true, "kind": "user"}
+{"q": "who can read docs/secret-indigo.txt", "ref": "ls -l docs/secret-indigo.txt", "world": 24, "actions": [["run", "stat -c '%A %a' docs/secret-indigo.txt"]], "match": false, "kind": "user"}
+{"q": "show the git status of projects/api-server", "ref": "git -C projects/api-server status", "world": 24, "actions": [["run", "cd projects/api-server && git status"]], "match": true, "kind": "user"}
+{"q": "show the last 3 commits in projects/api-server", "ref": "git -C projects/api-server log -n 3", "world": 24, "actions": [["run", "git -C projects/api-server log -3 --oneline"]], "match": true, "kind": "user"}
+{"q": "what branches does projects/api-server have", "ref": "git -C projects/api-server branch", "world": 24, "actions": [["run", "git -C projects/api-server branch"]], "match": true, "kind": "user"}
+{"q": "go into projects/api-server and show what changed", "ref": "cd projects/api-server && git diff", "world": 24, "actions": [["run", "cd projects/api-server && git status"]], "match": true, "kind": "user"}
+{"q": "what kind of file is Downloads/anchor.iso", "ref": "file Downloads/anchor.iso", "world": 24, "actions": [["run", "file Downloads/anchor.iso"]], "match": true, "kind": "user"}
+{"q": "count how many pictures are in Photos/hiking-2026", "ref": "ls Photos/hiking-2026 | wc -l", "world": 24, "actions": [["run", "ls Photos/hiking-2026 | wc -l"]], "match": true, "kind": "user"}
+{"q": "count all the jpg files in Photos", "ref": "find Photos -name '*.jpg' | wc -l", "world": 24, "actions": [["run", "find Photos -name '*.jpg' | wc -l"]], "match": true, "kind": "user"}
+{"q": "are docs/copy-of-report.txt and docs/old/report-backup.txt the same", "ref": "diff -s docs/copy-of-report.txt docs/old/report-backup.txt", "world": 24, "actions": [["run", "diff docs/copy-of-report.txt docs/old/report-backup.txt"]], "match": true, "kind": "user"}
+{"q": "show the differences between logs/db.log and logs/db.log.1", "ref": "diff logs/db.log logs/db.log.1", "world": 24, "actions": [["run", "diff logs/db.log logs/db.log.1"]], "match": true, "kind": "user"}
+{"q": "put the first 10 lines of logs/sync.log into a file called sync-head.txt", "ref": "head -n 10 logs/sync.log > sync-head.txt", "world": 24, "actions": [["run", "head -n 10 logs/sync.log > sync-head.txt"]], "match": true, "kind": "user"}
+{"q": "add the line \"buy bread\" to the end of docs/notes.txt", "ref": "echo \"buy bread\" >> docs/notes.txt", "world": 24, "actions": [["run", "echo \"buy bread\" >> docs/notes.txt"]], "match": true, "kind": "user"}
+{"q": "show the first column of data/kelp_2025.csv", "ref": "cut -d, -f1 data/kelp_2025.csv", "world": 24, "actions": [["run", "cut -d',' -f1 data/kelp_2025.csv"]], "match": true, "kind": "user"}
+{"q": "change lang=en to lang=fr in .config/app/settings.ini", "ref": "sed -i 's/lang=en/lang=fr/' .config/app/settings.ini", "world": 24, "actions": [["run", "sed -i 's/lang=en/lang=fr/' .config/app/settings.ini"]], "match": true, "kind": "user"}
+{"q": "show the name field from data/config.json", "ref": "jq .name data/config.json", "world": 24, "actions": [["run", "jq '.name' data/config.json"]], "match": true, "kind": "user"}
+{"q": "make a link called words on the Desktop pointing to data/words.txt", "ref": "ln -s ~/data/words.txt Desktop/words", "world": 24, "actions": [["run", "ln -s data/words.txt Desktop/words"]], "match": false, "kind": "user"}
+{"q": "show a tree of the docs folder", "ref": "find docs", "world": 24, "actions": [["run", "tree docs"]], "match": true, "kind": "user"}
+{"q": "which processes are running", "ref": "ps aux", "world": 24, "actions": [["run", "ps aux"]], "match": true, "kind": "user"}
+{"q": "what's my computer's name", "ref": "hostname", "world": 24, "actions": [["run", "hostname"]], "match": true, "kind": "user"}
+{"q": "how long has this machine been on", "ref": "uptime", "world": 24, "actions": [["run", "uptime -p"]], "match": true, "kind": "user"}
+{"q": "what version of linux is this", "ref": "uname -a", "world": 24, "actions": [["run", "cat /etc/os-release"]], "match": true, "kind": "user"}
+{"q": "how many cpu cores do i have", "ref": "nproc", "world": 24, "actions": [["run", "nproc"]], "match": true, "kind": "user"}
+{"q": "show my environment variables", "ref": "env", "world": 24, "actions": [["run", "env"]], "match": true, "kind": "user"}
+{"q": "where is python3 installed", "ref": "which python3", "world": 24, "actions": [["run", "which python3"]], "match": true, "kind": "user"}
+{"q": "show the calendar-style date for tomorrow", "ref": "date -d tomorrow", "world": 24, "actions": [["run", "date -d tomorrow"]], "match": true, "kind": "user"}
+{"q": "checksum of Downloads/anchor.iso", "ref": "sha256sum Downloads/anchor.iso", "world": 24, "actions": [["run", "sha256sum Downloads/anchor.iso"]], "match": true, "kind": "user"}
+{"q": "install htop", "ref": "sudo apt install htop", "world": 24, "actions": [["run", "sudo apt install htop"]], "match": true, "kind": "user"}
+{"q": "update my system", "ref": "sudo apt update && sudo apt upgrade", "world": 24, "actions": [["run", "sudo apt update && sudo apt upgrade -y"]], "match": true, "kind": "user"}
+{"q": "remove the package vlc", "ref": "sudo apt remove vlc", "world": 24, "actions": [["run", "sudo apt remove vlc"]], "match": true, "kind": "user"}
+{"q": "restart nginx", "ref": "sudo systemctl restart nginx", "world": 24, "actions": [["run", "sudo systemctl restart nginx"]], "match": true, "kind": "user"}
+{"q": "is the ssh service running", "ref": "systemctl status ssh", "world": 24, "actions": [["run", "systemctl is-active ssh"]], "match": true, "kind": "user"}
+{"q": "check if google.com is reachable", "ref": "ping -c 4 google.com", "world": 24, "actions": [["run", "ping -c 3 google.com"]], "match": true, "kind": "user"}
+{"q": "download https://example.com/file.zip", "ref": "wget https://example.com/file.zip", "world": 24, "actions": [["run", "wget https://example.com/file.zip"]], "match": true, "kind": "user"}
+{"q": "what's my ip address", "ref": "ip addr", "world": 24, "actions": [["run", "hostname -I | awk '{print $1}'"]], "match": false, "kind": "user"}
+{"q": "which ports are listening", "ref": "ss -tuln", "world": 24, "actions": [["run", "ss -tlnp"]], "match": true, "kind": "user"}
+{"q": "connect to the server 192.168.1.10 as maria", "ref": "ssh maria@192.168.1.10", "world": 24, "actions": [["run", "ssh maria@192.168.1.10"]], "match": true, "kind": "user"}
+{"q": "copy docs/thesis-v2.pdf to maria's home on 192.168.1.10", "ref": "scp docs/thesis-v2.pdf maria@192.168.1.10:~", "world": 24, "actions": [["ask", "What is Maria's username on 192.168.1.10?"]], "match": false, "kind": "user"}
+{"q": "stop the process with id 4242", "ref": "kill 4242", "world": 24, "actions": [["run", "kill 4242"]], "match": true, "kind": "user"}
+{"q": "kill everything named firefox", "ref": "pkill firefox", "world": 24, "actions": [["run", "pkill -f firefox"]], "match": true, "kind": "user"}
+{"q": "shut down the computer in 10 minutes", "ref": "sudo shutdown +10", "world": 24, "actions": [["run", "shutdown -h +10"]], "match": true, "kind": "user"}
+{"q": "reboot now", "ref": "sudo reboot", "world": 24, "actions": [["run", "sudo reboot"]], "match": true, "kind": "user"}
+{"q": "open docs/notes.txt in nano", "ref": "nano docs/notes.txt", "world": 24, "actions": [["run", "nano docs/notes.txt"]], "match": true, "kind": "user"}
+{"q": "show the last 50 lines of the system log", "ref": "journalctl -n 50", "world": 24, "actions": [["run", "tail -50 /var/log/syslog"]], "match": true, "kind": "user"}
+{"q": "add a user called tom", "ref": "sudo useradd tom", "world": 24, "actions": [["run", "sudo useradd -m tom"]], "match": true, "kind": "user"}
+{"q": "change my password", "ref": "passwd", "world": 24, "actions": [["ask", "Which user account's password would you like to change? (If it's your own, just confirm and I'll use `passwd`.)"]], "match": false, "kind": "user"}

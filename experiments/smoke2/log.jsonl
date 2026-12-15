@@ -1,0 +1,6 @@
+{"step": 250, "loss": 5.3806455078125, "lr_scale": 0.8333, "padded_tok_per_s": 19740, "elapsed": 102.9}
+{"step": 500, "loss": 2.471231201171875, "lr_scale": 0.937, "padded_tok_per_s": 19112, "elapsed": 209.1}
+{"step": 750, "loss": 1.8467183837890624, "lr_scale": 0.7079, "padded_tok_per_s": 19021, "elapsed": 315.8}
+{"step": 1000, "loss": 1.4828782958984374, "lr_scale": 0.4033, "padded_tok_per_s": 18289, "elapsed": 426.8}
+{"step": 1250, "loss": 1.2413760986328124, "lr_scale": 0.1489, "padded_tok_per_s": 18923, "elapsed": 534.1}
+{"step": 1500, "loss": 1.143533447265625, "lr_scale": 0.05, "padded_tok_per_s": 19525, "elapsed": 638.1, "dev_loss": 1.085739372659196}

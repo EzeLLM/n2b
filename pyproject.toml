@@ -1,0 +1,16 @@
+[project]
+name = "n2b"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "openai>=3.68.0",
+    "pytest>=9.2.0",
+    "tiktoken>=0.14.0",
+    "torch>=2.15.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

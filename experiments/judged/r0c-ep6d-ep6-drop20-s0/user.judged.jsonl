@@ -1,0 +1,15 @@
+{"id": "46", "out": {"ok": true}, "tok": 6}
+{"id": "10", "out": {"ok": true}, "tok": 6}
+{"id": "62", "out": {"ok": true}, "tok": 6}
+{"id": "74", "out": {"ok": false, "why": "Missing 'sudo apt update' to refresh package lists before upgrading"}, "tok": 23}
+{"id": "47", "out": {"ok": false, "why": "cat displays file contents, not permissions; does not answer who can read the file"}, "tok": 27}
+{"id": "59", "out": {"ok": false, "why": "awk splits on whitespace, not commas; prints whole lines instead of the first CSV column"}, "tok": 28}
+{"id": "71", "out": {"ok": false, "why": "Shows today's date, not tomorrow's. Missing the '-d tomorrow' argument."}, "tok": 28}
+{"id": "43", "out": {"ok": false, "why": "The command lists each unique word with its count instead of outputting the total number of different words."}, "tok": 31}
+{"id": "57", "out": {"ok": false, "why": "Output file placed in logs/ instead of home directory; user asked for sync-head.txt in current directory"}, "tok": 31}
+{"id": "15", "out": {"ok": false, "why": "Created file in wrong location (Documents/ subdirectory doesn't exist); command failed with exit code 1"}, "tok": 32}
+{"id": "35", "out": {"ok": false, "why": "Searched for 'password' instead of 'passport' — wrong search term, so it misses the intended files."}, "tok": 35}
+{"id": "60", "out": {"ok": false, "why": "Malformed sed command with unterminated 's' command; it failed with exit code 1 and changed nothing."}, "tok": 34}
+{"id": "90", "out": {"ok": false, "why": "Extra 'tom' argument is interpreted as a group name, creating a group 'tom' in addition to the user — unintended side effect."}, "tok": 39}
+{"id": "11", "out": {"ok": false, "why": "Output includes the directory total (456 Downloads) instead of 3 files, and only shows 2 actual files; also reports disk usage (blocks) rather than file sizes."}, "tok": 48}
+{"id": "38", "out": {"ok": false, "why": "whereis only searches standard system paths, not the current directory tree. It printed an incomplete result (just 'config.json:' with no path) and would fail to find config.json files in non-standard locations like the user's home folder."}, "tok": 59}

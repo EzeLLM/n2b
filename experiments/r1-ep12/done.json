@@ -1,0 +1,1 @@
+{"name": "r1-ep12", "final_dev_loss": {"ep12-d20-s0": 0.1825}, "best_dev_loss": {"ep12-d20-s0": 0.1587}, "best_step": {"ep12-d20-s0": 24000}, "steps": 48876, "seconds": 2600.8}

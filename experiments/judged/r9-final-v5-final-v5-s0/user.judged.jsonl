@@ -1,0 +1,9 @@
+{"id": "62", "out": {"ok": true}, "tok": 6}
+{"id": "75", "out": {"ok": true}, "tok": 6}
+{"id": "44", "out": {"ok": false, "why": "Prints all numbers sorted, not just the biggest one"}, "tok": 22}
+{"id": "71", "out": {"ok": false, "why": "Shows today's date/time, not tomorrow's date"}, "tok": 21}
+{"id": "74", "out": {"ok": false, "why": "Missing 'apt update' to refresh the package index before upgrading"}, "tok": 23}
+{"id": "41", "out": {"ok": false, "why": "Missing -n flag; sorted lexicographically not numerically (e.g., 102 before 17)"}, "tok": 36}
+{"id": "60", "out": {"ok": false, "why": "tr is wrong tool (character-by-character translation, not string replacement); it mangled the file content and did not make the requested change"}, "tok": 38}
+{"id": "38", "out": {"ok": false, "why": "The command assumes the file exists at a hardcoded path and only prints the directory name, rather than searching for config.json. It did not find the file or confirm its location."}, "tok": 46}
+{"id": "33", "out": {"ok": false, "why": "grep -o 'error' is case-sensitive and matches only lowercase 'error', while the log likely contains 'ERROR' (uppercase). The known correct command uses 'ERROR'. The assistant's command returned 0, which is likely wrong."}, "tok": 59}

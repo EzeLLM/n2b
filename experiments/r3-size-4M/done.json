@@ -1,0 +1,1 @@
+{"name": "r3-size-4M", "final_dev_loss": {"u6x192-s0": 0.2069}, "best_dev_loss": {"u6x192-s0": 0.1974}, "best_step": {"u6x192-s0": 20000}, "steps": 24438, "seconds": 383.9}

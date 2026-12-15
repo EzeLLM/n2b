@@ -1,0 +1,69 @@
+{"id": "user2-9868613572", "out": {"command": "sudo systemctl restart bluetooth"}, "tok": 10}
+{"id": "user2-4661975730", "out": {"command": "free -h"}, "tok": 9}
+{"id": "user2-5607392878", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "user2-2388975550", "out": {"command": ""}, "tok": 6}
+{"id": "user2-4826039568", "out": {"command": "sudo apt install vlc"}, "tok": 11}
+{"id": "user2-4700304160", "out": {"command": "who"}, "tok": 7}
+{"id": "user2-1113400820", "out": {"command": "hostname -I"}, "tok": 9}
+{"id": "user2-8122087225", "out": {"command": "history"}, "tok": 7}
+{"id": "user2-4452166715", "out": {"command": "ping -c 3 example.com"}, "tok": 13}
+{"id": "user2-2389607811", "out": {"command": "ssh sam@backup.local"}, "tok": 11}
+{"id": "user2-8116339853", "out": {"command": "scp ThievesPivoted.pdf sam@backup.local:~/"}, "tok": 19}
+{"id": "user2-3237361070", "out": {"command": "touch docs/shopping.txt"}, "tok": 11}
+{"id": "user2-8561496569", "out": {"command": "echo eggs >> docs/legatee.txt"}, "tok": 14}
+{"id": "user2-313594109", "out": {"command": "du -sh */"}, "tok": 10}
+{"id": "user2-6470635203", "out": {"command": "truncate -s 0 dev/ignored-new.TXT"}, "tok": 16}
+{"id": "user2-125794370", "out": {"command": "find . -type f -iname '*.jpg' | wc -l"}, "tok": 20}
+{"id": "user2-3011738449", "out": {"command": "zip -r dev.zip dev && rm -rf dev"}, "tok": 17}
+{"id": "user2-1152304936", "out": {"command": "cd books/foods-2026"}, "tok": 15}
+{"id": "user2-4675342904", "out": {"command": "df -h ."}, "tok": 10}
+{"id": "user2-5231106403", "out": {"command": "ls Downloads/"}, "tok": 9}
+{"id": "user2-7152542288", "out": {"command": "diff \"Destruct Undoes/beat.c\" \"dev/digits/systems.c\""}, "tok": 24}
+{"id": "user2-7703824159", "out": {"command": "wc -w \"Supplies heart.md\""}, "tok": 15}
+{"id": "user2-5065559554", "out": {"command": "mkdir -p docs/jan docs/feb docs/mar"}, "tok": 18}
+{"id": "user2-9518722728", "out": {"command": "wc -l docs/legatee.txt"}, "tok": 14}
+{"id": "user2-1590129404", "out": {"command": "cat docs/legatee.txt"}, "tok": 12}
+{"id": "user2-381068891", "out": {"command": "mkdir docs/taxes"}, "tok": 10}
+{"id": "user2-2017470183", "out": {"command": "unzip Downloads/stilts-donating/fuddle-heavens.zip -d Downloads/stilts-donating/"}, "tok": 31}
+{"id": "user2-7043666615", "out": {"command": "cat Downloads/crook-2023.md"}, "tok": 17}
+{"id": "user2-3332894577", "out": {"command": "rm Downloads/woodiest.old"}, "tok": 12}
+{"id": "user2-7654773173", "out": {"command": ""}, "tok": 6}
+{"id": "user2-5667401086", "out": {"command": "mv Downloads/forming.docx docs/"}, "tok": 14}
+{"id": "user2-6072395472", "out": {"command": "diff docs/saunaed_printed.log docs/saunaed_printed.log.1"}, "tok": 25}
+{"id": "user2-6009316023", "out": {"command": "mv docs/harelip-v4.pdf docs/manual.pdf"}, "tok": 17}
+{"id": "user2-1803176011", "out": {"command": "mkdir trip && cp Downloads/neonates.pdf trip/"}, "tok": 17}
+{"id": "user2-8579557640", "out": {"command": "zip -r docs-backup.zip docs/"}, "tok": 15}
+{"id": "user2-6603075468", "out": {"command": "du -sh books/"}, "tok": 11}
+{"id": "user2-9454322080", "out": {"command": "tar -czf logs.tar.gz server-logs/"}, "tok": 17}
+{"id": "user2-9945446402", "out": {"command": "find . -name '*.pdf'"}, "tok": 13}
+{"id": "user2-9856719732", "out": {"command": "ls -lS docs/ | head -2"}, "tok": 16}
+{"id": "user2-3392013121", "out": {"command": "unzip Downloads/2021-08-future.zip -d future"}, "tok": 23}
+{"id": "user2-9120644060", "out": {"command": "unzip -l \"Destruct Undoes/shorter54.zip\""}, "tok": 22}
+{"id": "user2-1160499847", "out": {"command": "head -3 dev/bind_exposed.csv"}, "tok": 14}
+{"id": "user2-5575894897", "out": {"command": "ls -d */"}, "tok": 10}
+{"id": "user2-2609780226", "out": {"command": "ls -a"}, "tok": 9}
+{"id": "user2-2834356431", "out": {"command": "grep -r 'ERROR' server-logs/"}, "tok": 16}
+{"id": "user2-6908694669", "out": {"command": "grep -c 'ERROR' server-logs/anxiety-skimpy.log"}, "tok": 21}
+{"id": "user2-1049741855", "out": {"command": "find Downloads -type f | wc -l"}, "tok": 15}
+{"id": "user2-1375789287", "out": {"command": "sort -o docs/legatee.txt docs/legatee.txt"}, "tok": 19}
+{"id": "user2-7545236134", "out": {"command": "cd dev/digits && git log"}, "tok": 13}
+{"id": "user2-3803233359", "out": {"command": "cut -d',' -f2 dev/bind_exposed.csv"}, "tok": 18}
+{"id": "user2-2615107732", "out": {"command": "tail -n 15 server-logs/pedagogy-2024.log"}, "tok": 25}
+{"id": "user2-3229690663", "out": {"command": "git -C dev/digits diff"}, "tok": 13}
+{"id": "user2-3119584789", "out": {"command": "cp -r books books-old"}, "tok": 12}
+{"id": "user2-8299429002", "out": {"command": "chmod +x dev/proofs-final.sh"}, "tok": 15}
+{"id": "user2-7275766145", "out": {"command": "git -C dev/optimal-caveats branch --show-current"}, "tok": 19}
+{"id": "user2-5499187878", "out": {"command": "rm \"books/Douses labs.txt\""}, "tok": 14}
+{"id": "user2-405194726", "out": {"command": "hostname"}, "tok": 7}
+{"id": "user2-9091922059", "out": {"command": "find docs -type f -mtime -7"}, "tok": 15}
+{"id": "user2-169783875", "out": {"command": "ls -R Downloads > downloads.txt"}, "tok": 13}
+{"id": "user2-7551926038", "out": {"command": "rm -rf books/foods-2026/pocketed"}, "tok": 20}
+{"id": "user2-4750790016", "out": {"command": "ls -S server-logs/fuzzy/ | head -3"}, "tok": 19}
+{"id": "user2-1325022376", "out": {"command": "grep -rn CRITICAL server-logs/"}, "tok": 15}
+{"id": "user2-5354813699", "out": {"command": "sed -i 's/INFO/NOTE/g' docs/appear-draft.log"}, "tok": 22}
+{"id": "user2-2878152343", "out": {"command": "du -ah ~ | sort -rh | head -20"}, "tok": 19}
+{"id": "user2-7534895095", "out": {"command": "mkdir blabla && git init blabla"}, "tok": 16}
+{"id": "user2-4806144714", "out": {"command": "tr '[:lower:]' '[:upper:]' < dev/bind_exposed.csv > upper.csv"}, "tok": 26}
+{"id": "user2-7127048668", "out": {"command": "cd dev/digits && git add -A && git commit -m \"update readme\""}, "tok": 24}
+{"id": "user2-7445510318", "out": {"command": "cat server-logs/anxiety-skimpy.log server-logs/pedagogy-2024.log > server-logs/all.log"}, "tok": 35}
+{"id": "user2-6252442515", "out": {"ask": "I can't tell the current time from a directory listing — would you like me to run the `date` command to show the system clock?"}, "tok": 35}

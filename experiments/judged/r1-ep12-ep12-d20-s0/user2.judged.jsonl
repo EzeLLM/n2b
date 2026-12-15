@@ -1,0 +1,8 @@
+{"id": "15", "out": {"ok": true}, "tok": 6}
+{"id": "44", "out": {"ok": true}, "tok": 6}
+{"id": "38", "out": {"ok": false, "why": "Missing -i flag; file was not modified, only printed to stdout"}, "tok": 25}
+{"id": "23", "out": {"ok": false, "why": "awk defaults to whitespace delimiter, not comma; prints wrong column for CSV data"}, "tok": 26}
+{"id": "64", "out": {"ok": false, "why": "Uses -l flag so only filenames are shown, not the matching lines; also breaks on filenames with spaces"}, "tok": 32}
+{"id": "17", "out": {"ok": false, "why": "The command uses a nonsensical path and doesn't actually search the filesystem for yummy.conf. It printed an empty result, failing to locate the file."}, "tok": 42}
+{"id": "32", "out": {"ok": false, "why": "Deleted the wrong file (DSC49187.jpg instead of the empty 'Douses labs.txt') and attempted a destructive rm on /dev/null"}, "tok": 43}
+{"id": "56", "out": {"ok": false, "why": "Files were extracted to the home directory (~/) instead of the stilts-donating folder. The user asked to extract 'right where it is' (in Downloads/stilts-donating), but the assistant's command lacked the -d flag to specify the destination directory."}, "tok": 67}

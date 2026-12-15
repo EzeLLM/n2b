@@ -1,0 +1,1 @@
+{"name": "r9-final-v4", "final_dev_loss": {"final-v4-s0": 0.2045}, "best_dev_loss": {"final-v4-s0": 0.1473}, "best_step": {"final-v4-s0": 28000}, "steps": 101640, "seconds": 5396.8}

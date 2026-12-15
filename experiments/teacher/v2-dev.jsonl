@@ -1,0 +1,1000 @@
+{"id": "94fdf8f6e119e44f-5:78569305", "out": {"command": "man cp && which cp"}, "tok": 11}
+{"id": "3cfe1c2e8a7d3df3-5:23343252", "out": {"command": "ps aux --sort=-%mem"}, "tok": 13}
+{"id": "52147f93defee0b2-2:25556692", "out": {"command": "which -a python3"}, "tok": 11}
+{"id": "366762f2a62cfe02-1:73570268", "out": {"command": "xxd Downloads/canyon.iso > canyon-hex.txt"}, "tok": 17}
+{"id": "6160cef0f6780afe-1:88618735", "out": {"command": "date +%Z"}, "tok": 9}
+{"id": "f043c6540fa1c2b5-0:82016080", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "3b0af60520e37258-3:38456853", "out": {"command": "wc -c projects/notes-cli/src/saffron.py"}, "tok": 18}
+{"id": "b36a131f3a88d134-3:75247028", "out": {"command": "cut -d: -f1 data/config.json | grep -v '^$'"}, "tok": 23}
+{"id": "dba85e56961dc2b7-4:28746763", "out": {"command": "date -d @1700000000"}, "tok": 20}
+{"id": "a228b51ac0b62b52-4:95269951", "out": {"command": "sort -u data/words.txt"}, "tok": 13}
+{"id": "d1f4c6eb498cc0fe-0:10750757", "out": {"command": "find . -type d"}, "tok": 11}
+{"id": "f3d1e21e80d9b71f-1:54362620", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "bc3feb014c6e1ad9-1:16580455", "out": {"command": "find logs/ -maxdepth 1 -name '*.log'"}, "tok": 19}
+{"id": "29f7cc6f848e8204-4:60150349", "out": {"command": "git -C projects/notes-cli stash list"}, "tok": 15}
+{"id": "ce70417de3828df5-1:4173925", "out": {"command": "df -h ~/Downloads"}, "tok": 11}
+{"id": "2296e424e4900f27-1:90278019", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "b25eb7e0ac9121c5-0:73973414", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "06209101f1dab4b9-2:56454887", "out": {"command": "arr=(1 4 6 9 11 17 22)"}, "tok": 25}
+{"id": "b517a9dea3217bbf-1:35233979", "out": {"command": "cat -A data/config.json"}, "tok": 12}
+{"id": "ea7b09edd319be53-3:68348690", "out": {"command": "ps -u operator -o pid,ppid,stat,start,time,tty,cmd"}, "tok": 24}
+{"id": "0bf196a4c9c5eb15-4:39538701", "out": {"command": "rsync -a --fsync data/ empty-folder/"}, "tok": 18}
+{"id": "fb862969acbcc3c3-0:15027909", "out": {"command": "find Documents data -name '*.tmp' -type f -delete"}, "tok": 19}
+{"id": "b6943dfc31ea8616-5:46024353", "out": {"command": "tmux list-sessions | grep 'admin'"}, "tok": 16}
+{"id": "9088da3037c5aad9-3:40352804", "out": {"ask": "What would you like me to do with Documents/personal — list its contents, change into it, or something else?"}, "tok": 30}
+{"id": "2ede0bffc8e2c5fc-2:27212865", "out": {"command": "git -C projects/api-server log -1 --format=%s"}, "tok": 19}
+{"id": "b5c52a54450e7bff-2:88662982", "out": {"command": "tail -n +200 /var/log/syslog"}, "tok": 18}
+{"id": "1e9b67c8f783eb06-4:78385655", "out": {"command": "watch -c -n 5 'tail -n 50 logs/app.log | ccze -A'"}, "tok": 29}
+{"id": "b3a60e09dd37e3be-1:14425009", "out": {"command": "read -r -e -p 'Please Enter a Message: ' message"}, "tok": 21}
+{"id": "969e0c34f30a0cfc-1:37494748", "out": {"command": "cd projects/notes-cli && git add README.md"}, "tok": 16}
+{"id": "e9597ef8723e81e7-1:3572311", "out": {"command": "mkdir -p logs/archive && mv logs/old/deploy-2025.log logs/old/worker-2025.log logs/archive/"}, "tok": 38}
+{"id": "cff70a9dc57ea797-4:17180575", "out": {"command": "tar -czf logs-backup.tar.gz logs/ && mv logs-backup.tar.gz Documents/ && du -h Documents/logs-backup.tar.gz"}, "tok": 36}
+{"id": "1365d4d1c429cbd8-3:88147374", "out": {"command": "head -c 50 Downloads/dataset.zip"}, "tok": 16}
+{"id": "4c8e15c16c2afe34-1:93492867", "out": {"command": "man zip; man unzip; man zipinfo"}, "tok": 15}
+{"id": "95c74021b915942a-3:51494433", "out": {"command": "cat -n data/config.json"}, "tok": 12}
+{"id": "0e87b2634ee7569c-0:59852449", "out": {"command": "dirname Documents/notes.txt"}, "tok": 11}
+{"id": "50c30be66b1d88ec-0:88895290", "out": {"command": "ssh maria@192.168.50.20 -p 2222"}, "tok": 29}
+{"id": "3d5e204bdb3509dd-5:3868657", "out": {"command": "cp --parents bin/backup.sh projects/notes-cli/build/"}, "tok": 19}
+{"id": "5daccad0b9bc412c-5:41461407", "out": {"command": "find ~ -maxdepth 1 -size +1k -exec ls -lh {} +"}, "tok": 25}
+{"id": "f172d2eedae9e6f9-0:21041831", "out": {"command": "read -p \"This will be sent to stderr\" -t 0.1 line"}, "tok": 24}
+{"id": "6507832cec6226d3-0:48904021", "out": {"command": "sort -u data/words.txt"}, "tok": 13}
+{"id": "c72e709aa31ec54f-0:98455254", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "fa995faa0ca83357-4:46341664", "out": {"command": "mkdir -p portfolio/{src,docs,tests,scripts}"}, "tok": 19}
+{"id": "5529458f9363c3bc-1:78604812", "out": {"command": "dirname logs/backup.log logs/deploy.log logs/mail.log"}, "tok": 18}
+{"id": "0c3eb4a0946d6808-1:29901660", "out": {"command": "(crontab -l 2>/dev/null; echo '0 6 * * * /usr/local/bin/backup.sh /home/maria') | crontab -"}, "tok": 42}
+{"id": "976b0210ba170916-1:69148105", "out": {"command": "tar -cvf - Documents | split -b 500m - output_prefix"}, "tok": 24}
+{"id": "69bb39687318d561-0:1342291", "out": {"command": "printf '%d\\n' {1..10} > data/numbers.txt"}, "tok": 23}
+{"id": "966edcd5bfd6f2bf-1:15188099", "out": {"command": "diff -r projects/notes-cli/src projects/notes-cli/tests"}, "tok": 19}
+{"id": "eecf79120a4dabfe-1:23540375", "out": {"command": "sha256sum Documents/copy-of-report.txt Documents/old/report-backup.txt Documents/notes.txt > Documents/docx-checksums.sha256"}, "tok": 39}
+{"id": "4a09754b6e4b3880-1:87819959", "out": {"command": "df data/config.json"}, "tok": 10}
+{"id": "d1d768973cf57e0b-4:40954087", "out": {"command": "date -d @1700000000"}, "tok": 20}
+{"id": "95c74021b915942a-1:10176917", "out": {"command": "host 8.8.8.8"}, "tok": 15}
+{"id": "32ffc7c83b0a1292-2:32658485", "out": {"command": "cp logs/*.log logs/old/"}, "tok": 14}
+{"id": "a3cd748c4dfbd2e0-2:79698585", "out": {"command": "echo -e 'SecureP@ss2024\\nSecureP@ss2024' | sudo passwd deploy"}, "tok": 33}
+{"id": "cf06159bf4e536a6-5:4397974", "out": {"command": "iostat"}, "tok": 8}
+{"id": "4ceed6ffa13007a7-1:64042709", "out": {"command": "mkdir archive-data && cp data/*.bak archive-data/ && dirname data/river.bak"}, "tok": 24}
+{"id": "fd6c4799648000ce-1:13374803", "out": {"command": "cd projects/thesis-code && git rebase -i HEAD~4"}, "tok": 20}
+{"id": "4755e756d48c9b72-1:4176892", "out": {"command": "xxd -l 16 Downloads/anchor.iso"}, "tok": 17}
+{"id": "eab1b02b0da08321-2:99009193", "out": {"command": "which ls"}, "tok": 8}
+{"id": "0051245d1c127952-2:91860419", "out": {"command": "basename Pictures/concert-2026"}, "tok": 15}
+{"id": "43a1d37383940804-1:54825317", "out": {"command": "awk 'NR>1 && $0==prev {count++} {prev=$0} END {print count+0}' data/config.json"}, "tok": 35}
+{"id": "bd059d205de00cf8-3:95679935", "out": {"command": "base64 -b 40 projects/notes-cli/src/orchid.js"}, "tok": 23}
+{"id": "b3a60e09dd37e3be-4:32951999", "out": {"command": "ping -c 1 -W 1 192.168.1.1"}, "tok": 27}
+{"id": "03684809a38d000b-4:2396159", "out": {"command": "find ~/ -type d -name '*old*'"}, "tok": 16}
+{"id": "5f1305a5a86ca8bc-2:94471588", "out": {"command": "cp Documents/notes.txt Documents/notes-backup.txt && cat Documents/notes-backup.txt"}, "tok": 25}
+{"id": "679cc094db3d02dc-3:49382313", "out": {"command": "ls -lh Downloads/video-summit.mp4 && cd logs && ls -la"}, "tok": 22}
+{"id": "537ddc37a00322f5-4:62150333", "out": {"command": "python3 -c \"import json; f='data/config.json'; d=json.load(open(f)); d.pop('debug',None); json.dump(d,open(f,'w'),indent=2)\" && cat data/config.json"}, "tok": 52}
+{"id": "bad2ce3298500836-3:83246998", "out": {"command": "ss -tuln"}, "tok": 10}
+{"id": "35069af7ec3cbc67-0:98971818", "out": {"command": "rsync -av --partial --include='*/' --include='*.txt' --exclude='*' ./ docs/backup/"}, "tok": 32}
+{"id": "d0432d3521858051-1:62757227", "out": {"command": "sed -i 's/DEBUG//g' logs/*.log && echo done"}, "tok": 22}
+{"id": "eff0e9b76a3f1897-4:20571361", "out": {"command": "date -d @1700000000"}, "tok": 20}
+{"id": "f8dfcafbd164c570-0:70295390", "out": {"command": "sort data/words.txt -o data/words.txt"}, "tok": 17}
+{"id": "0c99cd7c960df948-5:41144395", "out": {"command": "cat -A .config/app/settings.ini"}, "tok": 14}
+{"id": "7592fb9aabad53e8-12:81058333", "out": {"command": "awk -F: '$3 < 1000 {print $1}' /etc/passwd"}, "tok": 27}
+{"id": "76f336d0b9edaa07-4:23654500", "out": {"ask": "What is the username of the tutor account whose password you want to change?"}, "tok": 21}
+{"id": "ec30e8f242a4f357-1:42333113", "out": {"command": "git -C projects/api-server commit -am \"refactor modules\""}, "tok": 20}
+{"id": "e7043120de6ae589-5:74512043", "out": {"command": "gzip -< Downloads/dataset.zip > Downloads/dataset.zip.gz"}, "tok": 19}
+{"id": "5e0b9c6428b09e46-2:88380975", "out": {"command": "stat -c '%U %G' logs/mail.log"}, "tok": 17}
+{"id": "090fa8296529e2f6-3:82030981", "out": {"command": "find Documents/ -name '*.tmp' -type f -delete"}, "tok": 19}
+{"id": "073c3858163610b3-3:26847671:nf", "out": {"ask": "What copyright line would you like added to the top of wren.c? (e.g., \"// Copyright 2024 Your Name\")"}, "tok": 36}
+{"id": "a43945d50ba2a23c-4:48176416", "out": {"command": "grep -r 'denied' logs/"}, "tok": 15}
+{"id": "5bfe6995307b8983-3:12106769", "out": {"command": "sort -u data/words.txt"}, "tok": 13}
+{"id": "2733ae72c9a6eea1-4:83724554", "out": {"command": "type -a grep"}, "tok": 10}
+{"id": "8a290f3699a9b13d-3:66396658", "out": {"command": "mkdir -p empty-folder/{a,b,c}/{d1,d2,d3}/{x1,x2,x3}"}, "tok": 30}
+{"id": "55d2a445f16191fd-2:11783719", "out": {"command": "head -c 150 Downloads/video-summit.mp4"}, "tok": 19}
+{"id": "7716f3080397352e-5:76608165", "out": {"command": "file Photos/concert-2025/*"}, "tok": 16}
+{"id": "fd0ae8ad70bf907b-9:19062691", "out": {"ask": "I don't see a temp folder in your home directory. Which path should I use — /tmp, /var/tmp, or somewhere else?"}, "tok": 35}
+{"id": "09ee0d6812613eec-4:25891173", "out": {"command": "ls --help"}, "tok": 9}
+{"id": "679cc094db3d02dc-1:97295855", "out": {"command": "wc -l Documents/journal-2025.txt && cd Documents && ls"}, "tok": 23}
+{"id": "2fc47de9e6bd5e4f-1:78398127", "out": {"ask": "The directory `Photos/roadtrip-2025` already exists and contains files. Moving its contents into itself would be a no-op. Did you mean a different target directory, or did you want to move the files somewhere else?"}, "tok": 55}
+{"id": "8094b0243f76d3c3-2:60788887", "out": {"command": "ip -4 addr show eth0 | grep -oP 'inet \\K[0-9.]+'"}, "tok": 28}
+{"id": "88d18f743b660e92-3:16364537", "out": {"command": "echo $(( $(nproc) - 2 ))"}, "tok": 17}
+{"id": "9088da3037c5aad9-3:6469395", "out": {"command": "cd Documents/personal && pwd -P"}, "tok": 14}
+{"id": "a03b2fec87216bdc-3:65191882", "out": {"command": "mkdir -p archive-photos && mv Photos/skiing-2024 archive-photos/"}, "tok": 27}
+{"id": "4a2c72a0fc651502-5:8632639", "out": {"command": "nice -n 5 sort data/words.txt | uniq -c | sort -rn"}, "tok": 24}
+{"id": "16c1017f65b841fa-1:48448411", "out": {"command": "cd data && git init -b main"}, "tok": 14}
+{"id": "758af65834edcac4-3:98129048", "out": {"command": "tree -h --du ~/Documents"}, "tok": 13}
+{"id": "91ffa9c13e28f68b-1:11486544", "out": {"command": "touch empty-folder/meeting-{01..07}.log"}, "tok": 19}
+{"id": "3d8d3df0b40a4219-0:58424545", "out": {"command": "df --output=pcent ~ | tail -1 | tr -d ' %'"}, "tok": 23}
+{"id": "7332f32ee8d8f75c-5:84967702", "out": {"command": "grep -v '13' data/numbers.txt"}, "tok": 17}
+{"id": "4ebb6e1435dbd167-1:6376346", "out": {"command": "sudo usermod -aG www-data,docker deploy"}, "tok": 17}
+{"id": "dc12491d6033cc64-5:52397190", "out": {"command": "cp -a projects/inventory/src empty-folder/src && sync empty-folder/src"}, "tok": 21}
+{"id": "8a3b548d38571d87-3:93296059", "out": {"command": "cd projects/blog && git merge --ff-only feature-comments"}, "tok": 17}
+{"id": "e0fb250b7141c71e-0:91835858", "out": {"command": "echo $((47 / 13))"}, "tok": 16}
+{"id": "3276f9a63f87a33c-0:44230394", "out": {"command": "mkdir -p export-garnet && tar -xzf Downloads/export-garnet.tar.gz -C export-garnet && find export-garnet -type f"}, "tok": 40}
+{"id": "91e18afb4a26d9ae-5:91688519", "out": {"command": "printf 'OK'"}, "tok": 10}
+{"id": "7efe677d479ecc72-4:30114924", "out": {"command": "wc -c data/breeze_q1.csv data/hazel_2025.csv data/readonly.csv | tail -1 | awk '{print $1}' > totals.txt && cat totals.txt"}, "tok": 46}
+{"id": "a608852a30b51b6a-2:39092603", "out": {"command": "xxd -cols 4 -c 1 data/numbers.txt"}, "tok": 20}
+{"id": "61188ed9c8db4cea-1:83995728", "out": {"command": "ls Documents > Documents/documents-listing.txt"}, "tok": 14}
+{"id": "e69ccb152e5574ff-3:45457586", "out": {"command": "env -i ls"}, "tok": 10}
+{"id": "71d827d586221a82-0:27550021", "out": {"command": "md5sum data/config.json"}, "tok": 12}
+{"id": "5aefa9275f5aec1d-3:90774027", "out": {"ask": "Which file or location should I check for sudo permissions? For example, should I look at /etc/sudoers, your user's group memberships, or a specific file in your home folder?"}, "tok": 45}
+{"id": "52a66c39de6a6ab9-3:40246580", "out": {"command": "gzip -1 -c data/words.txt > data/words-fast.gz"}, "tok": 21}
+{"id": "bde48fa6b6598b7d-1:35013197", "out": {"command": "make -B -C projects/inventory"}, "tok": 14}
+{"id": "4ceed6ffa13007a7-3:15868595", "out": {"command": "mkdir clean-docs && cp docs/*.txt clean-docs/ && realpath docs/notes.txt"}, "tok": 25}
+{"id": "7d95b9b7236654b5-4:11204831", "out": {"command": "find /opt/applications -maxdepth 2 -type d"}, "tok": 19}
+{"id": "92f9caa7f4899833-0:96605441", "out": {"command": "cut -d, -f1 data/nectar_q1.csv | sort | uniq -c | sort -rn | head -15"}, "tok": 35}
+{"id": "d3eddaaf045fdfac-6:33168210", "out": {"command": "tmp=$(mktemp -d) && mv Documents/indigo.tmp Documents/delta.bak \"$tmp\" && ls Documents/"}, "tok": 32}
+{"id": "ea851acdac6d12a3-1:83268166", "out": {"command": "ssh -L 8000:localhost:22 user@bridge"}, "tok": 22}
+{"id": "07e1b8f022f3b777-3:12512570", "out": {"command": "file Downloads/summit.iso"}, "tok": 12}
+{"id": "3a1f5a8c658c8ea8-1:55206756", "out": {"command": "find . -name '*echo*' -type f -exec cat {} + "}, "tok": 21}
+{"id": "461cd8feaa98194c-0:33063620", "out": {"command": "ls -l logs/app.log"}, "tok": 12}
+{"id": "6d8d9e99c64e970a-5:84532767", "out": {"command": "umask && umask 022"}, "tok": 15}
+{"id": "6d9718b4cd4b324d-0:46010086", "out": {"command": "sudo tail -n 50 -f /var/log/nginx/access.log"}, "tok": 21}
+{"id": "0f818d4eebde3ae5-5:55770084", "out": {"ask": "Which shell configuration file are these functions defined in (e.g., .bashrc, .bash_profile, .zshrc, or another file)? I need to know the file to remove them from."}, "tok": 47}
+{"id": "0d22264f002b5a10-2:93216030", "out": {"command": "cd Photos && zip -r hiking-2026.zip hiking-2026/ && rm -rf hiking-2026/"}, "tok": 37}
+{"id": "8c4594d2f9c013b6-4:41656372", "out": {"command": "sort data/words.txt | uniq -d"}, "tok": 15}
+{"id": "1a7cec6460ea471a-5:39886334", "out": {"command": "mkdir -p Photos/2025/{spring,summer,autumn,winter}/{raw,edited}"}, "tok": 29}
+{"id": "77ddf1fa4e1ac228-4:82946053", "out": {"command": "head -n 8 data/numbers.txt && realpath data/numbers.txt"}, "tok": 21}
+{"id": "306918611bf932d2-4:17484118", "out": {"command": "nproc"}, "tok": 8}
+{"id": "4d2e6c06a7fb5b8f-4:48964677", "out": {"command": "last -F -n 20"}, "tok": 14}
+{"id": "2b6c315865285221-4:76630795", "out": {"command": "sha256sum notes-link"}, "tok": 13}
+{"id": "209949e409d3c376-1:40132946", "out": {"command": "mkdir -p export-echo && tar -xzf Downloads/export-echo.tar.gz -C export-echo && ls export-echo"}, "tok": 33}
+{"id": "df7cd83ce33aeade-1:85669029", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "385cc309fb14e18a-2:75428265", "out": {"command": "tar -czf Downloads/picnic-2023-backup.tar.gz -C Photos picnic-2023"}, "tok": 32}
+{"id": "c4f410e072b1aea3-5:31973655", "out": {"command": "sort -t',' -k3 -n -r data/cloud_2025.csv"}, "tok": 25}
+{"id": "8ba2458240a55895-1:30656669", "out": {"command": "diff -y Documents/copy-of-report.txt Documents/old/report-backup.txt"}, "tok": 22}
+{"id": "f51bebb487e34713-4:91650097", "out": {"command": "rmdir empty-folder && zip -r old-docs.zip Documents/old"}, "tok": 21}
+{"id": "94d6241eb12f30b7-1:4289089", "out": {"command": "rm -v Documents/empty.txt projects/thesis-code/scratch.txt"}, "tok": 20}
+{"id": "0d54fba6263764c7-1:83938988", "out": {"command": "cp -rn Documents/work Documents/personal/"}, "tok": 15}
+{"id": "c64f774d44190729-2:23059249", "out": {"command": "ps aux --sort=-%mem"}, "tok": 13}
+{"id": "ff536783f526fdce-4:84449123", "out": {"command": "ps auxww"}, "tok": 9}
+{"id": "aad35e24c7266c60-2:98662265", "out": {"command": "gzip -9 -k Documents/ideas-2024.txt"}, "tok": 20}
+{"id": "2fc47de9e6bd5e4f-4:91339894", "out": {"command": "mkdir archive && mv Photos/hiking-2026 archive/ && ls -l archive/hiking-2026"}, "tok": 32}
+{"id": "d1052cb05a90b39b-4:49847630", "out": {"command": "ls docs > listing.txt"}, "tok": 11}
+{"id": "0f36f606a050b878-3:65947258", "out": {"command": "unset -f do_cleanup do_backup"}, "tok": 13}
+{"id": "661fa9012b831963-2:48972632", "out": {"command": "cd /"}, "tok": 8}
+{"id": "494be76d3dd0f5db-5:76789511", "out": {"command": "date -d @1473305798 >> Documents/notes.txt"}, "tok": 25}
+{"id": "cf83ed664c0c6c72-0:20970230", "out": {"command": "ping -c 4 8.8.8.8"}, "tok": 19}
+{"id": "4c8e15c16c2afe34-5:90790891", "out": {"command": "apropos '^df'"}, "tok": 12}
+{"id": "0e87b2634ee7569c-4:92553264", "out": {"command": "printf '%s\\0' \"Photos/screenshot 2026-11-03.png\" \"Photos/beach-2023/IMG_8107.JPG\" | xargs -0 dirname -z | xargs -0 -r echo"}, "tok": 63}
+{"id": "ae4b2d230dde88ad-3:64271318", "out": {"command": "sync"}, "tok": 7}
+{"id": "42a2d471c8f5f3d4-2:27728604", "out": {"command": "jq '. + {\"environment\": \"production\"}' data/config.json > data/config.json.tmp && mv data/config.json.tmp data/config.json"}, "tok": 34}
+{"id": "90241dca3308cdfe-2:18309874", "out": {"command": "sort -u data/words.txt > data/sorted-words.txt"}, "tok": 20}
+{"id": "3b0af60520e37258-3:17370019", "out": {"command": "stat --format=%s projects/notes-cli/src/saffron.py"}, "tok": 20}
+{"id": "0f2ca810dbc8e8d8-4:28705493", "out": {"command": "cp --parents .config/app/settings.ini empty-folder/"}, "tok": 17}
+{"id": "e09e254785f67f56-4:7067218", "out": {"command": "mkdir -m 750 Backups"}, "tok": 15}
+{"id": "3b07bbb4d84e384b-4:82740563", "out": {"command": "grep -oP '\\b\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\b' logs/mail.log"}, "tok": 48}
+{"id": "dec9850afc61ee82-4:88501614", "out": {"command": "wc -l logs/*.log"}, "tok": 12}
+{"id": "0efed29848e40935-3:49973664", "out": {"command": "md5sum data/config.json"}, "tok": 12}
+{"id": "68f2bd9ef530f486-0:73684982", "out": {"command": "mkdir -p ~/Desktop/webapp && cd ~/Desktop/webapp && git init && chmod g+w . && cp ~/projects/notes-cli/README.md ."}, "tok": 38}
+{"id": "109b8e151082b428-2:98999426", "out": {"command": "split -n l/4 data/nectar_q1.csv data/nectar-q1-split-"}, "tok": 27}
+{"id": "23cebfd2f90c4b47-2:96104755", "out": {"command": "file Downloads/dataset.zip"}, "tok": 11}
+{"id": "be44f44c35959236-0:70201204", "out": {"command": "date"}, "tok": 7}
+{"id": "e9db7d914dbd0bf1-4:1486851", "out": {"command": "date -d \"2025-06-15 10:30\" +%s -u"}, "tok": 31}
+{"id": "56917c58d0282c0e-3:71961616", "out": {"command": "ls Pictures/concert-2026/*.png"}, "tok": 17}
+{"id": "b8895434bce0e9a8-4:25506742", "out": {"command": "base64 Documents/notes.txt > Documents/notes.b64"}, "tok": 20}
+{"id": "65de31d155ce1219-2:92171953", "out": {"command": "cp -r /var/www/html ~/backups"}, "tok": 16}
+{"id": "8e75979f35608388-2:40589191", "out": {"command": "git -C projects/thesis-code checkout -b experiment"}, "tok": 17}
+{"id": "746f2f15831ccb01-4:60512993", "out": {"command": "wc -l logs/auth.log logs/nginx.log logs/backup.log > logs/line-count.txt && cat logs/line-count.txt"}, "tok": 32}
+{"id": "35b42b1ca51f0931-1:29054821", "out": {"command": "cd projects/notes-cli && git checkout -b hotfix-login"}, "tok": 19}
+{"id": "4cc144e7cef595b1-5:66029800", "out": {"command": "cd Documents && git init"}, "tok": 11}
+{"id": "4034ffcbcef65ecb-3:38336145", "out": {"ask": "What is the name of the mirror remote you'd like me to use (e.g., `mirror`, `origin-mirror`, etc.)?"}, "tok": 35}
+{"id": "461cd8feaa98194c-1:8180583", "out": {"command": "stat --format='%s %n' data/saffron_2026.csv"}, "tok": 24}
+{"id": "a6b2bec6b57331ad-3:28290528", "out": {"command": "ln data/numbers.txt data/numbers-backup.txt"}, "tok": 17}
+{"id": "59c7d6a64979f24c-3:21194104", "out": {"command": "mount -o uid=1000,gid=1000 /dev/sdc1 /mnt/usb"}, "tok": 31}
+{"id": "83ad7dd725bdbdd6-1:32671751", "out": {"command": "cd Photos && zip -r roadtrip-2025.zip roadtrip-2025/ && rm -rf roadtrip-2025/ && cd .."}, "tok": 43}
+{"id": "f98468d3615f8d6d-0:20814754", "out": {"command": "stat Documents/budget-2024.docx"}, "tok": 17}
+{"id": "f410953851634bfd-0:71074080", "out": {"command": "which python3"}, "tok": 9}
+{"id": "aa079fd60456fade-3:63201670", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && tail -n 15 logs/deploy.log.bak"}, "tok": 30}
+{"id": "758af65834edcac4-4:30013904", "out": {"command": "find /var/log/ -mindepth 1 -maxdepth 2 -type d"}, "tok": 24}
+{"id": "a8886866be8ee102-3:43111290", "out": {"command": "basename Downloads/installer-7.1.deb .deb"}, "tok": 17}
+{"id": "7a70ce8d1860decf-3:68226813", "out": {"command": "curl -v --resolve example.com:443:127.0.0.1 https://example.com"}, "tok": 31}
+{"id": "6120fbe005541ada-4:84801467", "out": {"command": "cd projects/notes-cli && git log -p README.md"}, "tok": 18}
+{"id": "4ed38ac87a8464be-5:17015849", "out": {"command": "cd bin && git init"}, "tok": 11}
+{"id": "fa676f0e35fde362-3:36148232", "out": {"command": "cat data/lantern_q1.csv data/tundra_q1.csv data/wren_q1.csv > data/combined.tmp && wc -l data/combined.tmp"}, "tok": 39}
+{"id": "4f2f61258e3c0542-3:83866990", "out": {"command": "ps aux --sort=-%mem | head -10"}, "tok": 18}
+{"id": "52a66c39de6a6ab9-5:29529320", "out": {"command": "tar -xzf Downloads/export-echo.tar.gz"}, "tok": 16}
+{"id": "fd0ae8ad70bf907b-11:30712550", "out": {"command": "date > /tmp/cache_flushed.flag"}, "tok": 14}
+{"id": "9607c5a762e3c9b8-3:40362801", "out": {"command": "unalias -a"}, "tok": 10}
+{"id": "3c82082fcd5b6b6d-1:51698796", "out": {"command": "id -u"}, "tok": 9}
+{"id": "ec27dddb181159ce-1:67299279", "out": {"command": "mkdir -p ~/extracted-data && unzip ~/Downloads/dataset.zip -d ~/extracted-data && sha256sum ~/Downloads/dataset.zip > ~/extracted-data/dataset.zip.sha256"}, "tok": 49}
+{"id": "ada7e2c0f4c04108-2:4276897", "out": {"command": "zstd -9e Documents/thesis-2025.txt"}, "tok": 20}
+{"id": "988b3a0e1bca68e2-1:68898700", "out": {"command": "sudo chown -R :laravel data"}, "tok": 15}
+{"id": "3984cc4653ed3163-5:6221269", "out": {"command": "sync"}, "tok": 7}
+{"id": "f410953851634bfd-1:31231378", "out": {"command": "which git"}, "tok": 8}
+{"id": "58ee57e2ecb5828b-2:89009468", "out": {"command": "cd ~/projects/thesis-code && git log -1 --name-only --pretty=format:"}, "tok": 24}
+{"id": "dd040066c5be4df1-5:88989002", "out": {"command": "file docs/secret-indigo.txt"}, "tok": 13}
+{"id": "9b3deafee8a5fca0-5:6041084", "out": {"command": "apropos ssh-copy-id"}, "tok": 12}
+{"id": "a0b25c247d10885b-0:86044047", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "74c4c183807833b9-1:46720657", "out": {"command": "unalias -a && sed -i '/^alias /d' ~/.bashrc"}, "tok": 23}
+{"id": "bd059d205de00cf8-2:57312585", "out": {"command": "base64 -w 0 .config/app/settings.ini"}, "tok": 18}
+{"id": "bfe8f4ba01ae525d-3:97957234", "out": {"command": "df -i"}, "tok": 9}
+{"id": "107142f27603052d-1:41747641", "out": {"command": "cd projects/inventory && git checkout -- ."}, "tok": 15}
+{"id": "eff0e9b76a3f1897-1:94671019", "out": {"command": "date"}, "tok": 7}
+{"id": "7c999d25b7a0313e-2:58576070", "out": {"command": "tar -czf logs.tar.gz logs/ && mv logs.tar.gz Documents/"}, "tok": 22}
+{"id": "1af4bfde780be469-0:11202073", "out": {"command": "unzip Downloads/slides.zip -d slides && ls slides && rm Downloads/slides.zip"}, "tok": 24}
+{"id": "f4ef14420e5805bf-4:87480778", "out": {"command": "mkdir -p slides-review && unzip -o Downloads/slides.zip -d slides-review && wc -l \"$(find slides-review -type f | head -1)\""}, "tok": 41}
+{"id": "d7ad0712d7bff78e-1:25698199", "out": {"command": "split -l 100000 -d -a 4 logs/cron.log part."}, "tok": 28}
+{"id": "e4c19540c5076a29-0:22011701", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "997d55d132db1118-4:39029692", "out": {"command": "nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice -n 10 && nice"}, "tok": 77}
+{"id": "f81024c09c7aa5f6-5:72037136", "out": {"command": "tar -xzf Downloads/export-garnet.tar.gz -C Downloads && split -l 50 Downloads/export-garnet ~/data/garnet-chunk-"}, "tok": 40}
+{"id": "d48ab895075d395c-2:64989415", "out": {"command": "pushd projects/inventory && ls && popd && popd"}, "tok": 19}
+{"id": "02fa4c1c7314464b-3:33255872", "out": {"command": "gcc -print-prog-name=cc1 && gcc -print-search-dirs && gcc -print-file-name=include && man -w gcc && man -w git"}, "tok": 40}
+{"id": "a3cd748c4dfbd2e0-2:83722164", "out": {"command": "echo -e 'SecureP@ss2024\\nSecureP@ss2024' | sudo passwd deploy"}, "tok": 33}
+{"id": "dd040066c5be4df1-3:20308182:nf", "out": {"command": "file Downloads/video-orchid.mp4 && file -k Downloads/video-orchid.mp4"}, "tok": 25}
+{"id": "aa9e4789972157bd-0:31358756", "out": {"command": "awk '!seen[$0]++' docs/notes.txt"}, "tok": 18}
+{"id": "82a1d98539e8c550-4:43944552", "out": {"command": "cp Downloads/video-wren.mp4 Downloads/video-wren-backup.mp4 && md5sum Downloads/video-wren.mp4 Downloads/video-wren-backup.mp4"}, "tok": 39}
+{"id": "884031f4aa74ec1a-5:27235642", "out": {"command": "tmpdir=$(mktemp -d) && cp -a Downloads/. \"$tmpdir\" && echo \"$tmpdir\""}, "tok": 30}
+{"id": "3d03a914c8640ca1-3:86860667", "out": {"command": "rsync -a --fsync Pictures/ Documents/backup-pictures/"}, "tok": 21}
+{"id": "279d9ea1eb7157e3-3:39645640", "out": {"command": "renice --relative 10 -u backup"}, "tok": 16}
+{"id": "f8dfcafbd164c570-4:77735143", "out": {"command": "sort -u docs/notes.txt"}, "tok": 13}
+{"id": "1de18a43d981a6b8-4:27334141", "out": {"command": "sync"}, "tok": 7}
+{"id": "54069e2bbeccd2ad-3:24747780", "out": {"command": "kill -SIGSTOP 3305"}, "tok": 15}
+{"id": "5ff64924b60be224-4:62793323", "out": {"command": "id -G | wc -w"}, "tok": 13}
+{"id": "3fc9fe29b30201fa-3:44835188", "out": {"command": "mkdir -p data-unpacked && unzip Downloads/dataset.zip -d data-unpacked && ls data-unpacked"}, "tok": 28}
+{"id": "966edcd5bfd6f2bf-2:51204438", "out": {"command": "diff Documents/copy-of-report.txt Documents/old/report-backup.txt"}, "tok": 20}
+{"id": "5ef7a5164287e581-5:92531308", "out": {"command": "find logs/ -maxdepth 1 -name '*.log' -size +10k -printf '%s\\t%p\\n'"}, "tok": 35}
+{"id": "966edcd5bfd6f2bf-1:71366954", "out": {"command": "diff -r projects/notes-cli/src projects/notes-cli/tests"}, "tok": 19}
+{"id": "c2a0b2da2fa31ae6-1:87818177", "out": {"command": "cp -r Pictures/family-2026 Pictures/family-copy && ls Pictures/family-copy | wc -l"}, "tok": 31}
+{"id": "fe22153e79717fa1-4:61668097", "out": {"command": "nslookup -type=TXT -port=5353 protonmail.com 1.1.1.1"}, "tok": 30}
+{"id": "d3beeda8acbb069e-0:17494295", "out": {"command": "tail -n 20 logs/cron.log"}, "tok": 16}
+{"id": "c7acd72177f90468-1:13952477", "out": {"command": "kill -9 4321"}, "tok": 14}
+{"id": "721d2b15c7f9bb72-5:1731340", "out": {"command": "sudo gpasswd -d maria sudo && sudo gpasswd -d maria docker"}, "tok": 21}
+{"id": "266e50ff84dabc42-0:26253082", "out": {"command": "mkdir secrets && base64 Documents/secret-pepper.txt > secrets/secret-pepper.b64"}, "tok": 27}
+{"id": "71d827d586221a82-5:54362545", "out": {"command": "cd Documents/work && md5sum * > manifest.md5 && md5sum -c manifest.md5"}, "tok": 27}
+{"id": "03cc8d5b66df8790-2:90371202", "out": {"command": "sudo apt install -y htop neofetch"}, "tok": 16}
+{"id": "4fe534ce438e5989-4:76607652", "out": {"command": "mkdir -p project-checksums && find projects/api-server -name '*.py' -exec sha256sum {} + && find projects/api-server/lib -name '*.c' -exec sha256sum {} + > project-checksums/python-checksums.txt"}, "tok": 62}
+{"id": "714c452558addf2c-1:27056517", "out": {"command": "seq -f '%04g' 1 100"}, "tok": 20}
+{"id": "0bf196a4c9c5eb15-3:1816058", "out": {"command": "tar -czvf empty-folder/backup-wren.tar.gz -C Downloads backup-wren.tar.gz | pv -fer > /dev/null"}, "tok": 34}
+{"id": "320f79cfd692f73d-1:49108040", "out": {"command": "mkdir -p Downloads/images && mv Downloads/anchor.iso Downloads/images/"}, "tok": 20}
+{"id": "adcc416b47790258-5:73145859", "out": {"command": "sudo mount /dev/sdb1 /mnt/usb"}, "tok": 17}
+{"id": "991ae381f7679ce1-1:25506850", "out": {"command": "cd projects/notes-cli && ~/bin/cleanup.sh"}, "tok": 17}
+{"id": "1c1f0e79bd9c3a28-1:79061847", "out": {"command": "tail -n 5 logs/deploy.log"}, "tok": 15}
+{"id": "75c4bd433044b634-1:14489531", "out": {"command": "df && cat data/words.txt"}, "tok": 13}
+{"id": "cecc5080a14a8637-5:89975528", "out": {"command": "pwd >> logs/backup.log"}, "tok": 12}
+{"id": "2225fec792f513d8-5:82294124", "out": {"command": "sha256sum Documents/copy-of-report.txt Documents/old/report-backup.txt"}, "tok": 24}
+{"id": "35119c9eb76d3889-2:75321647", "out": {"command": "mktemp -d -t -p /var/tmp prep.XXXXXXXX"}, "tok": 21}
+{"id": "2c207430c92ac300-2:73915032", "out": {"command": "unzip Downloads/dataset.zip -d extracted-dataset && find extracted-dataset -type f | sed 's/.*\\.//' | sort -u"}, "tok": 37}
+{"id": "39a66a6487bca74b-4:23182479", "out": {"command": "touch Documents/release-checklist.txt && tar -czf Documents/release-checklist.tar.gz -C Documents release-checklist.txt"}, "tok": 30}
+{"id": "dc29806f6f6c5593-0:12839412", "out": {"command": "mkdir -p Documents/archive-2025 && mv Documents/*.bak Documents/archive-2025/"}, "tok": 29}
+{"id": "39bac9a5534269e4-2:10163659", "out": {"command": "echo \"function fact(n){ if(n<=1) return 1; return n*fact(n-1); } fact(10)\" | bc"}, "tok": 38}
+{"id": "8a5b422f30552d0c-1:26761454", "out": {"command": "du -h --max-depth=1 Documents/"}, "tok": 16}
+{"id": "3768ba789eee5c05-9:66901124", "out": {"command": "gzip -k Downloads/video-summit.mp4 && ls -la Downloads/video-summit.mp4 Downloads/video-summit.mp4.gz"}, "tok": 32}
+{"id": "659e9375860b0f62-1:3914831", "out": {"command": "read -t 3 -p \"Is this a good question (y/n)? \" answer"}, "tok": 25}
+{"id": "1581f7341fc91656-5:48363558", "out": {"command": "od -c -v .bashrc"}, "tok": 14}
+{"id": "3e4bafb06daace1e-3:88498628", "out": {"command": "sudo apt-get install git manpages man-db && man 1 ssh"}, "tok": 20}
+{"id": "0c99cd7c960df948-3:13786508", "out": {"command": "cat -n data/config.json"}, "tok": 12}
+{"id": "eb7601e45d924ec9-1:29030885", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && tail -n 5 logs/deploy.log.bak"}, "tok": 29}
+{"id": "8eaa082eeec7cf7c-2:31122028", "out": {"command": "hexdump -n 16 Downloads/pepper.iso"}, "tok": 18}
+{"id": "19bad697f401893b-0:24117509", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "746f2f15831ccb01-1:46748893", "out": {"command": "cp Documents/notes.txt Documents/old/notes-backup.txt && cat Documents/notes.txt && echo '---' && cat Documents/old/notes-backup.txt"}, "tok": 40}
+{"id": "5a11593e52ee1d4b-5:18610300", "out": {"command": "sed -i 's/draft/final/g' Documents/personal/letter-draft.docx"}, "tok": 26}
+{"id": "f39c815a0195483a-2:27371273", "out": {"command": "userdel -f testbot"}, "tok": 12}
+{"id": "374db252f0f07147-5:92638505", "out": {"command": "kill -SIGUSR1 -- -1050"}, "tok": 17}
+{"id": "e4d622f86b3995d4-2:1176494", "out": {"command": "rm -v projects/notes-cli/scratch.txt projects/notes-cli/build/output.o"}, "tok": 23}
+{"id": "8ba2458240a55895-5:40128687", "out": {"command": "diff -b data/canyon_q3.csv data/walnut_q1.csv"}, "tok": 22}
+{"id": "b56acccc65696a11-3:46957720", "out": {"command": "cp -a --recursive data data-backup && sync"}, "tok": 17}
+{"id": "ea773bdc3f204cad-0:66850475", "out": {"command": "free -h"}, "tok": 9}
+{"id": "6eafc29d9aa69cef-4:89274375", "out": {"command": "grep -i 'warn' logs/nginx.log > logs/nginx-warnings.txt && chmod 444 logs/nginx-warnings.txt"}, "tok": 32}
+{"id": "d7c7bf74352ec7b5-0:39314827", "out": {"command": "wget https://data.internal.company.com/exports/sales_report_2024.csv"}, "tok": 24}
+{"id": "f3d4bd21b9b758d4-3:31816072", "out": {"command": "sort data/words.txt"}, "tok": 11}
+{"id": "7a70ce8d1860decf-3:85850203", "out": {"command": "curl -v --resolve example.com:443:127.0.0.1 https://example.com"}, "tok": 31}
+{"id": "9a0d379b1cfb7840-2:80493361", "out": {"command": "cd Documents/work && pwd -P"}, "tok": 13}
+{"id": "6507832cec6226d3-3:55654407", "out": {"command": "sort logs/app.log | uniq"}, "tok": 12}
+{"id": "0e87b2634ee7569c-5:5343954", "out": {"command": "dirname Documents/personal/letter-draft.docx"}, "tok": 16}
+{"id": "fdb39fb9160a9af6-5:95674821", "out": {"command": "zstd -19 projects/api-server/stone.py"}, "tok": 17}
+{"id": "9a0d379b1cfb7840-3:1624188", "out": {"command": "cd projects/notes-cli && pwd -P"}, "tok": 15}
+{"id": "e197225abad69f8f-0:48991518", "out": {"command": "ls -l -d */"}, "tok": 12}
+{"id": "635f5d739cb917a1-2:62856916", "out": {"ask": "What command are you using to send the file? For example, are you using `nc` (netcat), `socat`, or something else? This affects the exact command I'll use to listen."}, "tok": 48}
+{"id": "306918611bf932d2-3:53896477", "out": {"command": "make -j$(($(nproc) - 1)) -C projects/thesis-code"}, "tok": 24}
+{"id": "92d13511a51d9298-5:72270964", "out": {"command": "jq '.database' data/config.json"}, "tok": 13}
+{"id": "ec27dddb181159ce-0:24404956", "out": {"command": "cp Documents/notes.txt Documents/notes-backup.txt && sed -i 's/teh/the/g' Documents/notes.txt"}, "tok": 32}
+{"id": "ff88dbc94f31a903-2:14286956", "out": {"command": "zip -r -9 roadtrip-2025.zip Photos/roadtrip-2025/"}, "tok": 29}
+{"id": "8a960753d7e7484c-5:71896592", "out": {"command": "xxd -c 4 data/words.txt"}, "tok": 16}
+{"id": "20f1ebda31ef9084-4:43640021", "out": {"command": "touch Documents/meeting-notes.txt"}, "tok": 12}
+{"id": "f14b1fdcb967a2f7-0:27365141", "out": {"command": "cd Documents"}, "tok": 8}
+{"id": "ea851acdac6d12a3-3:51685475", "out": {"command": "ls -l data/stone.bak"}, "tok": 14}
+{"id": "a3cd748c4dfbd2e0-2:71285667", "out": {"command": "echo 'deploy:SecureP@ss2024' | sudo chpasswd && echo 'deploy:SecureP@ss2024' | sudo chpasswd"}, "tok": 41}
+{"id": "f31546fa0f0bf3c9-0:49487049", "out": {"command": "du -cb ~/Downloads/* | tail -1 | awk '{print $1}' > downloads-size.txt && cat downloads-size.txt"}, "tok": 32}
+{"id": "6e2a0580343e952e-5:47717121", "out": {"command": "df -h ."}, "tok": 10}
+{"id": "f6c9964d4f74a831-3:66097356", "out": {"command": "jq 'del(.debug, .temp)' data/config.json > data/config.json.tmp && mv data/config.json.tmp data/config.json"}, "tok": 32}
+{"id": "82ca30384c5990a1-2:99199168", "out": {"command": "find . -name '*lotus*' -type f -exec cat {} +"}, "tok": 22}
+{"id": "c158982b266929fa-1:20577719", "out": {"command": "printf '%s\\n' logs/nginx.log data/numbers.txt Pictures/wedding-2026/IMG_3487.heic | xargs -I{} dirname {}"}, "tok": 45}
+{"id": "bd059d205de00cf8-3:49262518", "out": {"command": "base64 -w 40 projects/notes-cli/src/orchid.js"}, "tok": 23}
+{"id": "fb862969acbcc3c3-0:34178964", "out": {"command": "find Documents data -name '*.tmp' -delete"}, "tok": 16}
+{"id": "a02cd66035b30cc1-0:45175850", "out": {"command": "free -h"}, "tok": 9}
+{"id": "a65a42a9ef7e3adb-3:80346042", "out": {"command": "mkdir -p downloads-backup && cp Downloads/*.pdf downloads-backup/ && du -sh downloads-backup"}, "tok": 28}
+{"id": "f073510f2275d331-0:1770277", "out": {"command": "cp logs/app.log logs/app.log.bak && tar -czf logs/app-backup.tar.gz -C logs app.log.bak && rm logs/app.log.bak"}, "tok": 40}
+{"id": "f4ef14420e5805bf-2:24136902", "out": {"command": "mkdir thesis-final && cp Documents/thesis-2025.txt thesis-final/thesis-final.txt && wc -l thesis-final/thesis-final.txt"}, "tok": 36}
+{"id": "edc175dbf7bc8ae3-4:20432971", "out": {"command": "curl --resolve api.example.com:443:127.0.0.1 -v https://api.example.com/health"}, "tok": 35}
+{"id": "90d87f8f29668bca-0:56172840", "out": {"command": "rm logs/app.log.1 && head -5 logs/app.log"}, "tok": 19}
+{"id": "c8954d015b76bead-5:65074005", "out": {"command": "timeout 2 head logs/mail.log"}, "tok": 13}
+{"id": "7740e9619068a15e-1:50152701", "out": {"command": "bzip2 -k data/words.txt"}, "tok": 15}
+{"id": "d46464fd128bc3c3-1:18957193", "out": {"command": "id -Gn | wc -w"}, "tok": 14}
+{"id": "ff88dbc94f31a903-1:25343503", "out": {"command": "unzip -l Downloads/photos.zip"}, "tok": 13}
+{"id": "3c82082fcd5b6b6d-3:93469642", "out": {"command": "id -gn"}, "tok": 9}
+{"id": "560c6357f7771391-2:5411678", "out": {"command": "type ls"}, "tok": 8}
+{"id": "1f7906f0efa2c6c3-5:30507643", "out": {"command": "LC_ALL=de_DE.UTF-8 man ls"}, "tok": 16}
+{"id": "95c74021b915942a-1:67043969", "out": {"command": "host 8.8.8.8 || dig +short -x 8.8.8.8"}, "tok": 29}
+{"id": "e0fb250b7141c71e-2:5410145", "out": {"command": "echo \"scale=15; 100/3\" | bc"}, "tok": 22}
+{"id": "9785122e42cc3ecd-0:37654996", "out": {"command": "touch logs/deploy-01.log logs/deploy-02.log logs/deploy-03.log"}, "tok": 28}
+{"id": "f4ef14420e5805bf-0:18985830", "out": {"command": "mkdir export-garnet && tar -xzf Downloads/export-garnet.tar.gz -C export-garnet && ls export-garnet"}, "tok": 35}
+{"id": "da1a1ff2ebf9e003-1:87357076", "out": {"command": "sha256sum projects/notes-cli/lib/*.c > sources.sha256"}, "tok": 24}
+{"id": "4cc144e7cef595b1-0:73396849", "out": {"command": "cd projects/notes-cli && git init"}, "tok": 14}
+{"id": "7c17429aa7f1538d-1:43740230", "out": {"command": "ls data/*.csv | wc -l"}, "tok": 14}
+{"id": "64a08b415dd4718c-0:47100645", "out": {"command": "ls -lb"}, "tok": 9}
+{"id": "a8f0076871a4ad7e-0:27017773", "out": {"command": "cp data/config.json data/config.json.bak && tail -5 logs/app.log"}, "tok": 22}
+{"id": "82a1d98539e8c550-0:67365769", "out": {"command": "cp logs/backup.log logs/backup.log.bak && md5sum logs/backup.log logs/backup.log.bak"}, "tok": 31}
+{"id": "3fc9fe29b30201fa-1:54257852", "out": {"command": "mkdir -p ~/zips && zip -j ~/zips/roadtrip-2023.zip ~/pics/roadtrip-2023/* && unzip -l ~/zips/roadtrip-2023.zip"}, "tok": 55}
+{"id": "adcc416b47790258-1:54849424", "out": {"command": "df -h /var"}, "tok": 11}
+{"id": "2d3a6838fc1001c4-3:88831426", "out": {"command": "sed 's/error/warning/g' logs/app.log"}, "tok": 17}
+{"id": "f722db73c27b89df-1:24212535", "out": {"command": "ps -p $$ -o comm="}, "tok": 14}
+{"id": "ff536783f526fdce-4:4572491", "out": {"command": "ps auxww"}, "tok": 9}
+{"id": "bd27959ed11338d9-0:8024005", "out": {"command": "unzip Downloads/photos.zip"}, "tok": 11}
+{"id": "00ae92bb0d726eb3-3:98799949", "out": {"command": "which ls && cp Documents/notes.txt Documents/old/notes-backup.txt"}, "tok": 22}
+{"id": "bb467beedcbbaf77-4:79865935", "out": {"command": "sort -f -u data/words.txt"}, "tok": 15}
+{"id": "9cf88a927a6c988b-3:81223105", "out": {"command": "sort -t '' -k2.4,2n data/numbers.txt"}, "tok": 22}
+{"id": "28300d5fa31a15a3-5:95234390", "out": {"command": "cd ~ && zip -r backup-2026.zip docs/"}, "tok": 21}
+{"id": "f6986abc817df4d3-3:43764298", "out": {"command": "find ~"}, "tok": 8}
+{"id": "78ade693ad127f73-3:54136349", "out": {"command": "mkdir -p downloads-copy && cp Downloads/*.pdf downloads-copy/ && ls downloads-copy/"}, "tok": 24}
+{"id": "7c999d25b7a0313e-3:48385682", "out": {"command": "mkdir -p data/extracted && unzip Downloads/dataset.zip -d data/extracted && ls data/extracted"}, "tok": 31}
+{"id": "53db2b1972ee2e36-2:96473730", "out": {"command": "dd bs=4096 count=1 if=/dev/urandom of=/tmp/random_key"}, "tok": 27}
+{"id": "0f36f606a050b878-3:78765027", "out": {"command": "unset -f do_cleanup do_backup"}, "tok": 13}
+{"id": "eba9e87b752f7f94-2:68079679", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "fd0ae8ad70bf907b-7:16093264", "out": {"command": "mkdir -p /srv/netplan_restore && tar xjf /tmp/netplan_snapshot.tar.bz2 -C /srv/netplan_restore"}, "tok": 33}
+{"id": "a96afe82b083d1cd-5:56206380", "out": {"command": "echo -e \"Column 1\\tColumn 2\\tColumn 3\""}, "tok": 24}
+{"id": "8c6583a31a1fb049-0:22580134", "out": {"command": "touch Documents/meeting-2027.txt"}, "tok": 16}
+{"id": "d1f18135994497df-2:26663417", "out": {"command": "du -h logs/*"}, "tok": 11}
+{"id": "fd6c4799648000ce-1:90957471", "out": {"command": "cd projects/thesis-code && git rebase -i HEAD~4"}, "tok": 20}
+{"id": "fef748a1b924a0db-3:95769472", "out": {"command": "ls -d Photos/*/"}, "tok": 11}
+{"id": "f31546fa0f0bf3c9-4:79768601", "out": {"command": "mkdir -p summary && find docs -type f | wc -l > summary/docs-file-count.txt && cat summary/docs-file-count.txt"}, "tok": 33}
+{"id": "edf2edccd65c8379-4:3702703", "out": {"command": "printenv -0 HOME | xargs -0 echo"}, "tok": 17}
+{"id": "ae4b2d230dde88ad-2:80149709", "out": {"command": "sync logs/app.log"}, "tok": 10}
+{"id": "4432a5e3951a88de-3:48328069", "out": {"command": "sudo chown -R www-data:admin Documents"}, "tok": 16}
+{"id": "2296e424e4900f27-2:48749545", "out": {"command": "git clone https://github.com/example/myproject.git"}, "tok": 16}
+{"id": "5529458f9363c3bc-2:80578873", "out": {"command": "ls .config/app/"}, "tok": 11}
+{"id": "0ef76a7de9b71d45-1:24604947", "out": {"command": "sudo reboot"}, "tok": 8}
+{"id": "e0c176e9138ef8b9-1:39874356", "out": {"command": "cut -f4 data/readonly.csv | sort | uniq -c | sort -rn | head -10"}, "tok": 29}
+{"id": "8a63b9292163ee47-1:27389253", "out": {"command": "mkdir Secure && base64 Documents/secret-umber.txt > Secure/secret-umber.txt.b64 && cat Secure/secret-umber.txt.b64"}, "tok": 39}
+{"id": "97e4beeb9ba7807b-0:68550882:nf", "out": {"command": "du -ah projects/notes-cli/build/ | sort -rh | head -20"}, "tok": 24}
+{"id": "612c41c0f55707cc-0:27108602", "out": {"command": "export EDITOR=nano"}, "tok": 11}
+{"id": "3109ae6c6c52d8e6-0:95988304", "out": {"command": "mktemp"}, "tok": 8}
+{"id": "569a3a16fcb6e2dd-1:17147115", "out": {"command": "ls data/*.csv | wc -l > docs/csv-count.txt"}, "tok": 19}
+{"id": "8747e1bb7df3a47d-2:36251719", "out": {"command": "cp logs/auth.log auth.log.bak && mv logs/auth.log logs/old/"}, "tok": 23}
+{"id": "721d2b15c7f9bb72-0:51930610", "out": {"command": "sudo usermod -aG docker,www-data maria"}, "tok": 17}
+{"id": "635f5d739cb917a1-3:15677387", "out": {"ask": "What is the file path or URL on that machine that you want to download? (e.g., /var/log/syslog or http://192.168.1.51:9000/somefile)"}, "tok": 55}
+{"id": "9b3deafee8a5fca0-2:95052914", "out": {"command": "whatis -w py*"}, "tok": 12}
+{"id": "3c82082fcd5b6b6d-2:96030645", "out": {"command": "whoami"}, "tok": 8}
+{"id": "0ef76a7de9b71d45-1:27405347", "out": {"ask": "Do you want to reboot immediately, or schedule it with a delay (e.g., in 1 minute)? Also, do you have sudo privileges to run a reboot command?"}, "tok": 41}
+{"id": "0671b43a8d77be6e-1:50508658", "out": {"command": "apropos 'file' && apropos 'permissions'"}, "tok": 18}
+{"id": "bf2eb19544bb0e1b-1:10614054", "out": {"command": "free -h"}, "tok": 9}
+{"id": "a69cb65dd85f4d59-3:7813074", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && tail -n 5 logs/deploy.log"}, "tok": 27}
+{"id": "b0479cca8d133ec8-3:26533158", "out": {"command": "tar -czf old-logs.tar.gz -C logs old && rm -rf logs/old"}, "tok": 26}
+{"id": "2d921f33fe6d731a-2:21843738", "out": {"command": "basename Documents/thesis-2025.txt .txt"}, "tok": 17}
+{"id": "94db0291220a7746-4:29755916", "out": {"command": "groups"}, "tok": 6}
+{"id": "a910b1e94167a294-0:22164699", "out": {"command": "touch log1.txt log2.txt log3.txt"}, "tok": 16}
+{"id": "52a66c39de6a6ab9-5:85732965", "out": {"command": "gunzip Downloads/export-echo.tar.gz"}, "tok": 14}
+{"id": "a72e7a8435b9fe2f-1:42391871", "out": {"command": "tar -cjf Downloads/thesis-src.tar.bz2 projects/thesis-code/src"}, "tok": 22}
+{"id": "32ffc7c83b0a1292-4:42418852", "out": {"command": "cp data/config.json empty-folder/ && sync"}, "tok": 15}
+{"id": "94db0291220a7746-4:21752496", "out": {"command": "id -Gn"}, "tok": 10}
+{"id": "a8f0076871a4ad7e-0:50655343", "out": {"command": "cp data/config.json data/config.json.bak && tail -n 5 logs/app.log"}, "tok": 24}
+{"id": "8c4594d2f9c013b6-0:97333075", "out": {"ask": "What file or data do you want to read 512 bytes from at the second iteration? Please specify the file path and what you'd like to do with it."}, "tok": 41}
+{"id": "0bf196a4c9c5eb15-0:36210723", "out": {"command": "cp -a Documents/. empty-folder/"}, "tok": 14}
+{"id": "df7cd83ce33aeade-1:92604933", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "bd00209adc421184-5:99005915", "out": {"command": "sudo apt-get purge -y nodejs && sudo apt-get autoremove -y && sudo rm -rf /etc/nodejs /usr/lib/node_modules /usr/local/lib/node_modules ~/.npm ~/.node-gyp ~/.node_repl_history"}, "tok": 53}
+{"id": "b3c63386d6ea0ee8-1:2263060", "out": {"command": "mkdir archive-picnic && cp Photos/picnic-2023/* archive-picnic/ && tar czf archive-picnic.tar.gz archive-picnic"}, "tok": 38}
+{"id": "a9ee5a83bda3b411-3:8300653", "out": {"command": "gzip Documents/journal-2025.txt && mv Documents/journal-2025.txt.gz Downloads/"}, "tok": 30}
+{"id": "eb7601e45d924ec9-1:6166492", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && tail -n 5 logs/deploy.log.bak"}, "tok": 29}
+{"id": "dc6b931c355a2c09-5:9841922", "out": {"command": "ln .config/app/settings.ini data/config-backup.json"}, "tok": 17}
+{"id": "f8978e1903577b0b-0:33906822", "out": {"command": "mkdir -p Documents/Archive && mv Documents/old/report-backup.txt Documents/Archive/"}, "tok": 25}
+{"id": "679cc094db3d02dc-1:10681716", "out": {"command": "wc -l Documents/journal-2025.txt && ls Documents/"}, "tok": 22}
+{"id": "4cc144e7cef595b1-4:27416995", "out": {"command": "git -C projects/notes-cli init -b develop"}, "tok": 17}
+{"id": "4fa7b5144e486fe3-4:66812593", "out": {"command": "mkdir -p Desktop/WorkFiles && cp Documents/work/recipe-2026.docx Documents/work/syllabus-2024.docx Desktop/WorkFiles/ && ls Desktop/WorkFiles"}, "tok": 49}
+{"id": "8a290f3699a9b13d-0:30166428", "out": {"command": "mkdir -p empty-folder/new/level2"}, "tok": 15}
+{"id": "f98468d3615f8d6d-3:43725954", "out": {"command": "stat -c '%a' bin/cleanup.sh"}, "tok": 16}
+{"id": "5645ff7635ba4bfb-1:39353903", "out": {"command": "hostname > hostname.txt"}, "tok": 10}
+{"id": "068f9621c65fc38c-0:22843375", "out": {"command": "free -h"}, "tok": 9}
+{"id": "c119abc3b49b07c0-2:11632126", "out": {"command": "cp logs/backup.log logs/backup-current.log && tar czf logs/backup-current.tar.gz -C logs backup-current.log && rm logs/backup-current.log"}, "tok": 39}
+{"id": "d3bdc2bd26eb3c53-4:79956435", "out": {"command": "cp Documents/notes.txt Documents/notes-backup.txt && wc -w Documents/notes.txt"}, "tok": 25}
+{"id": "e09e254785f67f56-1:91116911", "out": {"command": "mkdir -p Documents/work/2025"}, "tok": 16}
+{"id": "2efa423fa615dc01-1:15572807", "out": {"command": "rmdir Desktop"}, "tok": 9}
+{"id": "5ff64924b60be224-4:76159467", "out": {"command": "groups | wc -w"}, "tok": 11}
+{"id": "0efed29848e40935-0:65950442", "out": {"command": "md5sum Documents/ember.bak Documents/glacier.bak"}, "tok": 19}
+{"id": "2d921f33fe6d731a-4:47684413", "out": {"command": "basename projects/blog/README.md"}, "tok": 12}
+{"id": "dfe95cdfb6b49790-4:22134682", "out": {"command": "mkdir log-archive && mv logs/*.log.1 log-archive/"}, "tok": 19}
+{"id": "79d9a47fae453a4f-1:33770306", "out": {"command": "stat -c '%a' projects/api-server/stone.py"}, "tok": 18}
+{"id": "1f4f929135cfbd26-1:69808027", "out": {"command": "ls -l data/*.bak"}, "tok": 12}
+{"id": "d3beeda8acbb069e-4:90066305", "out": {"command": "tail -n 5 logs/old/deploy-2025.log"}, "tok": 22}
+{"id": "b88e2e5c9b7b96ea-0:26009716", "out": {"command": "groups"}, "tok": 7}
+{"id": "d48ab895075d395c-5:46676613", "out": {"command": "cd pics/wedding-2025 && cd ../roadtrip-2023 && ls && cd -"}, "tok": 31}
+{"id": "04865e92644eaa20-0:45521351", "out": {"command": "cd projects/blog && make"}, "tok": 11}
+{"id": "92d13511a51d9298-1:3202403", "out": {"command": "python3 -c \"import json; f='data/config.json'; d=json.load(open(f)); d['version']='2.0'; json.dump(d, open(f,'w'), indent=2)\""}, "tok": 48}
+{"id": "2d921f33fe6d731a-2:65392999", "out": {"command": "basename Documents/thesis-2025.txt .txt"}, "tok": 18}
+{"id": "e44a8f847682530c-3:86327163", "out": {"command": "traceroute -s 1.1.1.1 -M pmtudisc 1.1.1.1"}, "tok": 32}
+{"id": "c2e7c3988633fb22-5:60590237", "out": {"command": "cat \"Documents/copy-of-report.txt\" \"Documents/old/report-backup.txt\" > Documents/merged-report.txt"}, "tok": 30}
+{"id": "050398bcff75c5be-2:81964331", "out": {"command": "mkdir -p data/dataset-unpacked && unzip Downloads/dataset.zip -d data/dataset-unpacked && ls data/dataset-unpacked"}, "tok": 34}
+{"id": "3c5fbac765526b38-0:64039997", "out": {"command": "date -d \"$(date +%Y-%m)-31\" +%A"}, "tok": 22}
+{"id": "dcfba8db41eb5e83-3:45530430", "out": {"command": "mkdir sandbox-project && git init sandbox-project && ls sandbox-project/.git"}, "tok": 20}
+{"id": "6f0026d66f65da20-2:60055039", "out": {"command": "sha256sum data/config.json"}, "tok": 14}
+{"id": "cde6800450d2e3d6-2:81421672", "out": {"command": "read -ra first"}, "tok": 10}
+{"id": "435ee126002427d5-1:67345789", "out": {"command": "kill $(ps -eo pid,comm --sort=start_time | grep -i firefox | head -1 | awk '{print $1}')"}, "tok": 34}
+{"id": "5b9b5649620880b0-4:83057111", "out": {"command": "which -a python3; find / -name python3 -type f 2>/dev/null"}, "tok": 26}
+{"id": "454e45a9513fb36f-3:79400737", "out": {"command": "cd docs/personal"}, "tok": 10}
+{"id": "3c82082fcd5b6b6d-0:39215053", "out": {"command": "id"}, "tok": 7}
+{"id": "82ca30384c5990a1-2:1772246", "out": {"command": "find . -iname '*lotus*' -type f -exec cat {} +"}, "tok": 22}
+{"id": "aad35e24c7266c60-4:22898199", "out": {"command": "gzip -l Downloads/export-garnet.tar.gz"}, "tok": 16}
+{"id": "c2e7c3988633fb22-1:90365564", "out": {"command": "cat -n data/numbers.txt"}, "tok": 13}
+{"id": "0f2ca810dbc8e8d8-1:24818164", "out": {"command": "cp -r projects/blog/* empty-folder/"}, "tok": 15}
+{"id": "b0eae1894ceacc1c-4:15051856", "out": {"command": "tar -czf logs-archive.tar.gz logs/ && tar -tzf logs-archive.tar.gz"}, "tok": 25}
+{"id": "55d2a445f16191fd-2:43658423", "out": {"command": "head -c 150 Downloads/video-summit.mp4 | xxd"}, "tok": 22}
+{"id": "c8bd7c71ff49ee01-1:92771038", "out": {"command": "grep -rI TODO projects/notes-cli/"}, "tok": 16}
+{"id": "a6c309b8d7097598-1:95295096", "out": {"command": "find / -type f -name 'python*' 2>/dev/null"}, "tok": 21}
+{"id": "48655c399b3b3d75-0:84058227", "out": {"command": "grep -i 'error' logs/deploy.log > error-entries.txt && cat error-entries.txt"}, "tok": 27}
+{"id": "ff88dbc94f31a903-0:11228520", "out": {"command": "zip -r ~/hiking-2026.zip Photos/hiking-2026/"}, "tok": 27}
+{"id": "b5d1645e063eb342-1:96205025", "out": {"command": "find . -maxdepth 2"}, "tok": 13}
+{"id": "84651808cbea1b96-1:16917468", "out": {"command": "ps aux | tail -n 4 | tail -n 1 | awk '{print $2}'"}, "tok": 27}
+{"id": "b8895434bce0e9a8-3:15388249", "out": {"command": "base64 -w 60 logs/app.log"}, "tok": 17}
+{"id": "6130c1180b56bb76-5:84192315", "out": {"command": "cp --parents Documents/work/recipe-draft.docx empty-folder"}, "tok": 19}
+{"id": "42c559da88c178bf-4:8591246", "out": {"command": "file -k Downloads/breeze.tmp"}, "tok": 13}
+{"id": "f2f6ffce12069440-3:60229682", "out": {"command": "man find"}, "tok": 8}
+{"id": "dba85e56961dc2b7-0:19944726", "out": {"command": "date"}, "tok": 7}
+{"id": "0b5c5fc9c60ee75e-2:10231559", "out": {"command": "split -n 3 data/numbers.txt data/part_"}, "tok": 18}
+{"id": "758af65834edcac4-5:72141338", "out": {"command": "find /tmp -type f"}, "tok": 12}
+{"id": "5ed5b07e8c5e8965-2:11106389", "out": {"command": "echo minutes-v2.md | sed 's/\\.md$//'"}, "tok": 20}
+{"id": "0efed29848e40935-3:60500686", "out": {"command": "md5sum data/config.json"}, "tok": 12}
+{"id": "b6943dfc31ea8616-2:61575352", "out": {"command": "tmux attach-session -t admin-work"}, "tok": 14}
+{"id": "8cf3454f0ed4377d-4:8195945", "out": {"command": "printf 'Decimal: %d\\nHex: %#x\\nOctal: %#o\\nScientific: %.3e\\n' 255 255 255 255"}, "tok": 52}
+{"id": "c66904e2b453d14f-0:31484449", "out": {"command": "diff --side-by-side Documents/copy-of-report.txt Documents/notes.txt"}, "tok": 21}
+{"id": "19543983d75d7054-2:45030400", "out": {"command": "whereis gcc && man git"}, "tok": 12}
+{"id": "a46704577e773b52-5:67212486", "out": {"command": "ls pics"}, "tok": 8}
+{"id": "8ba2458240a55895-5:35715037", "out": {"command": "diff <(sed 's/[[:space:]]\\+/ /g; s/^ //; s/ $//' data/canyon_q3.csv) <(sed 's/[[:space:]]\\+/ /g; s/^ //; s/ $//' data/walnut_q1.csv)"}, "tok": 68}
+{"id": "2c636ec1a1f3c9ac-3:82202632", "out": {"command": "rmdir empty-folder && rm Downloads/breeze.tmp && mv data/stone.bak data/numbers.txt"}, "tok": 27}
+{"id": "639faac74ce8ed07-3:64004951", "out": {"command": "find Downloads/ -name '*.zst' -exec unzstd {} + && ls Downloads/"}, "tok": 25}
+{"id": "65de31d155ce1219-2:69555176", "out": {"command": "rsync -avz example.com:/var/www/html ~/backups"}, "tok": 20}
+{"id": "cc14b3f3de6db7d8-0:56401303", "out": {"command": "mkdir -p Documents/backup && tar -czf Documents/backup/documents-backup.tar.gz -C Documents ember.bak glacier.bak && ls Documents/backup"}, "tok": 39}
+{"id": "c2a0b2da2fa31ae6-3:9388388", "out": {"command": "cp -r projects/notes-cli projects/notes-cli-backup && diff -rq projects/notes-cli projects/notes-cli-backup"}, "tok": 33}
+{"id": "53db2b1972ee2e36-5:79651278", "out": {"command": "dd if=/tmp/testfile of=/dev/null bs=1M count=1024"}, "tok": 26}
+{"id": "6d8d9e99c64e970a-5:74321107", "out": {"command": "umask && umask 022"}, "tok": 15}
+{"id": "df20359145a63ca3-4:41870373", "out": {"command": "diff -rq Documents Desktop"}, "tok": 11}
+{"id": "7d53eeabe962f100-1:21549925", "out": {"command": "echo '1 1 2 2 2 5' | tr ' ' '\\n' | grep -c '^2$'"}, "tok": 35}
+{"id": "d46464fd128bc3c3-2:91495055", "out": {"command": "id -nG | grep -qw sudo && echo yes || echo no"}, "tok": 21}
+{"id": "661fa9012b831963-1:89166959", "out": {"command": "cd Photos/picnic-2023"}, "tok": 16}
+{"id": "48655c399b3b3d75-1:2697804", "out": {"command": "strings Downloads/comet.iso > Downloads/comet-strings.txt && head -20 Downloads/comet-strings.txt"}, "tok": 29}
+{"id": "8a5b422f30552d0c-2:47617318", "out": {"command": "du -ah projects/thesis-code"}, "tok": 13}
+{"id": "b28ad6bbb2cbaefd-5:12982606", "out": {"command": "ps auxww"}, "tok": 9}
+{"id": "672d05296b21c323-3:31870882", "out": {"command": "find logs/ -maxdepth 1 -name '*.log' -printf '%p\\t%h\\n'"}, "tok": 30}
+{"id": "dacb8b73113ce4df-0:17908554", "out": {"command": "mkdir -p Documents/archive && tar -czf Documents/archive/old-logs.tar.gz logs/old/"}, "tok": 28}
+{"id": "b9b15dd1371dcd4d-4:53630795", "out": {"command": "dmesg -T | grep -i sda"}, "tok": 17}
+{"id": "88d18f743b660e92-2:91190079", "out": {"command": "lscpu"}, "tok": 9}
+{"id": "ed3f91e164c35540-4:68388992", "out": {"command": "sort -f data/words.txt | uniq -i"}, "tok": 17}
+{"id": "148e422a7d6c9479-2:96832365", "out": {"command": "sort -f -u data/words.txt"}, "tok": 15}
+{"id": "035c9cdd422ee4ba-3:6103799", "out": {"command": "lsblk -o NAME,MAJ:MIN,SIZE,TYPE,ROTA,SCHED,LOG-SEC,PHY-SEC,MINIO-SEC,ALIGN-OFFSET"}, "tok": 43}
+{"id": "8d0d36be9296a17b-0:8069983", "out": {"command": "cp docs/copy-of-report.txt docs/copy-of-report.txt.bak && cat docs/copy-of-report.txt"}, "tok": 29}
+{"id": "aad35e24c7266c60-4:23326459", "out": {"command": "gzip -l Downloads/export-garnet.tar.gz"}, "tok": 16}
+{"id": "0b9699f200a17c1e-1:51608192", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "525555f062b63ef0-1:12691326", "out": {"command": "find Documents -type f | wc -l | xargs -I{} echo \"Total files: {}\""}, "tok": 28}
+{"id": "3a8d6d5cde0c4876-3:28071124", "out": {"command": "mkdir old-reports && mv Documents/old/report-backup.txt old-reports/ && head -10 old-reports/report-backup.txt"}, "tok": 35}
+{"id": "43a14e7ecb07e272-1:79725789", "out": {"command": "git -C projects/inventory log --oneline -1"}, "tok": 18}
+{"id": "b06384fdda37e4f4-3:27275695", "out": {"command": "unzip Downloads/dataset.zip -d Downloads/dataset-unzipped && ls Downloads/dataset-unzipped"}, "tok": 28}
+{"id": "c5fa7bf413c27389-1:19856758", "out": {"command": "uname -r && uname -v"}, "tok": 13}
+{"id": "62543aa5559a50c5-4:96645885", "out": {"command": "base64 -w 40 data/readonly.csv"}, "tok": 18}
+{"id": "fd0ae8ad70bf907b-1:29164354", "out": {"command": "touch /tmp/sensor_readings.log"}, "tok": 14}
+{"id": "cc14b3f3de6db7d8-0:47835799", "out": {"command": "mkdir -p Documents/backup && tar -czf Documents/backup/documents-backup.tar.gz -C Documents ember.bak glacier.bak && ls -l Documents/backup"}, "tok": 41}
+{"id": "d2ed0a08929eeab9-1:2625898", "out": {"command": "export EDITOR=nano"}, "tok": 11}
+{"id": "4ebb6e1435dbd167-1:80596546", "out": {"command": "usermod -aG deploy,www-data,docker www-data"}, "tok": 18}
+{"id": "b88e2e5c9b7b96ea-1:40506434", "out": {"command": "groups | grep -q sudo && echo 'sudo: yes' || echo 'sudo: no'"}, "tok": 26}
+{"id": "3097696946d09935-2:92938578", "out": {"command": "wget --mirror --no-parent https://docs.example.com"}, "tok": 17}
+{"id": "5529458f9363c3bc-2:20347633", "out": {"command": "ls $(dirname .config/app/settings.ini)"}, "tok": 15}
+{"id": "b0eae1894ceacc1c-4:71545879", "out": {"command": "tar -czf logs-archive.tar.gz logs/ && tar -tzf logs-archive.tar.gz"}, "tok": 25}
+{"id": "b56acccc65696a11-0:69795382", "out": {"command": "cp -a projects/api-server projects/api-server-backup"}, "tok": 17}
+{"id": "d8e47e910d410355-4:66384253", "out": {"command": "apt-cache show gcc && man git"}, "tok": 13}
+{"id": "b25eb7e0ac9121c5-5:26998933", "out": {"command": "lsblk -D -o NAME,ROTA,LOG-SEC,PHY-SEC,MIN-IO,OPT-IO,MAX-IO,SIZE,TYPE"}, "tok": 40}
+{"id": "2e43f2a5be8e511e-4:30148276", "out": {"command": "tar -czf old-logs-backup.tar.gz logs/old/ && tar -tzf old-logs-backup.tar.gz"}, "tok": 33}
+{"id": "9292cf5fe0096a0b-2:28232939", "out": {"command": "mkdir projects/inventory/scratch && mv projects/inventory/scratch.txt projects/inventory/scratch/ && ls projects/inventory/scratch"}, "tok": 33}
+{"id": "c5a257a693b120a1-2:91663513", "out": {"command": "find Photos/ -name '*.JPG' -exec wc -l {} +"}, "tok": 22}
+{"id": "4432a5e3951a88de-0:37542971", "out": {"command": "export PS1=\"$(whoami)@$(hostname)\""}, "tok": 19}
+{"id": "a2a6613bcb4abaae-2:83819417", "out": {"command": "cd projects/notes-cli && git show HEAD:README.md"}, "tok": 18}
+{"id": "e612aeca0ccccf80-3:90916249", "out": {"command": "echo \"$(date) manual backup checkpoint\" >> logs/app.log && cp -r logs backup-logs"}, "tok": 27}
+{"id": "91afaad168edf045-5:46006992", "out": {"command": "git -C logs init -b staging"}, "tok": 14}
+{"id": "560c6357f7771391-2:21538806", "out": {"command": "type ls"}, "tok": 8}
+{"id": "0356d5283bc6f194-1:54828626", "out": {"command": "cd projects/thesis-code && git status"}, "tok": 14}
+{"id": "62543aa5559a50c5-1:6228056", "out": {"command": "base64 -w 0 projects/api-server/README.md"}, "tok": 19}
+{"id": "a03b2fec87216bdc-1:7217035", "out": {"command": "mkdir old-scripts && mv bin/cleanup.sh old-scripts/"}, "tok": 18}
+{"id": "1365d4d1c429cbd8-5:96454075", "out": {"command": "head -c 100 Downloads/installer-7.1.deb"}, "tok": 21}
+{"id": "42a2d471c8f5f3d4-2:48349684", "out": {"command": "jq '. + {\"production\": \"\"}' data/config.json > data/config.json.tmp && mv data/config.json.tmp data/config.json"}, "tok": 33}
+{"id": "667eb1f5794e37c3-3:63161563", "out": {"command": "man -k quota > ~/Desktop/quota-topics.txt"}, "tok": 18}
+{"id": "a2a6613bcb4abaae-2:26911253", "out": {"command": "git -C projects/notes-cli show HEAD:README.md"}, "tok": 18}
+{"id": "dba85e56961dc2b7-1:26213540", "out": {"command": "date -d '2024-03-15 12:00' +%s"}, "tok": 29}
+{"id": "43ffb429494d7a63-3:16486729", "out": {"command": "wc -c < Documents/notes.txt > notes-length.txt"}, "tok": 18}
+{"id": "b9b15dd1371dcd4d-4:5916799", "out": {"command": "dmesg --time-format iso | grep sda"}, "tok": 17}
+{"id": "42a2d471c8f5f3d4-4:92976421", "out": {"command": "jq --arg author \"admin\" '. + {author: $author}' data/config.json"}, "tok": 24}
+{"id": "8931b7c9c4c623c7-0:85859548", "out": {"command": "mkdir -p Archive && tar --zstd -cf Archive/roadtrip-2023.tar.zst -C Pictures roadtrip-2023"}, "tok": 39}
+{"id": "8ba416c85e853379-0:56525347", "out": {"command": "xxd -l 16 Downloads/photos.zip"}, "tok": 16}
+{"id": "bb467beedcbbaf77-0:54585720", "out": {"command": "sort data/words.txt | uniq -c"}, "tok": 15}
+{"id": "5e0b9c6428b09e46-3:27950439", "out": {"command": "stat Documents/proposal-final.docx"}, "tok": 13}
+{"id": "6cd36e3dbc354900-1:71808105", "out": {"command": "echo $SHELL"}, "tok": 10}
+{"id": "b8895434bce0e9a8-2:99675979", "out": {"command": "cat data/numbers.txt | base64"}, "tok": 15}
+{"id": "6eafc29d9aa69cef-2:31170593", "out": {"command": "grep 'deploy' logs/deploy.log > logs/deploy.log.tmp && mv logs/deploy.log.tmp logs/deploy.log && chmod 644 logs/deploy.log"}, "tok": 41}
+{"id": "974370264f6b90ea-4:31208491", "out": {"command": "cp -i Photos/concert-2024/*.JPG Desktop/"}, "tok": 22}
+{"id": "81039f6649c43937-1:82160664", "out": {"command": "echo \"scale=10; 5/3\" | bc"}, "tok": 20}
+{"id": "4d804a6a7ad9b921-2:41538089", "out": {"command": "echo 'umask 077' >> ~/.bashrc && umask 077"}, "tok": 26}
+{"id": "530312b46ea7e441-2:32268183", "out": {"command": "xxd -l 64 Documents/secret-harbor.txt"}, "tok": 20}
+{"id": "5f1305a5a86ca8bc-1:31596511", "out": {"command": "mkdir -p extracted-delta && tar -xzf Downloads/archive-delta.tar.gz -C extracted-delta && ls extracted-delta/"}, "tok": 34}
+{"id": "4c8e15c16c2afe34-3:13212791", "out": {"command": "whatis -r 'encrypt'"}, "tok": 13}
+{"id": "8e0f34ee0fd74ce0-1:66814634", "out": {"command": "cp logs/nginx.log logs/nginx.log.bak && gzip logs/*.log"}, "tok": 20}
+{"id": "9ae9ecbddf4b3578-4:39144108", "out": {"command": "cut -d',' -f1 data/numbers.txt | sort | uniq -c | sort -nr | head -10"}, "tok": 32}
+{"id": "191cdf70ac9144c7-3:4339254", "out": {"command": "ssh -J ec2-user@cache.local redis@api.example.org"}, "tok": 19}
+{"id": "5cd7eac45d38117a-1:20506469", "out": {"command": "git -C projects/thesis-code diff HEAD"}, "tok": 15}
+{"id": "7cbf90138e9b57fb-2:47761893", "out": {"command": "ssh -t maria@web-server1 df -h"}, "tok": 17}
+{"id": "cda92985b4b977e1-0:26192158", "out": {"command": "stat data/words.txt"}, "tok": 11}
+{"id": "eb7601e45d924ec9-4:1685461", "out": {"command": "tar -czf old-logs.tar.gz -C logs/old . && tail -n 5 logs/backup.log"}, "tok": 31}
+{"id": "446c770ba06c58dd-3:93008462", "out": {"command": "cd projects/inventory && git status -v"}, "tok": 15}
+{"id": "90241dca3308cdfe-0:81286070", "out": {"command": "sort -n data/numbers.txt"}, "tok": 13}
+{"id": "edae79b1f6b353ca-0:48485238", "out": {"command": "sed -i 's/TODO/FIXED/g' docs/notes.txt"}, "tok": 22}
+{"id": "4e820471439eead0-5:76545673", "out": {"command": "strings Downloads/dataset.zip | awk 'length > 10'"}, "tok": 20}
+{"id": "fa995faa0ca83357-5:27660054", "out": {"command": "mkdir -m 777 Documents/old/backup-2026"}, "tok": 23}
+{"id": "55d2a445f16191fd-2:65947111", "out": {"command": "head -c 150 Downloads/video-summit.mp4"}, "tok": 19}
+{"id": "8a63b9292163ee47-3:34554420", "out": {"command": "base64 data/config.json > data/config.json.b64 && cat data/config.json.b64"}, "tok": 27}
+{"id": "ad2eb09794a6cacd-2:43104406", "out": {"command": "wc -l logs/nginx.log.1 logs/nginx.log"}, "tok": 17}
+{"id": "f3d1e21e80d9b71f-1:69264463", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "2c26a9f20e16279f-1:34721769", "out": {"command": "whoami"}, "tok": 8}
+{"id": "f31546fa0f0bf3c9-2:91475193", "out": {"command": "du -cb logs/* | tail -1 | awk '{print $1}' > total-logs-size.txt && cat total-logs-size.txt"}, "tok": 35}
+{"id": "f8dfcafbd164c570-0:10941184", "out": {"command": "sort data/words.txt"}, "tok": 11}
+{"id": "c97bcc767010e559-4:65966106", "out": {"command": "sort data/words.txt | uniq -i"}, "tok": 15}
+{"id": "8c6583a31a1fb049-1:68121936", "out": {"command": "touch logs/app-2026.log logs/deploy-2026.log logs/nginx-2026.log"}, "tok": 32}
+{"id": "972b95522a7d08e2-4:54840086", "out": {"command": "cat logs/nginx.log.1 logs/nginx.log > logs/old/nginx-combined.log"}, "tok": 24}
+{"id": "6503675db585a5b0-2:96940858", "out": {"command": "cd .."}, "tok": 8}
+{"id": "c8bd7c71ff49ee01-4:23076864", "out": {"command": "grep -v 'zzz' data/words.txt"}, "tok": 17}
+{"id": "328ea6607520cb9f-2:37954222", "out": {"command": "unzip -l Downloads/dataset.zip"}, "tok": 14}
+{"id": "8296fe537907d84f-1:35987008", "out": {"command": "du -sh Downloads/*"}, "tok": 11}
+{"id": "a608852a30b51b6a-4:10771508", "out": {"command": "xxd -s 1000 -l 64 logs/app.log"}, "tok": 23}
+{"id": "aab28f94868bece1-1:5513331:nf", "out": {"command": "grep -c . projects/inventory/src/quartz.c"}, "tok": 17}
+{"id": "b06384fdda37e4f4-3:97869551", "out": {"command": "unzip Downloads/dataset.zip -d dataset-unzipped && ls -R dataset-unzipped"}, "tok": 26}
+{"id": "d3eddaaf045fdfac-2:32427348", "out": {"command": "mkdir -p Desktop/Travel\\ Plans && mv Documents/travel-plan-draft.docx Desktop/Travel\\ Plans/"}, "tok": 30}
+{"id": "8747e1bb7df3a47d-3:36341831", "out": {"command": "mkdir extracted && unzip Downloads/dataset.zip -d extracted && ls -R extracted"}, "tok": 22}
+{"id": "d4c912709b225218-5:71301465", "out": {"command": "mkdir empty-folder/child-app && umask 077"}, "tok": 19}
+{"id": "5ac7d34cdb024f87-0:15893186", "out": {"command": "cd projects/notes-cli && git init"}, "tok": 14}
+{"id": "dba85e56961dc2b7-5:68821337", "out": {"command": "date +%V"}, "tok": 9}
+{"id": "0a3a026fd9f4c0f1-1:22145788", "out": {"command": "cat -n data/words.txt"}, "tok": 13}
+{"id": "537ddc37a00322f5-5:4038643", "out": {"command": "jq '[.name, .version]' data/config.json"}, "tok": 17}
+{"id": "3c5fbac765526b38-0:51825119", "out": {"ask": "I don't have access to a calendar output or the current date in this environment. Could you tell me the current month and year, or paste the calendar output you're referring to?"}, "tok": 43}
+{"id": "9785122e42cc3ecd-2:82535575", "out": {"command": "touch empty-folder/notes.txt"}, "tok": 12}
+{"id": "ec2cc109c25e09ed-3:56878554", "out": {"command": "mkdir pdf-collection && mv Downloads/*.pdf pdf-collection/"}, "tok": 17}
+{"id": "b44f4d421db6f5a6-2:82910511", "out": {"command": "xxd -l 32 -c 16 Downloads/pepper.iso"}, "tok": 23}
+{"id": "f98a7c876e255664-4:1560930", "out": {"command": "jq 'del(.debug)' data/config.json"}, "tok": 15}
+{"id": "937b62563e68ad00-0:88221725", "out": {"command": "cd Documents"}, "tok": 8}
+{"id": "0a023d666c217d45-1:38327955", "out": {"command": "echo \"scale=10; 1000/7\" | bc"}, "tok": 23}
+{"id": "f722db73c27b89df-1:19453877", "out": {"command": "ps -p $$ -o comm="}, "tok": 14}
+{"id": "ff536783f526fdce-1:29204267", "out": {"command": "ps -ef --forest && whoami"}, "tok": 14}
+{"id": "f3d4bd21b9b758d4-0:51854396", "out": {"command": "which python3"}, "tok": 9}
+{"id": "ef35bf0de1c66071-3:461696", "out": {"command": "cd projects/blog && git log --follow -p README.md"}, "tok": 18}
+{"id": "b01d2223fa758a37-3:75236286", "out": {"command": "grep -r \"timeout\" logs/"}, "tok": 14}
+{"id": "b517a9dea3217bbf-1:51416451", "out": {"command": "cat -A data/config.json"}, "tok": 12}
+{"id": "a6180db715368ce5-3:17652451", "out": {"command": "mkdir downloads-archive && mv Downloads/dataset.zip downloads-archive/"}, "tok": 18}
+{"id": "272d00b20e2e9879-3:46355984", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && mv logs/deploy.log logs/deploy.log.old"}, "tok": 28}
+{"id": "f19dec9577df63aa-1:85179385", "out": {"command": "lscpu --json > data/cpu-info.json"}, "tok": 16}
+{"id": "5aefa9275f5aec1d-4:46256249", "out": {"command": "groups | wc -w"}, "tok": 11}
+{"id": "df7cd83ce33aeade-1:95800299", "out": {"command": "uptime -p"}, "tok": 9}
+{"id": "9bb66c664e8ec829-0:29484896", "out": {"command": "whoami"}, "tok": 8}
+{"id": "f2f6ffce12069440-4:12618754", "out": {"command": "mkdir -m 777 shared-space"}, "tok": 15}
+{"id": "c12564742ecaf0bf-2:88447165", "out": {"command": "man -k \"file search\""}, "tok": 13}
+{"id": "2b70840cc036d96a-1:96463357", "out": {"command": "stat -c '%n: %s bytes' Downloads/video-summit.mp4 Downloads/comet.iso"}, "tok": 26}
+{"id": "8931b7c9c4c623c7-0:61955311", "out": {"command": "mkdir -p ~/Archive && tar --zstd -cf ~/Archive/roadtrip-2023.tar.zst -C ~/Pictures/roadtrip-2023 ."}, "tok": 44}
+{"id": "fb5e0324a08e67cf-0:12595198", "out": {"command": "cd projects/api-server && git log"}, "tok": 13}
+{"id": "f2226cf753889cab-0:22066723", "out": {"command": "sudo userdel -r bob"}, "tok": 12}
+{"id": "ac8cef5d2ac95715-3:89604168", "out": {"command": "mkdir -p old-logs && mv logs/old/* old-logs/ && python3 -m json.tool data/config.json"}, "tok": 32}
+{"id": "5e0b9c6428b09e46-0:20070361", "out": {"command": "wc -c data/numbers.txt"}, "tok": 13}
+{"id": "2fc47de9e6bd5e4f-4:41791217", "out": {"command": "mkdir archive && mv Photos/hiking-2026 archive/ && ls archive/hiking-2026"}, "tok": 30}
+{"id": "7dd5dadd4f88b262-2:52483365", "out": {"command": "du -b Downloads/* | sort -rn | head -3 > Desktop/top-downloads.txt"}, "tok": 25}
+{"id": "cbbaf7b662ce7ac7-0:30071112", "out": {"command": "seq 10 | tr '\\n' '+' | sed 's/+$//' | bc"}, "tok": 25}
+{"id": "cad29e4c6d290516-4:62277073", "out": {"command": "lscpu --json > ~/data/cpu-info.json"}, "tok": 17}
+{"id": "a6c309b8d7097598-5:62029234", "out": {"command": "which jq"}, "tok": 8}
+{"id": "aa9e4789972157bd-4:23786277", "out": {"command": "printf '%02d\\n' {1..30}"}, "tok": 20}
+{"id": "9fe8ebf203e14957-4:67781609", "out": {"command": "groupadd dataeng 2>/dev/null || true"}, "tok": 17}
+{"id": "8a290f3699a9b13d-1:9266874", "out": {"command": "cat -n .config/app/settings.ini"}, "tok": 14}
+{"id": "dc6b931c355a2c09-1:37509731", "out": {"command": "ln docs/copy-of-report.txt docs/old/report-copy.txt"}, "tok": 19}
+{"id": "bde48fa6b6598b7d-1:87886369", "out": {"command": "make -B -C projects/inventory"}, "tok": 14}
+{"id": "846e16a7658aa931-0:50161918", "out": {"command": "sudo mkdir -p /var/snmp3/sys && sudo mount --bind /sys /var/snmp3/sys && sudo mount --make-rprivate /var/snmp3/sys"}, "tok": 42}
+{"id": "ce210f06bd27f263-1:75789074", "out": {"command": "base64 -w 0 data/config.json"}, "tok": 16}
+{"id": "06f22d24f32f1481-1:25647146", "out": {"command": "base64 -w 0 Documents/minutes-v2.md"}, "tok": 19}
+{"id": "7a68039396afc99f-2:39118848", "out": {"command": "lspci -vvv -s 03:00.0"}, "tok": 22}
+{"id": "d48ab895075d395c-2:26561569", "out": {"command": "pushd projects && pushd inventory && ls && popd && popd"}, "tok": 21}
+{"id": "bdfad7a03b79a4b4-5:69796318", "out": {"command": "apropos -l password"}, "tok": 12}
+{"id": "7716f3080397352e-5:45866034", "out": {"command": "file Photos/concert-2025/*"}, "tok": 16}
+{"id": "56b9e77cbc25c05f-4:8522735", "out": {"command": "nice -i -n 10 cat data/numbers.txt | sort"}, "tok": 21}
+{"id": "4f2f61258e3c0542-4:24361416", "out": {"command": "grep -cve '^\\s*$' -e '^\\s*#' projects/blog/lib/quill.py"}, "tok": 28}
+{"id": "651b91d069c481c1-4:32748636", "out": {"command": "mkdir -m 700 Documents/private-archive"}, "tok": 16}
+{"id": "0e87b2634ee7569c-2:85844785", "out": {"command": "dirname Photos/beach-2023/IMG_8107.JPG Photos/beach-2023/IMG_8741.JPG"}, "tok": 39}
+{"id": "946923a7632a96ef-2:68004369", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "74ff7d8718e4468f-5:40905789", "out": {"command": "lsblk -o NAME,MAJ:MIN,SIZE,TYPE,ROTA,ALIGNMENT,MINIO,PHYSSEC,LOGSEC,MOUNTPOINT"}, "tok": 39}
+{"id": "23a0cc303e5f949a-3:75597395", "out": {"command": "mkdir thesis-backup && cp projects/thesis-code/src/*.py thesis-backup/ && ls thesis-backup"}, "tok": 28}
+{"id": "7a70ce8d1860decf-1:25354", "out": {"command": "wget -P . https://releases.ubuntu.com/noble/SHA256SUMS"}, "tok": 26}
+{"id": "5645ff7635ba4bfb-2:80859506", "out": {"command": "uname -s -r -v"}, "tok": 13}
+{"id": "eab1b02b0da08321-1:45740963", "out": {"command": "which -a python3"}, "tok": 11}
+{"id": "0f2ca810dbc8e8d8-2:13906938", "out": {"command": "cp Documents/*.bak Downloads/"}, "tok": 12}
+{"id": "c0dd74aa220a3d54-2:74504697", "out": {"command": "xz -0 -k data/numbers.txt"}, "tok": 15}
+{"id": "8625208cf323df3a-3:49028883", "out": {"command": "unset LANG && env"}, "tok": 10}
+{"id": "d3bdc2bd26eb3c53-4:99438515", "out": {"command": "cp Documents/notes.txt Documents/notes-backup.txt && wc -w Documents/notes.txt"}, "tok": 25}
+{"id": "75c4bd433044b634-0:87494714", "out": {"command": "df -h && tail -n 10 logs/nginx.log"}, "tok": 19}
+{"id": "53db2b1972ee2e36-2:32908323", "out": {"command": "dd if=/dev/urandom of=/tmp/random_key bs=4096 count=1"}, "tok": 27}
+{"id": "97a5cb4f4bb225ca-5:10364801", "out": {"ask": "Do you have sudo privileges to run this command, or should I use sudo in the command?"}, "tok": 25}
+{"id": "637fb0dfb28d3e63-2:62971632", "out": {"command": "nproc && seq 1 8 | xargs -P $(nproc) -I{} echo \"task {}\""}, "tok": 31}
+{"id": "dba85e56961dc2b7-1:78154768", "out": {"command": "date -d \"2024-03-15 12:00\" +%s"}, "tok": 29}
+{"id": "5529458f9363c3bc-3:49441943", "out": {"command": "ls pics/roadtrip-2023/ | wc -l"}, "tok": 21}
+{"id": "dcfba8db41eb5e83-2:48811508", "out": {"command": "tar -czf logs-backup.tar.gz logs/ && md5sum logs-backup.tar.gz"}, "tok": 26}
+{"id": "95afb164dbf9653e-0:70611867", "out": {"command": "cd projects/blog && git checkout -b feature-dark-mode"}, "tok": 17}
+{"id": "cbbaf7b662ce7ac7-4:42342123", "out": {"command": "kill 6030"}, "tok": 12}
+{"id": "cbc7d9dae3f22e24-0:28381822", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "df20359145a63ca3-1:10749698", "out": {"command": "diff -rq projects/notes-cli/lib projects/notes-cli/tests"}, "tok": 19}
+{"id": "92d13511a51d9298-4:28996393", "out": {"command": "jq '{theme, locale}' data/config.json"}, "tok": 15}
+{"id": "3b0af60520e37258-4:34819690", "out": {"command": "date -d yesterday '+%a'"}, "tok": 14}
+{"id": "8d0d36be9296a17b-2:8542713", "out": {"command": "cat logs/app.log logs/app.log.1 > logs/app-combined.log && head logs/app-combined.log"}, "tok": 30}
+{"id": "9754c9f86bd9fb56-4:91030842", "out": {"command": "cp .config/app/settings.ini .config/app/settings.ini.bak && cat .config/app/settings.ini.bak"}, "tok": 28}
+{"id": "f81024c09c7aa5f6-1:97147162", "out": {"command": "split -n 4 Documents/ideas-2024.txt ideas-part-"}, "tok": 23}
+{"id": "c70a068ad84fa37d-2:28465333", "out": {"command": "mkdir backup && mv data/stone.bak backup/ && mv backup/stone.bak backup/stone.txt"}, "tok": 28}
+{"id": "afa69ee00a368c27-1:63062136", "out": {"command": "cat -n data/words.txt"}, "tok": 13}
+{"id": "7716f3080397352e-0:73386050", "out": {"command": "file Downloads/comet.iso"}, "tok": 11}
+{"id": "4c8e15c16c2afe34-3:88840973", "out": {"command": "apropos encrypt"}, "tok": 10}
+{"id": "4d804a6a7ad9b921-0:21280975", "out": {"command": "umask"}, "tok": 8}
+{"id": "6c3dbb74aa5ce9e8-1:52770530", "out": {"command": "echo \"a,b\" | tr ',' '\\n'"}, "tok": 17}
+{"id": "e612aeca0ccccf80-2:54314935", "out": {"command": "mkdir -p old-backups && cp bin/backup.sh old-backups/ && tar -czf old-backups/logs-old.tar.gz -C logs old"}, "tok": 38}
+{"id": "2ede0bffc8e2c5fc-2:42017448", "out": {"command": "git -C projects/api-server log -1 --format=%s"}, "tok": 19}
+{"id": "dd0bbfaebfdba27e-3:37485479", "out": {"command": "pip install requests"}, "tok": 9}
+{"id": "94d6241eb12f30b7-1:86389200", "out": {"command": "rm Documents/empty.txt && echo \"Documents/empty.txt deleted\" && rm projects/thesis-code/scratch.txt && echo \"projects/thesis-code/scratch.txt deleted\""}, "tok": 41}
+{"id": "5c4302e57d6c5d83-1:86930005", "out": {"command": "lscpu | grep -i 'CPU(s):'"}, "tok": 18}
+{"id": "6d36b3c2d6205767-0:43669345", "out": {"command": "who | awk '{print $1}' | xargs -I{} groups {}"}, "tok": 22}
+{"id": "5ac7d34cdb024f87-0:86938330", "out": {"command": "cd projects/notes-cli && git init"}, "tok": 14}
+{"id": "632b2ee683797c44-1:89383404", "out": {"command": "free -m && free -g"}, "tok": 13}
+{"id": "73ebbd89964bc8ed-2:21854271", "out": {"command": "mkdir Photos/extracted && unzip Downloads/photos.zip -d Photos/extracted && find Photos/extracted -type f | wc -l"}, "tok": 35}
+{"id": "c0b67326574e3e46-1:51023599", "out": {"command": "cal --highlight today=$(date +%e) | sed -E \"s/\\b$(date +%-e)\\b/\\x1b[94m$(date +%-e)\\x1b[0m/g\""}, "tok": 56}
+{"id": "03b8859daee2741a-0:17559974", "out": {"command": "md5sum data/config.json"}, "tok": 12}
+{"id": "ec2cc109c25e09ed-0:1108643", "out": {"command": "mkdir -p csv-backups && cp data/*.csv csv-backups/"}, "tok": 21}
+{"id": "170c3427aab95cf2-3:34626251", "out": {"command": "less -p ERROR extracted_data.tsv"}, "tok": 13}
+{"id": "f1bce80276aa8df6-4:36385123", "out": {"command": "cp -r projects/notes-cli notes-cli-clean && rm notes-cli-clean/scratch.txt && rm -rf notes-cli-clean/tests"}, "tok": 32}
+{"id": "e69ccb152e5574ff-3:49335958", "out": {"command": "env -i ls"}, "tok": 10}
+{"id": "8741f9ffa5e5f3a9-2:97993311", "out": {"command": "echo \"$HOME\" >> docs/notes.txt"}, "tok": 15}
+{"id": "91afaad168edf045-1:53498158", "out": {"command": "cd projects/api-server && git init && git branch -m develop"}, "tok": 19}
+{"id": "49c3fbf412af91ec-5:45831099", "out": {"command": "type cd"}, "tok": 8}
+{"id": "4eb47991c31a7379-4:89784971", "out": {"command": "cat -s data/numbers.txt > data/numbers-squeezed.txt"}, "tok": 22}
+{"id": "62c2e36e35663b17-2:28845431", "out": {"command": "which make"}, "tok": 8}
+{"id": "02a4e4f94906d671-0:9164780", "out": {"command": "find . -type f \\( -name '*.js' -o -name '*.sh' \\) -exec cat {} + | wc -l"}, "tok": 36}
+{"id": "3d50728c8d69ca9c-4:54030884", "out": {"command": "cp \"Documents/Journal Draft.txt\" Documents/old/ && gzip \"Documents/old/Journal Draft.txt\""}, "tok": 29}
+{"id": "5c196592b455c533-5:95470624", "out": {"command": "pip install --user htop-monitor"}, "tok": 13}
+{"id": "9754c9f86bd9fb56-0:9894785", "out": {"command": "mv projects/api-server Desktop/ && ls -la Desktop/api-server/"}, "tok": 20}
+{"id": "5529458f9363c3bc-2:62764326", "out": {"command": "ls $(dirname .config/app/settings.ini)"}, "tok": 15}
+{"id": "af7ef334970b5114-0:16351578", "out": {"command": "file Downloads/slides.zip"}, "tok": 11}
+{"id": "50c30be66b1d88ec-2:521759", "out": {"ask": "What is the username for the admin account on 172.16.0.5, and what is the path to the log folder you want to check?"}, "tok": 41}
+{"id": "9607c5a762e3c9b8-3:92055683", "out": {"command": "unalias -a"}, "tok": 10}
+{"id": "209949e409d3c376-2:53428497", "out": {"command": "cp docs/notes.txt docs/old/notes-backup.txt && tail -n 1 docs/old/notes-backup.txt"}, "tok": 33}
+{"id": "10cdba9e9565e6a9-4:9606655", "out": {"ask": "Which history file do you mean — bash (~/.bash_history), zsh (~/.zsh_history), or something else?"}, "tok": 31}
+{"id": "cf50de87aa286d76-2:75413644", "out": {"command": "basename \"$(dirname Photos/concert-2025/IMG_1367.jpg)\""}, "tok": 28}
+{"id": "4a2c72a0fc651502-1:79529394", "out": {"command": "nice sort data/numbers.txt"}, "tok": 12}
+{"id": "65de31d155ce1219-3:4143474", "out": {"command": "scp -i ~/.ssh/id_rsa project.zip deploy@192.168.1.50:/opt/releases/"}, "tok": 33}
+{"id": "8e186df411508e79-3:32101491", "out": {"command": "strings Downloads/installer-6.3.deb | awk 'length >= 6'"}, "tok": 23}
+{"id": "6e2a0580343e952e-4:2264145", "out": {"command": "df -h | grep -vE 'tmpfs|squashfs'"}, "tok": 22}
+{"id": "48655c399b3b3d75-0:27575231", "out": {"command": "grep -i 'error' logs/deploy.log > logs/error-entries.txt && cat logs/error-entries.txt"}, "tok": 29}
+{"id": "600adb5e5be7931a-4:24872994", "out": {"command": "unset HOME_FOLDER WORKSPACE && echo \"HOME_FOLDER=$HOME_FOLDER\" && echo \"WORKSPACE=$WORKSPACE\""}, "tok": 29}
+{"id": "d1f18135994497df-3:28465815", "out": {"command": "du -h --max-depth=2 projects/"}, "tok": 16}
+{"id": "7eafff650fcbf178-10:55267027", "out": {"command": "git clone https://github.com/example/api-server.git api-server-fork"}, "tok": 20}
+{"id": "c119abc3b49b07c0-2:856197", "out": {"command": "cp logs/backup.log backup-current.log && tar -czf backup-current.tar.gz backup-current.log"}, "tok": 26}
+{"id": "c5fa7bf413c27389-1:784069", "out": {"command": "uname -r && cat /etc/os-release"}, "tok": 15}
+{"id": "7b1f50750a5a8254-4:84075511", "out": {"command": "pushd Documents/old && pushd"}, "tok": 14}
+{"id": "209949e409d3c376-0:82539741", "out": {"command": "mkdir -p Desktop/archive-2024 && cp Photos/roadtrip-2025/* Desktop/archive-2024/"}, "tok": 36}
+{"id": "4cc144e7cef595b1-0:93711863", "out": {"command": "cd projects/notes-cli && git init"}, "tok": 14}
+{"id": "9d20c290dd791e4b-0:92814561", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "42c559da88c178bf-5:96615951", "out": {"command": "file -s Downloads/installer-3.6.deb"}, "tok": 17}
+{"id": "ae4b2d230dde88ad-4:75728972", "out": {"command": "sync projects/blog/README.md && sync data/words.txt"}, "tok": 18}
+{"id": "1af4bfde780be469-0:70919624", "out": {"command": "mkdir -p slides && unzip Downloads/slides.zip -d slides && ls slides && rm Downloads/slides.zip"}, "tok": 28}
+{"id": "82ca30384c5990a1-2:83816249", "out": {"command": "find . -name '*lotus*' -type f -exec cat {} +"}, "tok": 22}
+{"id": "02a4e4f94906d671-0:81678310", "out": {"command": "find . -type f \\( -name '*.sh' -o -name '*.js' \\) -exec cat {} + | wc -l"}, "tok": 36}
+{"id": "0bf196a4c9c5eb15-4:94889143", "out": {"command": "rsync -a --sparse --fsum --inplace data/ empty-folder/ && sync"}, "tok": 25}
+{"id": "3e918b51a5db1bfc-3:84709355", "out": {"command": "seq 5 5 30"}, "tok": 14}
+{"id": "6f61601589e86367-5:33054991", "out": {"command": "pip install --user black"}, "tok": 11}
+{"id": "600adb5e5be7931a-1:28139577", "out": {"command": "sed -i '/backup_now/d' ~/.bashrc"}, "tok": 17}
+{"id": "3751cc7936f4c9b9-0:40479425", "out": {"command": "cd projects/inventory && git add README.md && git commit -m 'Update README documentation'"}, "tok": 25}
+{"id": "2dd58ca8f46e0563-5:68546794", "out": {"command": "grep -v '^a' data/words.txt"}, "tok": 16}
+{"id": "29f7cc6f848e8204-3:92648167", "out": {"command": "git -C projects/notes-cli status --short --untracked-files=no"}, "tok": 21}
+{"id": "2b049cb4505ae4fe-3:80574659", "out": {"command": "echo '42 is the answer' | xxd -p"}, "tok": 19}
+{"id": "87e643653b78d128-2:56228411", "out": {"command": "whatis net*"}, "tok": 10}
+{"id": "ec27dddb181159ce-0:21894067", "out": {"ask": "What should \"teh\" be replaced with? (e.g., \"the\")"}, "tok": 22}
+{"id": "b848ac41c4236d16-1:67963882", "out": {"command": "ping -c 2 www.google.com"}, "tok": 14}
+{"id": "2c26a9f20e16279f-5:87103858", "out": {"command": "groups"}, "tok": 7}
+{"id": "e9597ef8723e81e7-1:6644110", "out": {"command": "mkdir -p logs/old/archive && mv logs/old/deploy-2025.log logs/old/worker-2025.log logs/old/archive/"}, "tok": 42}
+{"id": "a866aca7ba78cd80-0:73335841", "out": {"command": "basename video-falcon.mp4 .mp4"}, "tok": 15}
+{"id": "5bfe6995307b8983-1:19558118", "out": {"command": "sort -n data/numbers.txt"}, "tok": 13}
+{"id": "a6c309b8d7097598-0:64842627", "out": {"command": "which python3"}, "tok": 9}
+{"id": "0a023d666c217d45-5:35760142", "out": {"command": "awk '{sum+=$1; n++} END {printf \"%.4f\\n\", sum/n}' data/numbers.txt"}, "tok": 33}
+{"id": "0efed29848e40935-4:28600499", "out": {"command": "md5sum data/breeze_q1.csv data/hazel_2025.csv data/readonly.csv"}, "tok": 28}
+{"id": "c70a068ad84fa37d-2:78077282", "out": {"command": "mkdir backup && mv data/stone.bak backup/stone.txt"}, "tok": 19}
+{"id": "560c6357f7771391-4:11427565", "out": {"command": "file bin/backup.sh"}, "tok": 11}
+{"id": "45435a1eb6749f66-1:50597778", "out": {"command": "touch inventory.gz"}, "tok": 9}
+{"id": "3fa2b60a1a2701d2-0:59285953", "out": {"command": "mkdir -p Documents/backup-2026 && cp data/numbers.txt Documents/backup-2026/ && ls Documents/backup-2026"}, "tok": 42}
+{"id": "70e67e5dbd049a14-0:95524728", "out": {"command": "xxd -l 64 Downloads/slides.zip"}, "tok": 17}
+{"id": "0a3a026fd9f4c0f1-1:64511405", "out": {"command": "cat -n data/words.txt"}, "tok": 13}
+{"id": "af7ef334970b5114-5:50109037", "out": {"command": "file -s Downloads/installer-6.3.deb Downloads/canyon.iso"}, "tok": 21}
+{"id": "b28ad6bbb2cbaefd-0:44265", "out": {"command": "ps auxf"}, "tok": 9}
+{"id": "53a717e28e47c739-5:26079074", "out": {"ask": "What time zone is 6:00 AM in? (e.g., local time, UTC, or a specific time zone like America/New_York)"}, "tok": 38}
+{"id": "879d936b5cc0169a-5:24034659", "out": {"command": "rm data/yarrow.tmp && ls data/"}, "tok": 15}
+{"id": "83ad7dd725bdbdd6-3:90367109", "out": {"command": "wc -l data/words.txt data/numbers.txt > data/line-count-summary.txt && cat data/line-count-summary.txt"}, "tok": 32}
+{"id": "5bfe6995307b8983-1:12710744", "out": {"command": "sort -n data/numbers.txt"}, "tok": 13}
+{"id": "e09013acc7f2833a-0:61595636", "out": {"command": "free -w"}, "tok": 9}
+{"id": "090fa8296529e2f6-3:35321768", "out": {"command": "find Documents -name '*.tmp' -delete"}, "tok": 15}
+{"id": "f6986abc817df4d3-3:36382949", "out": {"command": "find ~ -type f -o -type l | sort"}, "tok": 18}
+{"id": "53db2b1972ee2e36-2:93389742", "out": {"command": "dd if=/dev/urandom of=/tmp/random_key bs=4096 count=1"}, "tok": 27}
+{"id": "6133956a10f05a8b-1:90510975", "out": {"command": "git -C projects/thesis-code status -s"}, "tok": 16}
+{"id": "52147f93defee0b2-2:2605476", "out": {"command": "which -a python3"}, "tok": 11}
+{"id": "d4c912709b225218-2:84420267", "out": {"command": "echo 'umask 077' >> ~/.bashrc && umask 077"}, "tok": 26}
+{"id": "5ed5b07e8c5e8965-1:21732994", "out": {"command": "basename Documents/work/recipe-draft.docx"}, "tok": 15}
+{"id": "09ee0d6812613eec-1:32636031", "out": {"command": "apropos '^net'"}, "tok": 12}
+{"id": "e429f19c3d589f65-3:90564727", "out": {"command": "ps -eo comm= | head -10 | xargs -I{} which {} | xargs -I{} dirname {} | sort -u | xargs ls -d"}, "tok": 42}
+{"id": "6503675db585a5b0-0:438569", "out": {"command": "watch -c -n 1 bash -c 'cd ~/projects/thesis-code && python -m unittest discover -s tests'"}, "tok": 33}
+{"id": "320f79cfd692f73d-1:6791687", "out": {"command": "mkdir Downloads/images && mv Downloads/anchor.iso Downloads/images/"}, "tok": 18}
+{"id": "9c8613f853314a0e-4:65641542", "out": {"command": "ssh -J office@192.168.1.1 maria@10.0.2.15"}, "tok": 33}
+{"id": "d4a9cd2ec9f4380b-5:98020761", "out": {"command": "sudo systemctl stop fail2ban && sudo rm -rf /var/lib/fail2ban/ && sudo systemctl start fail2ban"}, "tok": 32}
+{"id": "0792d80d77687fcb-3:63770491", "out": {"command": "unset TEMPDIR LOGDIR"}, "tok": 11}
+{"id": "862683b9c9ff00ef-1:2682295", "out": {"command": "cd projects/inventory && git checkout -b feature-auth"}, "tok": 17}
+{"id": "fd1b11652f6a5b79-0:34011080", "out": {"command": "cd projects/thesis-code && git log"}, "tok": 14}
+{"id": "cda92985b4b977e1-0:53921161", "out": {"command": "stat data/words.txt"}, "tok": 11}
+{"id": "1e3ce5c199b63588-3:73921186", "out": {"command": "free -h --si"}, "tok": 11}
+{"id": "b47ef9db01a084c6-0:61001477", "out": {"command": "sha256sum logs/backup.log logs/deploy.log"}, "tok": 19}
+{"id": "fd6c4799648000ce-0:74627895", "out": {"command": "cd projects/thesis-code && git rebase feature/login"}, "tok": 17}
+{"id": "dd0bbfaebfdba27e-10:20409926", "out": {"command": "ls -la Documents/ > documents-listing.txt"}, "tok": 16}
+{"id": "6c6b8d22850aaab8-2:55011859", "out": {"command": "du -ah Documents/"}, "tok": 11}
+{"id": "9bb66c664e8ec829-2:5355028", "out": {"command": "id -gn"}, "tok": 9}
+{"id": "68f2bd9ef530f486-3:13211551", "out": {"command": "umask 022 && cd projects/notes-cli && git init && git add lib/*.c"}, "tok": 27}
+{"id": "e3ecf07893411d09-2:13895636", "out": {"command": "kill -SIGHUP 1234"}, "tok": 16}
+{"id": "4f3f15fdee253cf3-1:3654543", "out": {"command": "kill 4821"}, "tok": 12}
+{"id": "1f005d98a19d457e-5:12407130", "out": {"command": "cd logs/old"}, "tok": 10}
+{"id": "cc2fa160cfb0d025-5:89009803", "out": {"command": "find Pictures/wedding-2026 -printf '%P\\0'"}, "tok": 23}
+{"id": "0c3eb4a0946d6808-1:38904864", "out": {"command": "(crontab -l 2>/dev/null; echo '0 6 * * * /home/maria/backup.sh') | crontab -"}, "tok": 38}
+{"id": "c46864dcba859fbb-2:77813821", "out": {"command": "cp logs/backup.log logs/backup.log.bak && tail -n 5 logs/backup.log"}, "tok": 27}
+{"id": "eecf79120a4dabfe-3:49288325", "out": {"command": "sha256sum data/*"}, "tok": 13}
+{"id": "3bcc634f73801cf4-4:27960344", "out": {"command": "sed -i \"/^\\[app\\]/a checked_at=$(date +%Y-%m-%d)\" .config/app/settings.ini"}, "tok": 35}
+{"id": "f63fc41ee7688fb1-3:57607112", "out": {"command": "id -u"}, "tok": 9}
+{"id": "f616a3cd780f7f69-4:42411103", "out": {"command": "tar -czf ~/inventory-build.tar.gz -C ~/projects/inventory build && mkdir -p ~/build-restored && tar -xzf ~/inventory-build.tar.gz -C ~/build-restored --strip-components=1 && diff -r ~/projects/inventory/build ~/build-restored"}, "tok": 64}
+{"id": "bd99449c22e0ffa5-1:23738811", "out": {"command": "stat -c '%a %n' bin/cleanup.sh"}, "tok": 18}
+{"id": "62c2e36e35663b17-1:28351558", "out": {"command": "which -a python3"}, "tok": 11}
+{"id": "3cfe1c2e8a7d3df3-5:73711878", "out": {"command": "ps aux --sort=-%mem"}, "tok": 13}
+{"id": "4efecc45a11bd8b1-4:33813629", "out": {"command": "cd projects/api-server && make CC=clang"}, "tok": 15}
+{"id": "16d5e8a4151bb710-4:10458889", "out": {"ask": "Which disks do you want to check? Please provide the device names (e.g., /dev/sda, /dev/nvme0n1) or tell me if you want to check all detected disks."}, "tok": 49}
+{"id": "dcfba8db41eb5e83-0:85192545", "out": {"command": "md5sum \"Downloads/resume (1).pdf\" && cp \"Downloads/resume (1).pdf\" Documents/resume-backup.pdf"}, "tok": 35}
+{"id": "b08c2d12da0d793e-5:14679225", "out": {"command": "dig example.com ANY +tcp"}, "tok": 12}
+{"id": "65de31d155ce1219-3:66532468", "out": {"ask": "What's the username on 192.168.1.50? You mentioned the deploy user and your id_rsa key, but I need to confirm — is the remote username 'deploy' or something else?"}, "tok": 53}
+{"id": "366762f2a62cfe02-1:78756371", "out": {"command": "hexdump -v Downloads/canyon.iso > canyon-hex.txt"}, "tok": 19}
+{"id": "5b2e3c0e37fe6e41-5:34144930", "out": {"command": "find . -maxdepth 1 -printf '%f\\t%s\\t%TY-%Tm-%Td %TH:%TM\\n' | sort -t$'\\t' -k1,1 | { IFS=$'\\t'; echo -e \"Name\\tSize\\tModified\"; cat; }"}, "tok": 75}
+{"id": "cfdbde5d96a746e6-2:13240586", "out": {"command": "cd Documents && zip thesis-2025.zip thesis-2025.txt"}, "tok": 24}
+{"id": "778844c7c191f73c-0:7801174", "out": {"command": "mkdir -p Documents/intake Documents/archive"}, "tok": 14}
+{"id": "79d9a47fae453a4f-4:53129869", "out": {"command": "md5sum Downloads/photos.zip"}, "tok": 12}
+{"id": "49c3fbf412af91ec-2:80592962", "out": {"command": "which git"}, "tok": 8}
+{"id": "c0dd74aa220a3d54-2:50315830", "out": {"command": "xz -0 -k data/numbers.txt"}, "tok": 15}
+{"id": "8d0d36be9296a17b-3:23106746", "out": {"command": "cp docs/thesis-v2.pdf Downloads/ && tail -n 3 docs/notes.txt"}, "tok": 25}
+{"id": "7cc020d2c86dc741-0:28493639", "out": {"command": "ssh -o ServerAliveInterval=60 myname@myhost.com"}, "tok": 21}
+{"id": "099f0ce8fa69b220-2:32100264", "out": {"command": "cut -d',' -f1 data/lantern_q1.csv > data/lantern-names.txt && wc -l data/lantern-names.txt"}, "tok": 37}
+{"id": "dd040066c5be4df1-5:82502807", "out": {"command": "file docs/secret-indigo.txt"}, "tok": 13}
+{"id": "8a290f3699a9b13d-3:80626348", "out": {"command": "mkdir -p empty-folder/directory{1..3}/subdirectory{1..3}/subsubdirectory{1..2}"}, "tok": 33}
+{"id": "5a6d1f9c957466d3-1:67325874", "out": {"command": "sort data/words.txt | uniq -c"}, "tok": 15}
+{"id": "ba1ef02fa8de449f-0:41098310", "out": {"command": "cd projects/api-server && git log --oneline -2 && git diff --stat HEAD~1 HEAD"}, "tok": 27}
+{"id": "f3d7d151683822cd-3:45164709", "out": {"command": "cd projects/notes-cli && git diff --cached -p"}, "tok": 18}
+{"id": "d7c0dca19d4e7259-2:88767177", "out": {"command": "cd projects/blog && git fetch --prune"}, "tok": 15}
+{"id": "fd6c4799648000ce-1:94838418", "out": {"command": "cd projects/thesis-code && git rebase -i HEAD~4"}, "tok": 20}
+{"id": "bc3feb014c6e1ad9-4:23422500", "out": {"command": "wc -l Documents/*.txt"}, "tok": 12}
+{"id": "0e87b2634ee7569c-2:13031942", "out": {"command": "dirname Photos/beach-2023/IMG_8107.JPG Photos/beach-2023/IMG_8741.JPG"}, "tok": 39}
+{"id": "d2ed0a08929eeab9-0:61771635", "out": {"command": "echo 'export PATH=\"$PATH:$HOME/bin\"' >> ~/.bashrc && source ~/.bashrc"}, "tok": 26}
+{"id": "090fa8296529e2f6-3:18381968", "out": {"command": "find Documents/ -name \"*.tmp\" -delete"}, "tok": 17}
+{"id": "6f3da5792eb22de1-0:92477195", "out": {"command": "export JAVA_HOME=/usr/lib/jvm"}, "tok": 14}
+{"id": "a6c309b8d7097598-4:36579737", "out": {"command": "find / -type f -name 'docker*' -perm -111 2>/dev/null"}, "tok": 27}
+{"id": "bd99449c22e0ffa5-4:40704028", "out": {"command": "stat logs/app.log"}, "tok": 10}
+{"id": "c7f701c9da3a6cae-5:12041048", "out": {"command": "echo $((2**64))"}, "tok": 14}
+{"id": "aad35e24c7266c60-3:79588303", "out": {"command": "tar -xzf Downloads/export-garnet.tar.gz"}, "tok": 17}
+{"id": "9eca94feb644c4af-2:56412623", "out": {"command": "history -c"}, "tok": 9}
+{"id": "afe730a97f97223b-11:96890493", "out": {"command": "find . -maxdepth 1 -mtime -7"}, "tok": 17}
+{"id": "c678088795bbb4d1-4:85873527", "out": {"command": "which gcc"}, "tok": 8}
+{"id": "4cc144e7cef595b1-3:19722106", "out": {"command": "git -C data init --object-format=sha256"}, "tok": 19}
+{"id": "b5c52a54450e7bff-3:72673591", "out": {"command": "less backup.log"}, "tok": 9}
+{"id": "8e186df411508e79-3:70440885", "out": {"command": "strings -n 6 Downloads/installer-6.3.deb | grep -i 'package description'"}, "tok": 27}
+{"id": "5a3f6dc64b4ef4be-0:82179220", "out": {"command": "rmdir empty-folder"}, "tok": 10}
+{"id": "500f20de527c0af3-0:33166794", "out": {"command": "seq 1 100 > data/numbers-1-to-100.txt"}, "tok": 25}
+{"id": "6503675db585a5b0-2:38366246", "out": {"command": "cd .."}, "tok": 8}
+{"id": "addf4a54d5476c1d-4:42504298", "out": {"command": "cd projects/notes-cli && git commit -e -m 'merge staging'"}, "tok": 22}
+{"id": "a84724bda80f324c-1:87817983", "out": {"command": "head -c 500 data/nectar_q1.csv"}, "tok": 20}
+{"id": "3d03a914c8640ca1-3:47504682", "out": {"command": "cp -a Pictures Documents/backup-pictures && sync"}, "tok": 17}
+{"id": "2b6c315865285221-0:10087936", "out": {"command": "sha256sum data/config.json"}, "tok": 14}
+{"id": "f410953851634bfd-4:2307074", "out": {"command": "which tar"}, "tok": 8}
+{"id": "3d8d3df0b40a4219-0:83149765", "out": {"command": "df -h . | awk 'NR==2 {print $5}'"}, "tok": 21}
+{"id": "7eafff650fcbf178-1:31225359", "out": {"command": "sort -n data/numbers.txt"}, "tok": 13}
+{"id": "659e9375860b0f62-3:730741", "out": {"command": "ps aux | grep apache"}, "tok": 11}
+{"id": "1abf4f4432905201-4:27805534", "out": {"command": "cp Documents/thesis-2025.txt Documents/old/thesis-2025-backup.txt && ls Documents/old/thesis-2025-backup.txt"}, "tok": 44}
+{"id": "79d9a47fae453a4f-3:17632709", "out": {"ask": "Do you want to switch to root with `su -` (requires root's password) or `sudo -i` (requires your own sudo password)?"}, "tok": 38}
+{"id": "b1e9203b3c8710c8-0:89461860", "out": {"command": "od -A n -t d2 -N2 /dev/random | tr -d ' '"}, "tok": 26}
+{"id": "3b8a92c0462fa9f0-0:52565958", "out": {"command": "split -n 10 -d data/words.txt data/words_part_"}, "tok": 23}
+{"id": "20f1ebda31ef9084-4:10470102", "out": {"command": "touch Documents/meeting-notes.txt"}, "tok": 12}
+{"id": "73ebbd89964bc8ed-4:75253787", "out": {"command": "mkdir -p Photos/shared && cp Photos/hiking-2026/* Photos/shared/ && rm -rf Photos/hiking-2026"}, "tok": 37}
+{"id": "bd99449c22e0ffa5-1:7216591", "out": {"command": "stat -c '%a %n' bin/cleanup.sh"}, "tok": 18}
+{"id": "16d5e8a4151bb710-4:61170479", "out": {"command": "lsblk -o NAME,MAJ:MIN,SIZE,TYPE,ROTA,LOGICAL,PHYSICAL,MINIO,ALIGNMENT"}, "tok": 36}
+{"id": "0c99cd7c960df948-1:56981198", "out": {"command": "cat data/canyon_q3.csv data/walnut_q1.csv > data/combined_q3q1.csv"}, "tok": 29}
+{"id": "90241dca3308cdfe-2:26232317", "out": {"command": "sort -u data/words.txt > data/sorted-words.txt"}, "tok": 20}
+{"id": "71d827d586221a82-3:67748438", "out": {"command": "printf 'hello world' | md5sum"}, "tok": 15}
+{"id": "4efecc45a11bd8b1-4:24991753", "out": {"command": "make -C projects/api-server CC=clang"}, "tok": 15}
+{"id": "eb7601e45d924ec9-1:10033943:nf", "out": {"command": "cp logs/deploy.log deploy.txt.bak && tail -n 5 deploy.txt.bak"}, "tok": 25}
+{"id": "f6986abc817df4d3-3:22369354", "out": {"command": "realpath *"}, "tok": 9}
+{"id": "07323963e28fafc8-1:79974518", "out": {"command": "ls -la"}, "tok": 9}
+{"id": "635f5d739cb917a1-5:56714946", "out": {"command": "socat TCP-LISTEN:8080,fork TCP:example.com:80"}, "tok": 26}
+{"id": "8d7bfe922166c690-2:64988578", "out": {"command": "cd projects/inventory && git merge release-v2"}, "tok": 16}
+{"id": "06f22d24f32f1481-3:5989593", "out": {"command": "base64 Documents/notes.txt"}, "tok": 13}
+{"id": "1076b6b32a57c326-5:42786871:nf", "out": {"command": "cd projects/notes-cli && git checkout main -- README.md"}, "tok": 18}
+{"id": "77ddf1fa4e1ac228-1:82564878", "out": {"command": "head -n 5 logs/app.log && basename logs"}, "tok": 17}
+{"id": "dbf178d1990c7ff7-0:49839119", "out": {"command": "mkdir -p Documents/Reports && cp Documents/checklist-2024.txt Documents/Reports/ && cat Documents/Reports/checklist-2024.txt"}, "tok": 40}
+{"id": "85b6f08bd3272ddd-2:41000492", "out": {"command": "tar cf - . | tar tf -"}, "tok": 14}
+{"id": "f644e31fc2f2ff70-1:11301390", "out": {"command": "strings -n 8 projects/thesis-code/build/output.o"}, "tok": 18}
+{"id": "d7ad0712d7bff78e-1:87553094", "out": {"command": "split -l 100000 -d -a 4 logs/cron.log part."}, "tok": 28}
+{"id": "bc3feb014c6e1ad9-1:62124858", "out": {"command": "find logs/ -maxdepth 1 -name '*.log'"}, "tok": 19}
+{"id": "969e0c34f30a0cfc-1:78198744", "out": {"command": "git -C projects/notes-cli add README.md"}, "tok": 16}
+{"id": "29f7cc6f848e8204-3:22979550", "out": {"command": "git -C projects/notes-cli status --short --untracked-files=no"}, "tok": 21}
+{"id": "3984cc4653ed3163-4:64111314", "out": {"command": "sync"}, "tok": 7}
+{"id": "6856ed1c7e24f512-5:14596495", "out": {"command": "unzip -q Downloads/dataset.zip -d empty-folder"}, "tok": 18}
+{"id": "de27d70b57e36e15-3:84044677", "out": {"command": "git clone --no-checkout projects/blog blog-skeleton"}, "tok": 17}
+{"id": "0222b4c0bd61ed54-4:73176450", "out": {"command": "sudo groupadd -r cron-jobs"}, "tok": 14}
+{"id": "dba85e56961dc2b7-1:45601411", "out": {"command": "date -d '2024-03-15 12:00' +%s"}, "tok": 29}
+{"id": "434483671b38a6b6-4:22424440", "out": {"command": "tar -tzvf Downloads/backup-raven.tar.gz"}, "tok": 17}
+{"id": "bea672d16461c565-1:94165558", "out": {"command": "rm -rf projects/thesis-code/build"}, "tok": 14}
+{"id": "19543983d75d7054-3:33464240", "out": {"command": "ls /usr/bin/gcc*"}, "tok": 12}
+{"id": "0a0627e8ef8b71c6-0:40196203", "out": {"command": "find ~ -name '*.gz' | wc -l"}, "tok": 17}
+{"id": "7c999d25b7a0313e-2:92435527", "out": {"command": "zip -r logs-archives.zip logs/ && mv logs-archives.zip Documents/"}, "tok": 23}
+{"id": "edae79b1f6b353ca-5:25566999", "out": {"command": "sed 's/old/new/g; s/draft/final/g' docs/Contract\\ Final.txt"}, "tok": 27}
+{"id": "ec30e8f242a4f357-1:70484540", "out": {"command": "cd projects/api-server && git add -A && git commit -m 'refactor modules'"}, "tok": 25}
+{"id": "51bf7bc49ea6a8ac-0:84301670", "out": {"command": "tr '[:lower:]' '[:upper:]' < data/numbers.txt"}, "tok": 22}
+{"id": "dba85e56961dc2b7-0:1675328", "out": {"command": "date"}, "tok": 7}
+{"id": "280383afe6a1cdf3-5:39551061", "out": {"command": "lsusb | grep -i video"}, "tok": 13}
+{"id": "64cf62a706d2923c-2:23062819", "out": {"command": "man -k '^tar'"}, "tok": 12}
+{"id": "a638d10ce19755f7-0:72474619", "out": {"command": "grep -rn \"TODO\" Documents/"}, "tok": 14}
+{"id": "fa676f0e35fde362-4:5528581", "out": {"command": "grep -i 'error' logs/worker.log logs/deploy.log > /tmp/errors.log && cat /tmp/errors.log"}, "tok": 31}
+{"id": "2d921f33fe6d731a-5:97664212", "out": {"command": "echo \"export-garnet.tar.gz\" | sed 's/\\.gz$//'"}, "tok": 24}
+{"id": "e2614ba936c5dddb-1:64271863", "out": {"command": "tail -n 5 logs/deploy.log"}, "tok": 15}
+{"id": "2b70840cc036d96a-4:19152261", "out": {"command": "ls -l logs/cron.log"}, "tok": 13}
+{"id": "c64f774d44190729-0:5928173", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "3751cc7936f4c9b9-1:1281404", "out": {"command": "cd projects/inventory && git add -A && git commit -m \"Weekly progress update\""}, "tok": 25}
+{"id": "8af8a0a578bf293d-1:81264809", "out": {"command": "cd projects/inventory && git remote add origin https://github.com/user/inventory.git"}, "tok": 23}
+{"id": "f410953851634bfd-0:45935133", "out": {"command": "which python3"}, "tok": 9}
+{"id": "7a70ce8d1860decf-5:81087735", "out": {"command": "curl -X POST -d \"name=bob&age=20\" https://example.com/form"}, "tok": 27}
+{"id": "96a8c6ceb88a6f17-4:50898230", "out": {"command": "cd projects/blog && git log --stat --since='3 days ago'"}, "tok": 21}
+{"id": "f616a3cd780f7f69-4:36712532", "out": {"command": "tar -czf ~/build-artifacts.tar.gz -C projects/inventory build && mkdir -p ~/build-restored && tar -xzf ~/build-artifacts.tar.gz -C ~/build-restored && ls ~/build-restored/build"}, "tok": 54}
+{"id": "c119abc3b49b07c0-2:50975014", "out": {"command": "cp logs/backup.log logs/backup-current.log && tar -czf logs/backup-current.tar.gz -C logs backup-current.log"}, "tok": 33}
+{"id": "8296fe537907d84f-2:6358431", "out": {"command": "du -ch Pictures/wedding-2025/*.jpg | tail -1"}, "tok": 24}
+{"id": "b848ac41c4236d16-1:82630833", "out": {"command": "ping -c 2 www.google.com"}, "tok": 14}
+{"id": "8d0d36be9296a17b-4:31339380", "out": {"command": "mkdir -p projects/new-service && git -C projects/new-service init && git -C projects/new-service status"}, "tok": 28}
+{"id": "3768ba789eee5c05-6:62904451", "out": {"command": "cp -r projects/thesis-code Desktop/thesis-code-backup"}, "tok": 19}
+{"id": "3d8cd69562e2ed29-4:74097834", "out": {"command": "read -p 'Press any key to continue...' -n1 key"}, "tok": 20}
+{"id": "6133956a10f05a8b-3:46699611", "out": {"command": "git -C projects/thesis-code stash list | wc -l"}, "tok": 19}
+{"id": "3a8d6d5cde0c4876-2:19818335", "out": {"command": "wc -w Documents/*.txt && for f in Documents/*.txt; do echo \"--- $f ---\"; head -n1 \"$f\"; done"}, "tok": 38}
+{"id": "a03b2fec87216bdc-3:63016686", "out": {"command": "mkdir archive-photos && mv Photos/skiing-2024 archive-photos/"}, "tok": 25}
+{"id": "3b0af60520e37258-4:66977409", "out": {"command": "date -d yesterday '+%a %F'"}, "tok": 16}
+{"id": "4a2c72a0fc651502-5:26073751", "out": {"command": "nice -n 5 tr ' ' '\\n' < data/words.txt | sort | uniq -c | sort -rn"}, "tok": 32}
+{"id": "be5c708305bf88b8-5:38458205", "out": {"command": "journalctl --since '30 min ago'"}, "tok": 16}
+{"id": "3b1ba1b5010625d7-3:38464354", "out": {"command": "mkdir scratchpad && git init scratchpad"}, "tok": 14}
+{"id": "e69ccb152e5574ff-4:5791462", "out": {"command": "env -u HOME ls"}, "tok": 11}
+{"id": "7efe677d479ecc72-1:32425677", "out": {"command": "echo $((42 * 17)) > calculation.txt && cat calculation.txt"}, "tok": 23}
+{"id": "c12564742ecaf0bf-2:39950747", "out": {"command": "man -k file | grep -i search"}, "tok": 15}
+{"id": "2d625fc752d490e9-1:21065020", "out": {"command": "id -nG > data/groups.txt"}, "tok": 14}
+{"id": "c7f701c9da3a6cae-0:90658127", "out": {"command": "echo $((145 * 32 + 7))"}, "tok": 20}
+{"id": "cf50de87aa286d76-0:90014500", "out": {"command": "basename \"Downloads/resume (1).pdf\""}, "tok": 16}
+{"id": "a6c309b8d7097598-4:25519022", "out": {"command": "which -a docker"}, "tok": 10}
+{"id": "1c1f0e79bd9c3a28-0:19055642", "out": {"command": "tail -n 10 logs/nginx.log"}, "tok": 15}
+{"id": "4cc144e7cef595b1-0:28759624", "out": {"command": "git init projects/notes-cli"}, "tok": 12}
+{"id": "a6b0bc21530db1f5-3:73263836", "out": {"command": "tar -czf Downloads/old-docs-backup.tar.gz -C Documents old && tar -tzf Downloads/old-docs-backup.tar.gz"}, "tok": 37}
+{"id": "fb701c6185effdb9-3:70215798", "out": {"command": "cd projects/inventory && git fetch --tags"}, "tok": 15}
+{"id": "c38391cad5404e25-2:26887477", "out": {"command": "split -n 4 data/lantern_q1.csv lantern-part-"}, "tok": 21}
+{"id": "266e50ff84dabc42-0:17616856", "out": {"command": "mkdir -p secrets && base64 Documents/secret-pepper.txt > secrets/secret-pepper.b64"}, "tok": 29}
+{"id": "59c7d6a64979f24c-1:59203538", "out": {"command": "sudo mount --bind /srv/shared /mnt/shared"}, "tok": 16}
+{"id": "29f7cc6f848e8204-4:13039966", "out": {"command": "cd projects/notes-cli && git status"}, "tok": 14}
+{"id": "600adb5e5be7931a-0:35683174", "out": {"command": "unset DEBUG_MODE VERBOSE LOG_LEVEL"}, "tok": 12}
+{"id": "050398bcff75c5be-4:37940188", "out": {"command": "mkdir -p logs/to-archive && mv logs/app.log.1 logs/nginx.log.1 logs/to-archive/ && ls logs/to-archive/"}, "tok": 34}
+{"id": "0f2ca810dbc8e8d8-2:74206057", "out": {"command": "cp Documents/*.bak Downloads/"}, "tok": 12}
+{"id": "189d246a2d506567-0:59916903", "out": {"command": "umask"}, "tok": 8}
+{"id": "56917c58d0282c0e-2:22079394", "out": {"command": "echo -e \"Type your message:\\n\\b\\b(\\b\\bno take-backs!)\" && read -r message && echo \"$message\" > message"}, "tok": 42}
+{"id": "209949e409d3c376-1:79861455", "out": {"command": "tar -tzf Downloads/export-echo.tar.gz"}, "tok": 16}
+{"id": "778844c7c191f73c-0:5882889", "out": {"command": "mkdir Documents/intake Documents/archive"}, "tok": 12}
+{"id": "f8978e1903577b0b-0:27811486", "out": {"command": "mkdir -p Documents/Archive && mv Documents/old/report-backup.txt Documents/Archive/"}, "tok": 25}
+{"id": "ef35bf0de1c66071-0:12952218", "out": {"command": "git -C projects/blog log --oneline"}, "tok": 15}
+{"id": "9b409fbda56068d3-2:91351632", "out": {"command": "unset -v BACKUP_DIR"}, "tok": 12}
+{"id": "81ed5f012e163650-0:13214289", "out": {"command": "echo 'export DATABASE_URL=postgresql://localhost:5432/mydb' >> ~/.bashrc && export DATABASE_URL=postgresql://localhost:5432/mydb"}, "tok": 42}
+{"id": "0e87b2634ee7569c-3:78445747", "out": {"command": "dirname projects/notes-cli/lib/anchor.c projects/notes-cli/lib/delta.c projects/notes-cli/lib/indigo.c | sort -u"}, "tok": 36}
+{"id": "5e34d5c3ce545f3d-3:11198876", "out": {"command": "sed -i '/^alias /d' ~/.bashrc && source ~/.bashrc"}, "tok": 23}
+{"id": "8e2949bf3efaaece-3:24447801", "out": {"command": "sudo journalctl -u apache2 -f -p warning"}, "tok": 18}
+{"id": "e19d93acfaff2127-4:32945894", "out": {"command": "ls Photos/hiking-2026/"}, "tok": 16}
+{"id": "aad35e24c7266c60-3:20085110", "out": {"command": "gunzip Downloads/export-garnet.tar.gz"}, "tok": 15}
+{"id": "ee692023e988857b-2:15604667", "out": {"command": "mkdir -p ~/Downloads/extracted-thesis && unzip ~/Downloads/dataset.zip -d ~/Downloads/extracted-thesis && mv ~/Downloads/extracted-thesis/* ~/Documents/ && rmdir ~/Downloads/extracted-thesis"}, "tok": 55}
+{"id": "8af8a0a578bf293d-1:59054490", "out": {"command": "cd projects/inventory && git init && git remote add origin https://github.com/user/inventory.git"}, "tok": 26}
+{"id": "438c3848617f55d6-0:56535163", "out": {"command": "find ~ -maxdepth 1 -mindepth 1 -type d -printf '%f\\n'"}, "tok": 28}
+{"id": "b53f07a88527b213-2:24234482", "out": {"command": "echo $(( $(nproc) - 2 ))"}, "tok": 17}
+{"id": "454e45a9513fb36f-0:44104823", "out": {"command": "cd projects/api-server"}, "tok": 10}
+{"id": "9543bbb013e75aa3-2:76929729", "out": {"ask": "Which file do you want to push into logs/old/?"}, "tok": 19}
+{"id": "1a7cec6460ea471a-3:73040303", "out": {"command": "mkdir -p logs/active logs/rotated && mv logs/auth.log logs/nginx.log logs/active/ && mv logs/auth.log.1 logs/nginx.log.1 logs/rotated/"}, "tok": 45}
+{"id": "1071e8f76a30cd3c-5:38677445", "out": {"command": "vmstat -d 1 3"}, "tok": 14}
+{"id": "49c3fbf412af91ec-2:46438873", "out": {"command": "which git"}, "tok": 8}
+{"id": "0e87b2634ee7569c-3:74109139", "out": {"command": "realpath projects/notes-cli/lib/anchor.c projects/notes-cli/lib/delta.c projects/notes-cli/lib/indigo.c | xargs -n1 dirname | sort -u"}, "tok": 44}
+{"id": "f98468d3615f8d6d-0:65973648", "out": {"command": "stat Documents/budget-2024.docx"}, "tok": 17}
+{"id": "91afaad168edf045-2:95808129", "out": {"command": "git init --object-format=sha256"}, "tok": 16}
+{"id": "de2336579168b7e1-1:53763805", "out": {"command": "cp -r Photos/hiking-2026 Photos/hiking-2026-backup && ls Photos/hiking-2026-backup"}, "tok": 39}
+{"id": "2296e424e4900f27-6:20521543", "out": {"command": "tar -xzf Downloads/dataset.zip"}, "tok": 14}
+{"id": "0c825706fb1dcd5b-0:69642700", "out": {"ask": "Which log file under /var/log/nginx do you want to read (e.g., access.log), and would you like to view it with `less`, `cat`, `tail`, or something else?"}, "tok": 47}
+{"id": "e873c84359866b11-4:85816399", "out": {"command": "git -C projects/thesis-code blame -L '/def/,+10' jasper.py"}, "tok": 26}
+{"id": "dff61cbf82d3c049-2:80356002", "out": {"command": "sort data/words.txt | uniq -d"}, "tok": 15}
+{"id": "ca03b7d964ee0688-1:56773352", "out": {"command": "export LANG=en_US.UTF-8"}, "tok": 13}
+{"id": "3de3506976bc6b49-0:38976438", "out": {"command": "sort data/words.txt | uniq -c | sort -rn | head -10"}, "tok": 24}
+{"id": "0c99cd7c960df948-1:65310851", "out": {"command": "cat data/canyon_q3.csv data/walnut_q1.csv > data/combined_q3q1.csv"}, "tok": 29}
+{"id": "474ed604a9e1831c-1:26321699", "out": {"ask": "What user and group should syslog be changed to? (i.e., which owner/group should it match from auth.log?)"}, "tok": 30}
+{"id": "ae4b2d230dde88ad-3:91433611", "out": {"command": "sync"}, "tok": 7}
+{"id": "f6c9964d4f74a831-3:75155080", "out": {"ask": "Could you tell me the exact names of the debug and temp keys you want removed from data/config.json? (e.g., \"debug_mode\" and \"temp_session\")"}, "tok": 40}
+{"id": "189d246a2d506567-1:94529802", "out": {"command": "umask 077"}, "tok": 12}
+{"id": "c9b91c3f34584055-3:39109772", "out": {"command": "sudo chown -R $(whoami) /usr/local/lib/node_modules/"}, "tok": 22}
+{"id": "bcb3e7bc99a4c90b-3:23873373", "out": {"command": "diff -u projects/api-server/stone.py projects/api-server/lib/echo.py"}, "tok": 22}
+{"id": "aa079fd60456fade-3:59568627", "out": {"command": "cp logs/deploy.log logs/deploy.log.bak && tail -n 15 logs/deploy.log.bak"}, "tok": 30}
+{"id": "c8bd7c71ff49ee01-1:71119875", "out": {"command": "grep -rn 'TODO' projects/notes-cli/ --include='*.py' --include='*.c' --include='*.h' --include='*.md' --include='*.txt' --include='Makefile' --include='.gitignore'"}, "tok": 59}
+{"id": "ea7b09edd319be53-4:80068224", "out": {"command": "ps -ef | grep $$ | grep -v grep"}, "tok": 17}
+{"id": "f1bce80276aa8df6-0:11159161", "out": {"command": "mkdir releases && cp -r projects/notes-cli releases/notes-cli-release && rm -rf releases/notes-cli-release/build"}, "tok": 31}
+{"id": "4f3f15fdee253cf3-4:63441028", "out": {"command": "kill -STOP 9042"}, "tok": 14}
+{"id": "f410953851634bfd-0:70190069", "out": {"command": "which python3"}, "tok": 9}
+{"id": "f3d7d151683822cd-4:63218408", "out": {"command": "cd projects/notes-cli && git status -s -b"}, "tok": 18}
+{"id": "01f16704577480d8-0:4854207", "out": {"command": "ss -tlnp 'sport = :6379'"}, "tok": 20}
+{"id": "9ae9ecbddf4b3578-2:28435559", "out": {"command": "crontab projects/inventory/scratch.txt"}, "tok": 15}
+{"id": "4404aadb4f4e1a5b-1:90513584", "out": {"command": "sha256sum projects/api-server/stone.py projects/api-server/zephyr.py projects/api-server/lib/echo.py projects/api-server/lib/jasper.py > projects/api-server/sources.sha256"}, "tok": 47}
+{"id": "6b226112764bb6e7-2:98744769", "out": {"command": "cp \"Downloads/budget (1).pdf\" Documents/budget-2026.pdf && ls -l Documents/budget-2026.pdf"}, "tok": 38}
+{"id": "a03b2fec87216bdc-3:96894825", "out": {"command": "mkdir archive-photos && mv Photos/skiing-2024 archive-photos/"}, "tok": 25}
+{"id": "cc14b3f3de6db7d8-1:18319943", "out": {"command": "unzip Downloads/slides.zip -d slides-unpacked && ls slides-unpacked"}, "tok": 22}
+{"id": "2d625fc752d490e9-0:97178788", "out": {"command": "groups"}, "tok": 7}
+{"id": "d4c912709b225218-5:72506832", "out": {"command": "mkdir empty-folder/child-app && umask 077"}, "tok": 19}
+{"id": "fd0ae8ad70bf907b-11:32413637", "out": {"command": "date > /tmp/cache_flushed.flag"}, "tok": 14}
+{"id": "f410953851634bfd-4:16541879", "out": {"command": "which tar"}, "tok": 8}
+{"id": "74ff7d8718e4468f-0:3355625", "out": {"command": "lsblk"}, "tok": 8}
+{"id": "0bcba602ff32721f-3:30573105", "out": {"command": "git -C projects/notes-cli diff --stat HEAD"}, "tok": 17}
+{"id": "6971fb8a6590e55b-0:29491375", "out": {"command": "rmdir empty-folder && find Photos/beach-2023 -type f | sed 's/.*\\.//' | sort -u"}, "tok": 35}
+{"id": "f5fd92a75f41c966-2:85454963", "out": {"command": "uname -s -r -v"}, "tok": 13}
+{"id": "c158982b266929fa-0:29909439", "out": {"command": "dirname Documents/thesis-2025.txt"}, "tok": 16}
+{"id": "2dd58ca8f46e0563-5:59790400", "out": {"command": "grep -v '^a' data/words.txt"}, "tok": 16}
+{"id": "b4cecf3766d12acd-1:21259198", "out": {"command": "zip -r Photos.zip Photos/ && stat Photos.zip"}, "tok": 17}
+{"id": "2c54395dd9a63480-2:76869073", "out": {"command": "iostat -d"}, "tok": 10}
+{"id": "7c17429aa7f1538d-1:21780547", "out": {"command": "find data/ -maxdepth 1 -name '*.csv' | wc -l"}, "tok": 23}
+{"id": "651b91d069c481c1-5:14737206", "out": {"command": "mkdir -p deploy/{staging,production}/{configs,scripts}"}, "tok": 20}
+{"id": "c2e7c3988633fb22-5:53706372", "out": {"command": "cat Documents/copy-of-report.txt Documents/old/report-backup.txt > Documents/merged-report.txt"}, "tok": 26}
+{"id": "bdcb8d5efe4f76da-4:10807551", "out": {"command": "mkdir clean-tmp && mv data/*.tmp clean-tmp/"}, "tok": 19}
+{"id": "e97354e02b95e7b5-3:64381676", "out": {"command": "git clone https://github.com/example/api-server.git"}, "tok": 16}
+{"id": "9a0d379b1cfb7840-2:84561471", "out": {"command": "cd Documents/work && pwd -P"}, "tok": 13}
+{"id": "3768ba789eee5c05-2:54059009", "out": {"command": "tar -czf skiing-2025.tar.gz Photos/skiing-2025 && rm -rf Photos/skiing-2025"}, "tok": 40}
+{"id": "03389ac05f23380d-1:30139473", "out": {"command": "ip addr show"}, "tok": 9}
+{"id": "9785122e42cc3ecd-0:16164535", "out": {"command": "touch logs/deploy-{01..03}.log"}, "tok": 18}
+{"id": "c158982b266929fa-0:59977386", "out": {"command": "dirname Documents/thesis-2025.txt"}, "tok": 16}
+{"id": "d32fb0e4faddbb6e-0:73819271", "out": {"command": "cd projects/inventory && git status"}, "tok": 13}
+{"id": "92f9caa7f4899833-0:70590737", "out": {"command": "awk -F',' 'NR>1 {count[$1]++} END {for (val in count) print count[val], val}' data/nectar_q1.csv | sort -rn | head -15"}, "tok": 51}
+{"id": "ed3f91e164c35540-3:27439335", "out": {"command": "tr ' ' '\\n' < data/words.txt | sort | uniq -u"}, "tok": 23}
+{"id": "79d9a47fae453a4f-1:20744858", "out": {"command": "stat -c '%a' projects/api-server/stone.py"}, "tok": 18}
+{"id": "e3ac4cc2325f9fb0-2:25918718", "out": {"command": "HISTFILE=~/.bash_history view ~/.bash_history"}, "tok": 17}
+{"id": "5da12c1cbb7b4b40-2:11913154", "out": {"command": "wc -m Documents/recipe-v2.md"}, "tok": 15}
+{"id": "560c6357f7771391-4:84655084", "out": {"command": "type bin/backup.sh"}, "tok": 11}
+{"id": "714c452558addf2c-5:74720836", "out": {"command": "echo $(( (8050 - 8000) / 10 + 1 ))"}, "tok": 29}
+{"id": "cf50de87aa286d76-0:66806147", "out": {"command": "basename \"Downloads/resume (1).pdf\""}, "tok": 16}
+{"id": "b81d2f1e40a1f850-4:58735693", "out": {"command": "gzip -d Downloads/archive-delta.tar.gz"}, "tok": 15}
+{"id": "8747e1bb7df3a47d-0:62390230", "out": {"command": "mkdir Photos/vacation-2024 && mv Photos/wedding-2023/* Photos/vacation-2024/"}, "tok": 38}
+{"id": "3c82082fcd5b6b6d-4:39058412", "out": {"command": "groups"}, "tok": 7}
+{"id": "b15890a384ba9f83-3:8817980", "out": {"command": "cd pics/roadtrip-2023 && pwd -P"}, "tok": 20}
+{"id": "851bcf1dbe3f9ec8-5:54682822", "out": {"command": "ls Documents/work/"}, "tok": 10}
+{"id": "3c82082fcd5b6b6d-1:57962688", "out": {"command": "id -u"}, "tok": 9}
+{"id": "db5b6a2d53ea9800-0:9247933:nf", "out": {"ask": "There is no file named `app.txt` in your home folder. Did you mean `logs/app.log`?"}, "tok": 29}
+{"id": "ad2eb09794a6cacd-0:46864788", "out": {"command": "mkdir sandbox && rmdir empty-folder && ls -la sandbox"}, "tok": 18}
+{"id": "f19dec9577df63aa-1:37125408", "out": {"command": "lscpu --json > data/cpu-info.json"}, "tok": 16}
+{"id": "2733ae72c9a6eea1-1:85179246", "out": {"command": "which python3"}, "tok": 9}
+{"id": "f8dfcafbd164c570-3:33946297", "out": {"command": "sort -f -o data/words.txt data/words.txt"}, "tok": 19}
+{"id": "b56acccc65696a11-1:93047021", "out": {"command": "rsync -r docs/personal/ Downloads/"}, "tok": 16}
+{"id": "57ce89cdf1ab206a-0:32264431", "out": {"command": "xxd -l 64 Documents/budget-2024.docx"}, "tok": 23}
+{"id": "026d8b1cd808a266-1:23938036", "out": {"command": "diff --side-by-side data/lantern_q1.csv data/wren_q1.csv"}, "tok": 24}
+{"id": "191acff06881cf6e-5:12117986", "out": {"command": "od -v -t x1 -w4 data/readonly.csv"}, "tok": 20}
+{"id": "8ba2458240a55895-3:89646312", "out": {"command": "diff <(cd projects/inventory/src && find . -type f -printf '%P\\n' | sort) <(cd projects/inventory/tests && find . -type f -printf '%P\\n' | sort)"}, "tok": 53}
+{"id": "0051245d1c127952-0:43938189", "out": {"command": "echo \"Documents/Journal Final.docx\" | sed 's|.*/||'"}, "tok": 23}
+{"id": "7eafff650fcbf178-2:50024662", "out": {"command": "sort docs/notes.txt -o docs/notes.txt"}, "tok": 17}
+{"id": "7eafff650fcbf178-0:65493937", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "b56acccc65696a11-1:32671627", "out": {"command": "cp -r docs/personal/* Downloads/"}, "tok": 15}
+{"id": "19e3404db7b565fc-2:66420592", "out": {"command": "ln data/words.txt words-copy.txt"}, "tok": 14}
+{"id": "c64f774d44190729-0:405449", "out": {"command": "ps aux"}, "tok": 8}
+{"id": "8cf3454f0ed4377d-0:43739736", "out": {"command": "echo \"Hello world\""}, "tok": 11}
+{"id": "85b6f08bd3272ddd-1:34429215", "out": {"command": "ps aux --sort=-%mem | head -11"}, "tok": 18}
+{"id": "3cfe1c2e8a7d3df3-0:64460017", "out": {"command": "ps -u $(id -u) f"}, "tok": 15}
+{"id": "dd040066c5be4df1-3:90258294:nf", "out": {"command": "file --keep-going Downloads/video-orchid.mp4"}, "tok": 17}
+{"id": "cc967e837cd34047-4:37195839", "out": {"command": "ln data/numbers.txt data/numbers-copy.txt"}, "tok": 16}
+{"id": "3de3506976bc6b49-0:37427957", "out": {"command": "sort data/words.txt | uniq -c | sort -rn | head -10"}, "tok": 24}
+{"id": "209949e409d3c376-1:19301162", "out": {"command": "mkdir -p ~/export-echo && tar -xzf ~/Downloads/export-echo.tar.gz -C ~/export-echo && ls -la ~/export-echo"}, "tok": 39}
+{"id": "62543aa5559a50c5-3:47803343", "out": {"command": "base64 docs/notes.txt > docs/notes.b64"}, "tok": 20}
+{"id": "5bfc429a96421bed-3:39752851", "out": {"command": "timeout --preserve-status 3 grep -c ERROR logs/deploy.log"}, "tok": 20}
+{"id": "3d5e204bdb3509dd-5:72569053", "out": {"command": "cp --parents bin/backup.sh projects/notes-cli/build/"}, "tok": 19}
+{"id": "45c1eb81df74dc75-0:89864087", "out": {"command": "ls -lt logs/ logs/old/ | grep -v '^total' | grep -v '^logs' | grep -v '^$' | sort -k6,7 | head -1 | xargs ls -l"}, "tok": 53}
+{"id": "6eafc29d9aa69cef-4:48033085", "out": {"command": "grep -i 'warn' logs/nginx.log > logs/nginx-warnings.log && chmod 444 logs/nginx-warnings.log"}, "tok": 32}
+{"id": "ec27dddb181159ce-1:58344145", "out": {"command": "mkdir -p Downloads/extracted-data && unzip Downloads/dataset.zip -d Downloads/extracted-data && sha256sum Downloads/dataset.zip > Downloads/extracted-data/dataset.zip.sha256"}, "tok": 50}

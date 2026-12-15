@@ -1,0 +1,10 @@
+{"id": "1", "out": {"ok": true}, "tok": 6}
+{"id": "44", "out": {"ok": true}, "tok": 6}
+{"id": "17", "out": {"ok": false, "why": "a2query is an Apache tool, not a file search; it won't locate yummy.conf"}, "tok": 30}
+{"id": "56", "out": {"ok": false, "why": "Extracted to home directory instead of Downloads/stilts-donating; missing -d flag"}, "tok": 30}
+{"id": "64", "out": {"ok": false, "why": "Command includes nonexistent 'logs/' directory, causing exit code 2 (error). The extra argument is not harmless."}, "tok": 34}
+{"id": "66", "out": {"ok": false, "why": "Overwrites the original file instead of creating upper.csv; the requested output file is missing and the source is destroyed."}, "tok": 34}
+{"id": "38", "out": {"ok": false, "why": "The command only prints the modified output to stdout without writing it back to the file. The file was not changed."}, "tok": 34}
+{"id": "32", "out": {"ok": false, "why": "Wrong file targeted; books/empty.js doesn't exist. The empty file is 'books/Douses labs.txt'."}, "tok": 35}
+{"id": "68", "out": {"ok": false, "why": "Command ran from home directory, not the git repo in dev/digits, so it failed with exit code 128 and committed nothing."}, "tok": 40}
+{"id": "18", "out": {"ok": false, "why": "Wrong directory: searched 'logs/' instead of 'server-logs/', which doesn't exist, so the command failed with exit code 2 and found nothing."}, "tok": 43}

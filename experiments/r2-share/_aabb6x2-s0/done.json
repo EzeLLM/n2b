@@ -1,0 +1,1 @@
+{"name": "r2-share/_aabb6x2-s0", "final_dev_loss": {"aabb6x2-s0": 0.1555}, "best_dev_loss": {"aabb6x2-s0": 0.1545}, "best_step": {"aabb6x2-s0": 20000}, "steps": 24438, "seconds": 1274.7}

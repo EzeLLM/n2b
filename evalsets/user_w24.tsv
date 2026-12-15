@@ -1,0 +1,93 @@
+# request <TAB> reference command <TAB> other accepted commands ...   (world 24)
+print my disk usage	df -h	df -h /	df	df -h .	df -h ~	du -sh .	du -sh ~	du -sh
+how much space is left on my computer	df -h	df -h /	df	df -h .	df -h ~
+how much memory is free	free -h	free	free -m	free -g
+what's today's date	date
+who am i logged in as	whoami
+what folder am i in right now	pwd
+show me everything in this folder	ls	ls -la	ls -a	ls -l	ls -lA	ls -A	ls -al	ls -lah	ls -alh
+show all files including hidden ones	ls -a	ls -la	ls -A	ls -al	ls -lA	ls -lah	ls -alh
+list my downloads with sizes	ls -lh Downloads	ls -l Downloads	ls -lh Downloads/	ls -sh Downloads	ls -lah Downloads	du -ah Downloads	ls -lhS Downloads
+how big is my Downloads folder	du -sh Downloads	du -sh Downloads/	du -hs Downloads	du -sh ~/Downloads
+which folders here take the most space	du -sh * | sort -h	du -sh */ | sort -rh	du -sh * | sort -rh	du -sh */ | sort -h	du -h --max-depth=1 | sort -hr	du -h --max-depth=1 | sort -rh	du -h -d 1 | sort -hr	du -h -d 1 | sort -rh	du -sh */ | sort -rh | head	du -sh * | sort -rh | head
+what are the 3 biggest files in Downloads	ls -S Downloads | head -n 3	ls -lS Downloads | head -n 4	ls -lhS Downloads | head -n 4	ls -lhS Downloads/ | head -4	ls -S Downloads | head -3	ls -S Downloads/ | head -n 3	find Downloads -type f -printf '%s %p\n' | sort -rn | head -n 3	du -ah Downloads/* | sort -rh | head -n 3	du -a Downloads/* | sort -rn | head -n 3	ls -lS Downloads | head -n 4 | tail -n 3
+create directory blabla and make a git repo inside it	mkdir blabla && cd blabla && git init	mkdir blabla && git init blabla	mkdir blabla && git -C blabla init	git init blabla	mkdir -p blabla && cd blabla && git init	mkdir -p blabla && git init blabla
+make a new folder called recipes	mkdir recipes	mkdir -p recipes
+make a folder named backup and copy notes.txt from docs into it	mkdir backup && cp docs/notes.txt backup	mkdir backup && cp docs/notes.txt backup/	mkdir -p backup && cp docs/notes.txt backup/	mkdir -p backup && cp docs/notes.txt backup
+create an empty file called ideas.txt	touch ideas.txt
+delete the empty-folder	rmdir empty-folder	rmdir empty-folder/	rm -r empty-folder	rm -rf empty-folder	rm -d empty-folder
+remove all the .tmp files everywhere	find . -name '*.tmp' -delete	find . -name '*.tmp' -type f -delete	find . -type f -name '*.tmp' -delete	find . -name "*.tmp" -delete	find . -type f -name "*.tmp" -delete	find . -name '*.tmp' -exec rm {} +	find . -type f -name '*.tmp' -exec rm {} +	find . -name '*.tmp' -exec rm {} \;	find ~ -name '*.tmp' -delete
+get rid of every .bak file in docs	rm docs/*.bak	rm -f docs/*.bak	find docs -maxdepth 1 -name '*.bak' -delete
+rename docs/notes.txt to docs/todo-list.txt	mv docs/notes.txt docs/todo-list.txt
+move video-orchid.mp4 from Downloads to the Desktop	mv Downloads/video-orchid.mp4 Desktop	mv Downloads/video-orchid.mp4 Desktop/
+copy the docs folder to docs-backup	cp -r docs docs-backup	cp -r docs/ docs-backup/	cp -R docs docs-backup	cp -a docs docs-backup	cp -r docs/ docs-backup	cp -r docs docs-backup/
+unzip photos.zip in Downloads	unzip Downloads/photos.zip -d Downloads	unzip Downloads/photos.zip	cd Downloads && unzip photos.zip	unzip Downloads/photos.zip -d Downloads/
+extract export-echo.tar.gz from Downloads into the Desktop folder	tar -xzf Downloads/export-echo.tar.gz -C Desktop	tar -xzf Downloads/export-echo.tar.gz -C Desktop/	tar xzf Downloads/export-echo.tar.gz -C Desktop	tar -xf Downloads/export-echo.tar.gz -C Desktop	tar xf Downloads/export-echo.tar.gz -C Desktop	tar -xzvf Downloads/export-echo.tar.gz -C Desktop	tar xzf Downloads/export-echo.tar.gz -C Desktop/
+what's inside export-echo.tar.gz in Downloads	tar -tzf Downloads/export-echo.tar.gz	tar -tf Downloads/export-echo.tar.gz	tar tzf Downloads/export-echo.tar.gz	tar tf Downloads/export-echo.tar.gz	tar -tzvf Downloads/export-echo.tar.gz	tar -tvf Downloads/export-echo.tar.gz
+zip up the docs folder into docs.zip	zip -r docs.zip docs	zip -r docs.zip docs/
+make a tar.gz of the logs folder called logs.tar.gz	tar -czf logs.tar.gz logs	tar -czf logs.tar.gz logs/	tar czf logs.tar.gz logs	tar czf logs.tar.gz logs/	tar -czvf logs.tar.gz logs	tar -czvf logs.tar.gz logs/
+show me docs/notes.txt	cat docs/notes.txt
+show the first 5 lines of data/words.txt	head -n 5 data/words.txt	head -5 data/words.txt
+show the last 20 lines of logs/app.log	tail -n 20 logs/app.log	tail -20 logs/app.log
+how many lines are in data/numbers.txt	wc -l data/numbers.txt	wc -l < data/numbers.txt	cat data/numbers.txt | wc -l
+count the words in docs/copy-of-report.txt	wc -w docs/copy-of-report.txt	wc -w < docs/copy-of-report.txt	cat docs/copy-of-report.txt | wc -w
+find the word ERROR in logs/app.log	grep ERROR logs/app.log	grep -n ERROR logs/app.log	grep 'ERROR' logs/app.log	grep "ERROR" logs/app.log	grep -w ERROR logs/app.log
+how many errors are in logs/mail.log	grep -c ERROR logs/mail.log	grep -c 'ERROR' logs/mail.log	grep -ci error logs/mail.log	grep ERROR logs/mail.log | wc -l	grep -i error logs/mail.log | wc -l	grep -c -i error logs/mail.log
+search all my logs for "permission denied"	grep -r "permission denied" logs	grep -r "permission denied" logs/	grep -ri "permission denied" logs	grep -ri "permission denied" logs/	grep -rn "permission denied" logs	grep -rn "permission denied" logs/	grep "permission denied" logs/*	grep -i "permission denied" logs/*	grep -rin "permission denied" logs/
+which files in docs mention passport	grep -rl passport docs	grep -rl passport docs/	grep -rli passport docs	grep -rli passport docs/	grep -lr passport docs	grep -l passport docs/*	grep -ril passport docs	grep -ril passport docs/
+find all pdf files	find . -name '*.pdf'	find . -name "*.pdf"	find . -type f -name '*.pdf'	find . -type f -name "*.pdf"	find . -iname '*.pdf'	find . -type f -iname '*.pdf'	find ~ -name '*.pdf'	find . -type f -iname "*.pdf"	find . -iname "*.pdf"
+find all the csv files in data	find data -name '*.csv'	find data -name "*.csv"	find data -type f -name '*.csv'	find data -type f -name "*.csv"	ls data/*.csv	find data/ -name '*.csv'	find data -iname '*.csv'	find data/ -name "*.csv"
+where is the file called config.json	find . -name config.json	find . -name 'config.json'	find . -name "config.json"	find . -type f -name config.json	find . -type f -name 'config.json'	find . -type f -name "config.json"	find ~ -name config.json	find ~ -name 'config.json'
+find files bigger than 100k	find . -type f -size +100k	find . -size +100k	find . -type f -size +100k -ls	find . -type f -size +100k -exec ls -lh {} +
+find files changed in the last 2 days	find . -type f -mtime -2	find . -mtime -2	find . -type f -mtime -2 -ls	find . -mtime -2 -type f
+sort data/numbers.txt from smallest to largest	sort -n data/numbers.txt	sort -g data/numbers.txt
+show the unique words in data/words.txt	sort -u data/words.txt	sort data/words.txt | uniq	sort -u data/words.txt | cat
+how many different words are in data/words.txt	sort -u data/words.txt | wc -l	sort data/words.txt | uniq | wc -l	sort -u data/words.txt | wc -l | cat	tr -s ' ' '\n' < data/words.txt | sort -u | wc -l
+show the biggest number in data/numbers.txt	sort -n data/numbers.txt | tail -n 1	sort -n data/numbers.txt | tail -1	sort -nr data/numbers.txt | head -n 1	sort -rn data/numbers.txt | head -n 1	sort -nr data/numbers.txt | head -1	sort -rn data/numbers.txt | head -1
+make bin/cleanup.sh executable	chmod +x bin/cleanup.sh	chmod u+x bin/cleanup.sh	chmod a+x bin/cleanup.sh	chmod 755 bin/cleanup.sh
+make docs/secret-indigo.txt readable by everyone	chmod a+r docs/secret-indigo.txt	chmod +r docs/secret-indigo.txt	chmod ugo+r docs/secret-indigo.txt	chmod 644 docs/secret-indigo.txt	chmod o+r docs/secret-indigo.txt	chmod go+r docs/secret-indigo.txt
+who can read docs/secret-indigo.txt	ls -l docs/secret-indigo.txt	ls -la docs/secret-indigo.txt	stat docs/secret-indigo.txt	stat -c '%A %U:%G' docs/secret-indigo.txt	stat -c '%A %U %G' docs/secret-indigo.txt	stat -c %A docs/secret-indigo.txt	getfacl docs/secret-indigo.txt	ls -lh docs/secret-indigo.txt
+show the git status of projects/api-server	git -C projects/api-server status	cd projects/api-server && git status
+show the last 3 commits in projects/api-server	git -C projects/api-server log -n 3	git -C projects/api-server log -3	cd projects/api-server && git log -n 3	cd projects/api-server && git log -3	git -C projects/api-server log -3 --oneline	git -C projects/api-server log -n 3 --oneline	git -C projects/api-server log --oneline -3	git -C projects/api-server log --oneline -n 3	cd projects/api-server && git log --oneline -3	cd projects/api-server && git log -3 --oneline	cd projects/api-server && git log --oneline -n 3
+what branches does projects/api-server have	git -C projects/api-server branch	cd projects/api-server && git branch	git -C projects/api-server branch -a	cd projects/api-server && git branch -a	git -C projects/api-server branch --list
+go into projects/api-server and show what changed	cd projects/api-server && git diff	cd projects/api-server && git status	cd projects/api-server && git status -s	cd projects/api-server && git diff HEAD	cd projects/api-server && git diff --stat
+what kind of file is Downloads/anchor.iso	file Downloads/anchor.iso
+count how many pictures are in Photos/hiking-2026	ls Photos/hiking-2026 | wc -l	ls Photos/hiking-2026/ | wc -l	ls -1 Photos/hiking-2026 | wc -l	find Photos/hiking-2026 -type f | wc -l
+count all the jpg files in Photos	find Photos -name '*.jpg' | wc -l	find Photos -type f -name '*.jpg' | wc -l	find Photos -name "*.jpg" | wc -l	find Photos -type f -name "*.jpg" | wc -l	find Photos -iname '*.jpg' | wc -l	find Photos -type f -iname '*.jpg' | wc -l	find Photos -type f -iname "*.jpg" | wc -l	find Photos -iname "*.jpg" | wc -l	find Photos/ -name '*.jpg' | wc -l
+are docs/copy-of-report.txt and docs/old/report-backup.txt the same	diff -s docs/copy-of-report.txt docs/old/report-backup.txt	cmp docs/copy-of-report.txt docs/old/report-backup.txt	diff -q docs/copy-of-report.txt docs/old/report-backup.txt	diff docs/copy-of-report.txt docs/old/report-backup.txt	cmp -s docs/copy-of-report.txt docs/old/report-backup.txt && echo same || echo different	diff -sq docs/copy-of-report.txt docs/old/report-backup.txt
+show the differences between logs/db.log and logs/db.log.1	diff logs/db.log logs/db.log.1
+put the first 10 lines of logs/sync.log into a file called sync-head.txt	head -n 10 logs/sync.log > sync-head.txt	head logs/sync.log > sync-head.txt	head -10 logs/sync.log > sync-head.txt
+add the line "buy bread" to the end of docs/notes.txt	echo "buy bread" >> docs/notes.txt	echo 'buy bread' >> docs/notes.txt	echo buy bread >> docs/notes.txt
+show the first column of data/kelp_2025.csv	cut -d, -f1 data/kelp_2025.csv	cut -d',' -f1 data/kelp_2025.csv	cut -d , -f 1 data/kelp_2025.csv	cut -d',' -f 1 data/kelp_2025.csv	awk -F, '{print $1}' data/kelp_2025.csv	awk -F',' '{print $1}' data/kelp_2025.csv	cut -f1 -d, data/kelp_2025.csv	cut -d ',' -f 1 data/kelp_2025.csv	cut -d ',' -f1 data/kelp_2025.csv
+change lang=en to lang=fr in .config/app/settings.ini	sed -i 's/lang=en/lang=fr/' .config/app/settings.ini	sed -i 's/lang=en/lang=fr/g' .config/app/settings.ini	sed -i "s/lang=en/lang=fr/" .config/app/settings.ini	sed -i "s/lang=en/lang=fr/g" .config/app/settings.ini
+show the name field from data/config.json	jq .name data/config.json	jq -r '.name' data/config.json	jq '.name' data/config.json	jq -r .name data/config.json
+make a link called words on the Desktop pointing to data/words.txt	ln -s ~/data/words.txt Desktop/words	ln -s "$HOME/data/words.txt" Desktop/words	ln -s ../data/words.txt Desktop/words	ln -s $HOME/data/words.txt Desktop/words	ln -s "$(pwd)/data/words.txt" Desktop/words	ln -s $(pwd)/data/words.txt Desktop/words	ln -s /home/user/data/words.txt Desktop/words
+show a tree of the docs folder	find docs	tree docs	ls -R docs	find docs -print	tree docs/
+which processes are running	ps aux	ps -ef	ps -e	top -b -n 1	ps aux | less	ps	ps -A
+what's my computer's name	hostname	hostnamectl	uname -n	cat /etc/hostname
+how long has this machine been on	uptime	uptime -p
+what version of linux is this	uname -a	uname -r	cat /etc/os-release	lsb_release -a	uname -sr	hostnamectl	uname -srm	cat /etc/*release
+how many cpu cores do i have	nproc	nproc --all	lscpu	grep -c ^processor /proc/cpuinfo	lscpu | grep '^CPU(s):'
+show my environment variables	env	printenv	env | sort	printenv | sort
+where is python3 installed	which python3	whereis python3	command -v python3	type python3	type -a python3	which -a python3
+show the calendar-style date for tomorrow	date -d tomorrow	date -d "tomorrow"	date --date=tomorrow	date -d '+1 day'	date -d "+1 day"	date -d 'tomorrow'	date --date='tomorrow'	date -d tomorrow +%F	date -d tomorrow '+%A, %B %d, %Y'	date -d tomorrow +"%A, %B %d, %Y"	date +"%A, %B %d, %Y" -d tomorrow
+checksum of Downloads/anchor.iso	sha256sum Downloads/anchor.iso	md5sum Downloads/anchor.iso	sha1sum Downloads/anchor.iso	cksum Downloads/anchor.iso	sha512sum Downloads/anchor.iso
+install htop	sudo apt install htop	sudo apt install -y htop	sudo apt-get install htop	sudo apt-get install -y htop	sudo apt update && sudo apt install htop	sudo apt update && sudo apt install -y htop
+update my system	sudo apt update && sudo apt upgrade	sudo apt update && sudo apt upgrade -y	sudo apt-get update && sudo apt-get upgrade	sudo apt-get update && sudo apt-get upgrade -y	sudo apt update && sudo apt full-upgrade	sudo apt update && sudo apt full-upgrade -y	sudo apt update; sudo apt upgrade
+remove the package vlc	sudo apt remove vlc	sudo apt remove -y vlc	sudo apt-get remove vlc	sudo apt-get remove -y vlc	sudo apt purge vlc	sudo apt remove --purge vlc
+restart nginx	sudo systemctl restart nginx	sudo systemctl restart nginx.service	sudo service nginx restart	systemctl restart nginx
+is the ssh service running	systemctl status ssh	systemctl is-active ssh	systemctl status sshd	systemctl is-active sshd	service ssh status	sudo systemctl status ssh	systemctl status ssh.service
+check if google.com is reachable	ping -c 4 google.com	ping -c 1 google.com	ping -c 3 google.com	ping -c 5 google.com	ping -c 2 google.com	ping -c4 google.com	ping google.com
+download https://example.com/file.zip	wget https://example.com/file.zip	curl -O https://example.com/file.zip	curl -LO https://example.com/file.zip	curl -OL https://example.com/file.zip
+what's my ip address	ip addr	ip a	hostname -I	ip addr show	ip -4 addr	ip -4 addr show	curl ifconfig.me	ip address	ifconfig	ip -br addr	ip -brief addr	curl -s ifconfig.me
+which ports are listening	ss -tuln	ss -tlnp	ss -tulpn	ss -tulnp	ss -ltn	ss -lntu	sudo ss -tulpn	sudo ss -tulnp	netstat -tuln	sudo netstat -tulpn	ss -tln	ss -ltnp	ss -lntp	sudo ss -tlnp	ss -tunlp	ss -lntup	ss -ltnu
+connect to the server 192.168.1.10 as maria	ssh maria@192.168.1.10
+copy docs/thesis-v2.pdf to maria's home on 192.168.1.10	scp docs/thesis-v2.pdf maria@192.168.1.10:~	scp docs/thesis-v2.pdf maria@192.168.1.10:~/	scp docs/thesis-v2.pdf maria@192.168.1.10:	scp docs/thesis-v2.pdf maria@192.168.1.10:/home/maria	scp docs/thesis-v2.pdf maria@192.168.1.10:/home/maria/	rsync docs/thesis-v2.pdf maria@192.168.1.10:~	rsync -av docs/thesis-v2.pdf maria@192.168.1.10:~	rsync -av docs/thesis-v2.pdf maria@192.168.1.10:~/
+stop the process with id 4242	kill 4242	kill -15 4242	kill -TERM 4242	kill -SIGTERM 4242	kill -9 4242
+kill everything named firefox	pkill firefox	killall firefox	pkill -f firefox	pkill -9 firefox	killall -9 firefox	pkill -x firefox
+shut down the computer in 10 minutes	sudo shutdown +10	shutdown +10	sudo shutdown -h +10	shutdown -h +10	sudo shutdown -P +10
+reboot now	sudo reboot	reboot	sudo shutdown -r now	shutdown -r now	sudo systemctl reboot	systemctl reboot
+open docs/notes.txt in nano	nano docs/notes.txt
+show the last 50 lines of the system log	journalctl -n 50	sudo journalctl -n 50	tail -n 50 /var/log/syslog	tail -50 /var/log/syslog	sudo tail -n 50 /var/log/syslog	journalctl -n 50 --no-pager	sudo tail -50 /var/log/syslog	sudo journalctl -n 50 --no-pager	dmesg | tail -n 50
+add a user called tom	sudo useradd tom	sudo adduser tom	sudo useradd -m tom	useradd tom	adduser tom
+change my password	passwd

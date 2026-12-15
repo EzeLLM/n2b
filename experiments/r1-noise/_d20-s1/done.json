@@ -1,0 +1,1 @@
+{"name": "r1-noise/_d20-s1", "final_dev_loss": {"d20-s1": 0.2657}, "best_dev_loss": {"d20-s1": 0.2602}, "best_step": {"d20-s1": 12000}, "steps": 15432, "seconds": 790.0}

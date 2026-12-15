@@ -1,0 +1,20 @@
+{"step": 100, "loss": 6.00175537109375, "lr_scale": 0.3333, "padded_tok_per_s": 60058, "elapsed": 109.0}
+{"step": 200, "loss": 3.678086853027344, "lr_scale": 0.6667, "padded_tok_per_s": 682561, "elapsed": 118.6}
+{"step": 300, "loss": 2.921966552734375, "lr_scale": 1.0, "padded_tok_per_s": 679736, "elapsed": 128.2}
+{"step": 400, "loss": 2.382191467285156, "lr_scale": 0.9915, "padded_tok_per_s": 678358, "elapsed": 137.8}
+{"step": 500, "loss": 2.2084715270996096, "lr_scale": 0.966, "padded_tok_per_s": 670176, "elapsed": 147.6}
+{"step": 600, "loss": 1.8137789916992189, "lr_scale": 0.9244, "padded_tok_per_s": 672964, "elapsed": 157.3}
+{"step": 700, "loss": 1.4675515747070313, "lr_scale": 0.8682, "padded_tok_per_s": 682699, "elapsed": 166.9}
+{"step": 800, "loss": 1.2838749694824219, "lr_scale": 0.7995, "padded_tok_per_s": 685394, "elapsed": 176.5}
+{"step": 900, "loss": 1.2696356201171874, "lr_scale": 0.7207, "padded_tok_per_s": 684085, "elapsed": 186.0}
+{"step": 1000, "loss": 1.314191131591797, "lr_scale": 0.6349, "padded_tok_per_s": 673062, "elapsed": 195.7}
+{"step": 1100, "loss": 1.1685323333740234, "lr_scale": 0.545, "padded_tok_per_s": 680035, "elapsed": 205.4}
+{"step": 1200, "loss": 1.1903468322753907, "lr_scale": 0.4544, "padded_tok_per_s": 674721, "elapsed": 215.1}
+{"step": 1300, "loss": 1.0575894165039061, "lr_scale": 0.3663, "padded_tok_per_s": 684338, "elapsed": 224.6}
+{"step": 1400, "loss": 0.9543337249755859, "lr_scale": 0.2841, "padded_tok_per_s": 685310, "elapsed": 234.2}
+{"step": 1500, "loss": 0.958239517211914, "lr_scale": 0.2106, "padded_tok_per_s": 682498, "elapsed": 243.8}
+{"step": 1600, "loss": 1.0122232818603516, "lr_scale": 0.1487, "padded_tok_per_s": 675112, "elapsed": 253.5}
+{"step": 1700, "loss": 0.973584976196289, "lr_scale": 0.1004, "padded_tok_per_s": 675143, "elapsed": 263.2}
+{"step": 1800, "loss": 0.9834922790527344, "lr_scale": 0.0677, "padded_tok_per_s": 673032, "elapsed": 272.9}
+{"step": 1900, "loss": 1.0013226318359374, "lr_scale": 0.0516, "padded_tok_per_s": 672495, "elapsed": 282.6}
+{"step": 1942, "loss": 0.36527793884277343, "lr_scale": 0.05, "padded_tok_per_s": 681651, "elapsed": 286.6, "dev_loss": 6.667898122593417}

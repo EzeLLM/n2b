@@ -1,0 +1,1 @@
+{"name": "r3-size-8M", "final_dev_loss": {"u8x256-s0": 0.2035}, "best_dev_loss": {"u8x256-s0": 0.1828}, "best_step": {"u8x256-s0": 17000}, "steps": 24438, "seconds": 624.9}

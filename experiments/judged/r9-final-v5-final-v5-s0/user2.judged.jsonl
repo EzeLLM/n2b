@@ -1,0 +1,7 @@
+{"id": "44", "out": {"ok": true}, "tok": 6}
+{"id": "56", "out": {"ok": false, "why": "Extracted to home directory instead of Downloads/stilts-donating; missing -d flag"}, "tok": 30}
+{"id": "32", "out": {"ok": false, "why": "Deleted the wrong file; 'Ruggedly inflect.orig' is not the empty file, 'Douses labs.txt' was"}, "tok": 37}
+{"id": "35", "out": {"ok": false, "why": "Searched all of server-logs/ instead of just server-logs/fuzzy, including a file from the handling/ subdirectory"}, "tok": 38}
+{"id": "66", "out": {"ok": false, "why": "Wrong input path (dev/bind_drafts/bind_drafts/upper.csv doesn't exist), wrong output path, and command failed with exit code 1"}, "tok": 41}
+{"id": "17", "out": {"ok": false, "why": "The user asked where the file is located, not to display its contents. The assistant should have used a search command like 'find' to locate the file, not 'cat' to read it."}, "tok": 51}
+{"id": "58", "out": {"ok": false, "why": "Uses --max-depth=1 which shows subfolders too, not just each top-level folder's size. The known correct command 'du -sh */' shows only the immediate folders' total sizes."}, "tok": 51}

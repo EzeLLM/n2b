@@ -1,0 +1,1 @@
+{"name": "r0e-v2b", "final_dev_loss": {"v2b-s0": 0.3468}, "best_dev_loss": {"v2b-s0": 0.299}, "best_step": {"v2b-s0": 9000}, "steps": 15090, "seconds": 756.2}

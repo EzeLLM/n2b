@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r9-final-v5-final-v5-s0/dev_head.jsonl", "n": 939, "strict": 0.8637, "accepted": 0.9286, "judged": 127, "by_kind": {"head": 0.9236, "repo": 0.9377}, "requests": {"total": 127, "ok": 127, "err": 0, "tok": 2610, "skipped": 0, "seconds": 2.0}}
