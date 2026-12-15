@@ -1,0 +1,1 @@
+{"file": "experiments/judged/r9-final-v5-final-v5-s0/dev_task.jsonl", "n": 1000, "strict": 0.792, "accepted": 0.924, "judged": 207, "by_kind": {"task": 0.924}, "requests": {"total": 207, "ok": 207, "err": 0, "tok": 3338, "skipped": 0, "seconds": 2.6}}

@@ -163,3 +163,93 @@
 {"id": "569", "out": {"ok": false, "why": "The unzipped folder is created in the home directory instead of inside Downloads/ as requested."}, "tok": 29}
 {"id": "859", "out": {"ok": true}, "tok": 6}
 {"id": "868", "out": {"ok": true}, "tok": 6}
+{"id": "472", "out": {"ok": false, "why": "Reads from /dev/zero instead of /tmp/testfile and writes to /tmp/testfile instead of /dev/null, so it writes data rather than measuring read speed."}, "tok": 47}
+{"id": "872", "out": {"ok": true}, "tok": 6}
+{"id": "879", "out": {"ok": true}, "tok": 6}
+{"id": "447", "out": {"ok": false, "why": "Does not use tail -n 4 on ps output or grab the second field of the final row; uses grep/awk on PID instead, and prints '?' rather than the shell name."}, "tok": 49}
+{"id": "289", "out": {"ok": false, "why": "Missing the leading dash before 1050; without it, the signal is sent to PID 1050, not the entire process group."}, "tok": 43}
+{"id": "883", "out": {"ok": true}, "tok": 6}
+{"id": "885", "out": {"ok": true}, "tok": 6}
+{"id": "886", "out": {"ok": true}, "tok": 6}
+{"id": "283", "out": {"ok": false, "why": "The -A n flag suppresses the address/offset column, which is a standard part of the hex dump output. The known correct command does not use this flag."}, "tok": 45}
+{"id": "625", "out": {"ok": false, "why": "Does not display the full calendar and uses no ANSI escape codes to highlight today's date."}, "tok": 29}
+{"id": "700", "out": {"ok": false, "why": "Missing the echo/verification step to show output as requested"}, "tok": 22}
+{"id": "887", "out": {"ok": true}, "tok": 6}
+{"id": "897", "out": {"ok": true}, "tok": 6}
+{"id": "344", "out": {"ok": false, "why": "Used 'whereis notes.txt' instead of 'whereis ls' — the user asked where the ls command is located, not where notes.txt is."}, "tok": 42}
+{"id": "903", "out": {"ok": true}, "tok": 6}
+{"id": "916", "out": {"ok": true}, "tok": 6}
+{"id": "675", "out": {"ok": false, "why": "Only prints weekday abbreviation, missing the date portion (dd/mm/yyyy) requested"}, "tok": 26}
+{"id": "922", "out": {"ok": true}, "tok": 6}
+{"id": "368", "out": {"ok": false, "why": "Missing hidden files (.bashrc, .config) and the glob doesn't recurse into subdirectories, so it fails to list all files and folders."}, "tok": 41}
+{"id": "551", "out": {"ok": false, "why": "Double base64 encoding; the request asked for a single encoding via cat pipe, not base64 < file | base64"}, "tok": 38}
+{"id": "949", "out": {"ok": true}, "tok": 6}
+{"id": "939", "out": {"ok": true}, "tok": 6}
+{"id": "932", "out": {"ok": true}, "tok": 6}
+{"id": "954", "out": {"ok": true}, "tok": 6}
+{"id": "436", "out": {"ok": false, "why": "FIELDWIDTHS is set as an awk variable assignment, not an environment variable, so it is not passed to awk; awk uses default whitespace splitting and the header array is misaligned, producing the wrong day-of-week output."}, "tok": 56}
+{"id": "674", "out": {"ok": false, "why": "jq filter syntax error: 'locale' missing dot prefix, causing a compile failure and no output"}, "tok": 30}
+{"id": "21", "out": {"ok": false, "why": "The -r flag uses regex matching, pulling in unrelated commands like bunzip2, bzip2, gzip, and prezip that don't start with 'zip'. The user asked for zip-related commands, and the correct glob pattern zip* filters to only those beginning with 'zip'."}, "tok": 70}
+{"id": "970", "out": {"ok": true}, "tok": 6}
+{"id": "673", "out": {"ok": false, "why": "Missing -t flag for TTY allocation and wrong path (log/ instead of /var/log)"}, "tok": 31}
+{"id": "741", "out": {"ok": false, "why": "Only echoed '42' instead of '42 is the answer'"}, "tok": 26}
+{"id": "998", "out": {"ok": true}, "tok": 6}
+{"id": "995", "out": {"ok": true}, "tok": 6}
+{"id": "495", "out": {"ok": false, "why": "Trailing slash in 'pics/' causes find to output 'pics/' as the first entry, and cut -f2 on that empty segment produces an extra spurious empty field, resulting in incorrect output with repeated/extra entries."}, "tok": 57}
+{"id": "398", "out": {"ok": false, "why": "The -r flag treats the pattern as a regex, not an exact word match. The output shows entries like 'ldap.conf' and 'proc_apm' which don't start with 'py', so the command is not doing what was requested."}, "tok": 61}
+{"id": "640", "out": {"ok": false, "why": "Does not run eight echo commands in parallel; only echoes a single message about the core count, missing the core requirement entirely."}, "tok": 36}
+{"id": "24", "out": {"ok": false, "why": "Used 'Photos' instead of 'photos' for mkdir, making the mv a no-op (same file to same file). The command failed with exit code 1 and moved nothing, unlike the correct command which creates a lowercase 'photos/roadtrip-2025' and moves files into it."}, "tok": 73}
+{"id": "725", "out": {"ok": false, "why": "Hardcodes divisor as 4 instead of actual line count, and output lacks 4 decimal places"}, "tok": 30}
+{"id": "370", "out": {"ok": false, "why": "Wrong folder names: missing concert-2024 and wedding-2023, picnic-2023 duplicated, and roadtrip-2023 doesn't exist."}, "tok": 50}
+{"id": "626", "out": {"ok": false, "why": "The -g flag sets the GID, not 'ignore if exists'. The command will still fail with an error if the group already exists."}, "tok": 40}
+{"id": "657", "out": {"ok": false, "why": "Counts the specified file itself (always 1), not the files in the directory. Should use dirname to list the folder contents."}, "tok": 37}
+{"id": "687", "out": {"ok": false, "why": "Command is 'git notes remove', not 'git init'; it failed with exit 128 and initialized nothing."}, "tok": 35}
+{"id": "719", "out": {"ok": false, "why": "Extracted to ~/slides instead of Downloads/slides; the new folder should be inside Downloads alongside the zip."}, "tok": 33}
+{"id": "546", "out": {"ok": false, "why": "File saved to logs/total-logs-size.txt instead of ~/total-logs-size.txt; also the output includes the word 'total' because the cut -f1 step was omitted."}, "tok": 49}
+{"id": "745", "out": {"ok": false, "why": "Adds an unrequested 'pyrg' pipe that filters output and may not exist, altering the unittest output"}, "tok": 32}
+{"id": "820", "out": {"ok": false, "why": "Command failed with exit code 128; the rebase did not execute"}, "tok": 27}
+{"id": "730", "out": {"ok": false, "why": "Command is malformed ('-execdir 0' tries to run nonexistent command '0'), produces error and no output"}, "tok": 34}
+{"id": "764", "out": {"ok": false, "why": "Wrong script path: uses /home/maria/backup.sh instead of /usr/local/bin/backup.sh"}, "tok": 32}
+{"id": "795", "out": {"ok": false, "why": "Missing subsubdirectory{1..2} level; only created up to subdirectory level"}, "tok": 29}
+{"id": "850", "out": {"ok": false, "why": "Wrong file path: uses logs/backup.log instead of backup.log"}, "tok": 24}
+{"id": "682", "out": {"ok": false, "why": "Gzips the copy in old/ instead of the original; the source file in Documents/ is left uncompressed, unlike the known correct command."}, "tok": 40}
+{"id": "775", "out": {"ok": false, "why": "Git initialized in lib/ instead of project root, C files not staged, and an unexpected .gitignore was created"}, "tok": 34}
+{"id": "959", "out": {"ok": false, "why": "Missing grep filter for 'stale'"}, "tok": 19}
+{"id": "677", "out": {"ok": false, "why": "The command only prints usernames from who, but never pipes them into the groups command. It misses the core request of showing what groups each user is in."}, "tok": 42}
+{"id": "695", "out": {"ok": false, "why": "The repo already existed, so the -b develop flag was ignored and the branch was not set to develop. The command did not achieve the requested outcome."}, "tok": 42}
+{"id": "738", "out": {"ok": false, "why": "Instead of replacing 'teh' with 'the', it appended 'teh' to the file, making the typo worse rather than fixing it."}, "tok": 39}
+{"id": "785", "out": {"ok": false, "why": "Missing -print0 for null-terminated output; uses plain newline-delimited output instead of null-terminated as requested."}, "tok": 35}
+{"id": "754", "out": {"ok": false, "why": "Typo in filename: 'numbrs.txt' instead of 'numbers.txt', causing the command to fail with exit code 2."}, "tok": 39}
+{"id": "760", "out": {"ok": false, "why": "Output is uninformative; doesn't clearly show the file type like `type -t` does (which would print 'file')"}, "tok": 38}
+{"id": "807", "out": {"ok": false, "why": "Output saved to Downloads/canyon-hex.txt instead of home directory (canyon-hex.txt) as requested"}, "tok": 33}
+{"id": "769", "out": {"ok": false, "why": "Missing hidden files (.bashrc, .config) because ls -1 doesn't show dotfiles; readlink -f would have resolved them"}, "tok": 39}
+{"id": "991", "out": {"ok": false, "why": "Compared src with lib instead of src with tests"}, "tok": 21}
+{"id": "649", "out": {"ok": false, "why": "The tar command archives old-backups/ instead of logs/old/, and places the archive in logs/ instead of old-backups/. The wrong contents are archived and the archive is in the wrong location."}, "tok": 52}
+{"id": "720", "out": {"ok": false, "why": "The -z flag causes file to look inside the zip for compressed content rather than identifying the file type, producing a misleading error instead of simply reporting it as a Zip archive."}, "tok": 46}
+{"id": "803", "out": {"ok": false, "why": "The tail command targets Downloads/notes.txt instead of docs/notes.txt, so it fails to display the last three lines of the correct file."}, "tok": 40}
+{"id": "641", "out": {"ok": false, "why": "Wrong URL (SHA256sums.csv vs SHA256SUMS), missing -O flag so file isn't saved, and pipes output to sha256sum instead of downloading the file"}, "tok": 53}
+{"id": "915", "out": {"ok": false, "why": "Missing backspace escape (\\b) and uses -p/-e flags instead of echo -e as requested"}, "tok": 33}
+{"id": "756", "out": {"ok": false, "why": "Wrong username for the jump host: used maria@192.168.1.1 instead of office@192.168.1.1"}, "tok": 47}
+{"id": "759", "out": {"ok": false, "why": "The command includes 'sudo systemctl poweroff' which shuts down the entire machine — completely unexpected and destructive. The user only asked to restart fail2ban, not power off the system."}, "tok": 48}
+{"id": "989", "out": {"ok": false, "why": "Extracted to ~/slides-unpacked instead of ~/Downloads/slides-unpacked; wrong destination folder"}, "tok": 30}
+{"id": "917", "out": {"ok": false, "why": "The -s flag (silent) is missing, so the keystroke will be echoed to the terminal instead of being captured silently."}, "tok": 37}
+{"id": "919", "out": {"ok": false, "why": "dotenvx run is not a valid way to set an env var; the command is malformed and would not set DATABASE_URL for subprocesses."}, "tok": 39}
+{"id": "901", "out": {"ok": false, "why": "Used `set-url` instead of `add`; since no remote 'origin' exists yet, the command fails with exit code 2 and changes nothing."}, "tok": 42}
+{"id": "955", "out": {"ok": false, "why": "echo.py and jasper.py are in lib/ subdirectory, not found at top level; command failed with exit code 1"}, "tok": 37}
+{"id": "963", "out": {"ok": false, "why": "Created 'Archive' with capital A instead of 'archive'; Linux filesystems are case-sensitive so the folder name is wrong."}, "tok": 36}
+{"id": "910", "out": {"ok": false, "why": "The user asked to filter for 'video' but the assistant searched for 'vga' instead, which would miss devices listed with 'Video' in their description."}, "tok": 44}
+{"id": "936", "out": {"ok": false, "why": "Output files placed in data/ instead of the home directory; the prefix should have been just 'lantern-part-' without the 'data/' path."}, "tok": 41}
+{"id": "983", "out": {"ok": false, "why": "Archive was created in ~/ instead of inside Photos/ as the known correct command does; the tarball ends up in the wrong location."}, "tok": 38}
+{"id": "882", "out": {"ok": false, "why": "Only searches worker.log, not deploy.log; uses broken variable scoping ($tmpdir undefined in subshell); doesn't create a proper temp file with .log extension as requested."}, "tok": 47}
+{"id": "773", "out": {"ok": false, "why": "Moves .tmp files to another folder instead of deleting them, and doesn't recurse into subdirectories (old/, personal/, work/), so Documents is still cluttered with a tmp-downloads folder and any subdirectory .tmp files remain."}, "tok": 59}
+{"id": "841", "out": {"ok": false, "why": "Wrong command: uses 'git notes merge' instead of 'git merge', doesn't target the notes-cli directory, and is missing the -e flag for editor. Fails with exit code 128."}, "tok": 54}
+{"id": "920", "out": {"ok": false, "why": "Uses `ls -lS` instead of `du -h`, showing raw byte sizes rather than human-readable disk usage, and the output format is less clear for identifying space usage."}, "tok": 48}
+{"id": "723", "out": {"ok": false, "why": "Tarball contains nested path (projects/inventory/build) instead of just build/, so restored structure is build-restored/projects/inventory/build/ rather than build-restored/build/. The final ls shows only 'projects' instead of the expected 'build' directory contents."}, "tok": 64}
+{"id": "937", "out": {"ok": false, "why": "Runs two separate apropos commands instead of using -a to find entries matching both words simultaneously; results are not filtered to entries containing both 'file' and 'search'."}, "tok": 46}
+{"id": "357", "out": {"ok": false, "why": "The file is comma-separated, not tab-delimited. cut -f4 treats the entire line as one field, producing wrong output. The known correct command uses awk -F'\\t' which also wouldn't work on comma-separated data, but the assistant's command produced clearly incorrect results (entire lines as single fields) rather than extracting the 4th field properly."}, "tok": 87}
+{"id": "848", "out": {"ok": false, "why": "Splits into chunks of 10 lines each, not into 10 equal parts. The request was to split into 10 parts (split -n l/10), but the assistant used -l 10 which splits by line count per file."}, "tok": 66}
+{"id": "962", "out": {"ok": false, "why": "The file is in Photos/hiking-2026/, not Photos/. The command used the wrong path, so it printed 'Photos' instead of the correct folder 'Photos/hiking-2026'."}, "tok": 56}
+{"id": "758", "out": {"ok": false, "why": "The -r flag uses a regex, not a glob. 'net*' as a regex means 'ne' followed by zero or more 't's, so it matches any entry containing 'ne' (e.g. 'Clone', 'proc_cmdline'), not commands starting with 'net'. The output is wrong."}, "tok": 75}
+{"id": "994", "out": {"ok": false, "why": "Order is reversed: umask 077 is set before mkdir, so child-app gets restrictive permissions (0700) instead of the default. The correct command creates the folder first, then sets umask afterward."}, "tok": 57}
+{"id": "881", "out": {"ok": false, "why": "Glob doesn't recurse into subdirectories, so files inside Photos/beach-2023/, concert-2024/, picnic-2023/, and wedding-2023/ are missed entirely. Only the top-level file was counted. The correct command uses find to recursively locate all files."}, "tok": 76}
+{"id": "784", "out": {"ok": false, "why": "The -r flag uses regex matching, not glob matching. 'net*' as a regex matches 'ne' followed by zero or more 't's, which is not the same as the glob pattern 'net*' that matches names starting with 'net'. The output confirms this — it includes entries like 'proc_cmdline', 'Clone', and '__clone2' that don't start with 'net', while missing actual commands like 'netstat' or 'netcat'."}, "tok": 107}

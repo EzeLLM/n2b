@@ -85,13 +85,15 @@ the same change to the files as the reference command. The whole packaged progra
 | files named by what they are ("the archive", "that log") | 300 | 73% |
 
 The measure is strict: a command that does the job in another way than the reference counts as wrong unless its
-result is identical. When a second model judges the misses, the same recipe (trained without the last data wave)
-is accepted on 90% and 87% of the hand-written requests and on 81 to 94% of the generated ones.
+result is identical. When a second model judges the misses, the shipped model is accepted on 91% and 87% of the hand-written
+requests and on 79 to 93% of the generated ones.
 
 On the public benchmark NL2SH-ALFA, replayed locally (unofficial: the benchmark's files rebuilt in our sandbox,
-a local 35B model as judge), the same recipe gets 31% strict and 40% judged, with nothing of the benchmark in
-training. The 35B model that wrote our training data gets 56% and 68% in the same replay. For comparison, the
-benchmark's paper reports 27% for a fine-tuned 0.5B-parameter model, which is 20 times larger than n2b.
+a local 35B model as judge), the shipped model gets 27% strict and 37% judged, with nothing of the benchmark in
+training (the same recipe without the last data wave: 31% and 40%; 300 tasks, so about 5 points of noise). The
+35B model that wrote our training data gets 56% and 68% in the same replay. For orientation only, because it is
+not measured the same way: the benchmark's paper reports 27% for a fine-tuned 0.5B-parameter model, which is 20
+times larger than n2b.
 
 ## Limits
 
