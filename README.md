@@ -5,7 +5,7 @@ Harun hocanin "aslinda boyle bisi yapilabilir" demesi uzerine gelistirdigim llm 
 Say what you want in plain English; n2b turns it into a shell command and runs it.
 
 ```
-$ ./n2b
+$ n2b
 ~ > print my disk usage
 $ df -h
 Filesystem      Size  Used Avail Use% Mounted on
@@ -36,25 +36,32 @@ It is for people who do not want to learn a terminal, and for people who know on
 
 ## Install
 
-Linux, x86-64. Download the archive from the
-[latest release](https://github.com/EzeLLM/n2b/releases/latest), unpack it and start it:
+Linux, x86-64. One line, no root:
 
 ```
-curl -L https://github.com/EzeLLM/n2b/releases/latest/download/n2b-x86_64-linux.tar.gz | tar xz
-cd n2b
-./n2b
+curl -fsSL https://raw.githubusercontent.com/EzeLLM/n2b/main/install.sh | sh
 ```
 
-Keep the files of the folder together. To start it from anywhere, copy the folder to `~/.local/share/n2b` and
-put the binary on your `PATH`.
+It puts the files in `~/.local/share/n2b` and the command in `~/.local/bin/n2b`. After that, `n2b` works in
+any folder:
+
+```
+n2b print my disk usage
+```
+
+Run the line again to update. To remove n2b, delete those two paths.
+
+Without the installer: download the archive from the
+[latest release](https://github.com/EzeLLM/n2b/releases/latest), unpack it anywhere and start `./n2b` in its
+folder. Keep the files of the folder together.
 
 ## Use
 
 ```
-./n2b                          open the prompt
-./n2b how much memory is free  one request, then exit
-./n2b --print <request>        print the command, do not run it
-./n2b --verbose <request>      also show what the model looked at
+n2b                          open the prompt
+n2b how much memory is free  one request, then exit
+n2b --print <request>        print the command, do not run it
+n2b --verbose <request>      also show what the model looked at
 ```
 
 In the prompt, `!command` runs a shell command as you typed it and `exit` leaves. The prompt keeps your folder
